@@ -23,12 +23,12 @@ Uyum skoru işe alınma olasılığı değildir. İlandaki kriterlerin CV'de ne 
 
 | Ekip üyesi | Görev |
 |---|---|
-| Yağmur Korkut | _doldurulacak_ |
-| Sena Nur Büyükkeleş | _doldurulacak_ |
-| Melisa Yıldırım | _doldurulacak_ |
-| Öykü Nacioğlu | _doldurulacak_ |
-| Emir Furkan Baykal | _doldurulacak_ |
-| Yusuf Apaydın | _doldurulacak_ |
+| Yağmur Korkut | Front-end, video üretimi |
+| Sena Nur Büyükkeleş | Front-end, video üretimi |
+| Melisa Yıldırım | Front-end, video üretimi |
+| Öykü Nacioğlu | Back-end |
+| Emir Furkan Baykal | Front-end, CRM |
+| Yusuf Apaydın | Back-end |
 
 ## Bağlantılar
 
