@@ -34,7 +34,7 @@ Uyum skoru işe alınma olasılığı değildir. İlandaki kriterlerin CV'de ne 
 
 | | |
 |---|---|
-| Tanıtım videosu (2–3 dk) | _bağlantı eklenecek_ |
+| Tanıtım videosu | [Hirelign Startup Lansman Filmi (YouTube)](https://youtu.be/OmzJj4sM_lk) |
 | Canlı web sitesi ve CRM | Yok. Proje yerelde çalışır, kurulum aşağıda. |
 | İstem kitapçığı (CO-STAR) | [docs/istem-kitapcigi.md](docs/istem-kitapcigi.md) |
 
