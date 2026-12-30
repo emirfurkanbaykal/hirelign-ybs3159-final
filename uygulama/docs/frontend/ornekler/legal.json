@@ -1,0 +1,16 @@
+{
+  "configured": true,
+  "data_controller_name": "Hirelign demo (not a real service)",
+  "data_controller_contact": "demo@example.invalid",
+  "policy_version": "2026-12",
+  "usage_log_retention_days": 90,
+  "stores_cv_text": false,
+  "processors": [
+    {
+      "name": "OpenAI",
+      "purpose": "Reading the CV and the job posting, scoring, rewriting, the cover letter",
+      "country": "United States",
+      "receives": "The text of the CV and of the job posting, for the request only"
+    }
+  ]
+}

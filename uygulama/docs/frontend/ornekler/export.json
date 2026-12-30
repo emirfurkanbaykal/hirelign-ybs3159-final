@@ -1,0 +1,195 @@
+{
+  "exported_at": "2026-12-07T17:00:53.715068Z",
+  "account": {
+    "id": "7490a2f4-d9c1-4d27-b5ec-4411a5d1b1dd",
+    "username": "demo",
+    "email": null,
+    "plan": "free",
+    "is_active": true,
+    "created_at": "2026-12-07T17:00:40",
+    "identity_verified_at": null,
+    "password_changed_at": "2026-12-07T17:00:40.112747",
+    "consent_policy_version": "2026-12",
+    "consent_timestamp": "2026-12-07T17:00:53.341510"
+  },
+  "api_keys": [],
+  "usage_logs": [
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "match_optimize",
+      "model": "fake-model",
+      "input_tokens": 5600,
+      "output_tokens": 1600,
+      "duration_ms": 107,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "match_analyze",
+      "model": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "duration_ms": 0,
+      "success": false,
+      "error_code": "job_posting_text_too_short"
+    },
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "match_analyze",
+      "model": "demo-model",
+      "input_tokens": 900,
+      "output_tokens": 150,
+      "duration_ms": 3,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "match_analyze",
+      "model": "demo-model",
+      "input_tokens": 900,
+      "output_tokens": 150,
+      "duration_ms": 2,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "match_analyze",
+      "model": "demo-model",
+      "input_tokens": 900,
+      "output_tokens": 150,
+      "duration_ms": 10,
+      "success": true,
+      "error_code": null
+    },
+    {
+      "created_at": "2026-12-07T17:00:53",
+      "operation": "cv_parse",
+      "model": "fake-model",
+      "input_tokens": 50,
+      "output_tokens": 10,
+      "duration_ms": 90,
+      "success": true,
+      "error_code": null
+    }
+  ],
+  "saved_cv": {
+    "contact": {
+      "full_name": "Ayşe Yılmaz",
+      "email": "ayse.yilmaz@example.com",
+      "phone": "+90 532 000 00 00",
+      "location": "İstanbul, Türkiye",
+      "linkedin_url": "https://www.linkedin.com/in/ayse-test",
+      "github_url": "https://github.com/ayse-test",
+      "website_url": null
+    },
+    "summary": "Backend developer with experience building Python APIs.",
+    "education": [
+      {
+        "institution": "Örnek Üniversitesi",
+        "degree": "BSc",
+        "field_of_study": "Computer Engineering",
+        "location": "Ankara",
+        "start_date": "2013-09",
+        "end_date": "2017-06",
+        "gpa": "3.4/4.0",
+        "highlights": [
+          "Faculty honor list",
+          "Thesis on distributed caching"
+        ]
+      }
+    ],
+    "work_experience": [
+      {
+        "company": "Globex Ltd",
+        "job_title": "Backend Developer",
+        "location": null,
+        "subtitle": null,
+        "start_date": "2022-09",
+        "end_date": "Present",
+        "bullet_points": [
+          "Built REST APIs in Python with FastAPI, serving 20 internal teams.",
+          "Cut report generation time from 12 minutes to 3 minutes by rewriting SQL queries.",
+          "Packaged services with Docker."
+        ]
+      },
+      {
+        "company": "Acme Corp",
+        "job_title": "Junior Developer",
+        "location": null,
+        "subtitle": null,
+        "start_date": "2021-06",
+        "end_date": "2022-08",
+        "bullet_points": [
+          "Maintained internal REST APIs written in Python.",
+          "Wrote unit tests with pytest."
+        ]
+      },
+      {
+        "company": "Initech",
+        "job_title": "Intern",
+        "location": null,
+        "subtitle": null,
+        "start_date": "2021-01",
+        "end_date": "2021-05",
+        "bullet_points": []
+      }
+    ],
+    "skills": {
+      "technical_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "soft_skills": [
+        "Teamwork"
+      ],
+      "categories": [],
+      "user_attested": [],
+      "user_attested_languages": []
+    },
+    "projects": [
+      {
+        "name": "Bike Demand Forecast",
+        "description": "Demand forecasting model for city bike stations.",
+        "technologies": [
+          "Python",
+          "scikit-learn"
+        ],
+        "url": "https://github.com/ayse-test/bike-demand",
+        "role": null,
+        "organization_or_supervisor": null,
+        "start_date": null,
+        "end_date": null,
+        "bullet_points": [
+          "Reached a 12 % lower error than the baseline."
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Cloud Practitioner",
+        "issuer": "Example Cloud",
+        "date": "2022-03"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Türkçe",
+        "proficiency": "Native"
+      },
+      {
+        "name": "English",
+        "proficiency": "C1"
+      }
+    ],
+    "leadership_and_volunteering": [],
+    "references": []
+  },
+  "job_alert": null,
+  "sealed_items_readable": true,
+  "note": "This is everything this service keeps about your account. The text of a CV or a job posting you analysed is not kept, so it is not here; a CV you chose to save is. Passwords and keys are stored only as one-way digests and are left out."
+}

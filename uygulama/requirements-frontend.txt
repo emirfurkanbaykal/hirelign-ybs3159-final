@@ -1,0 +1,6 @@
+# The web interface (frontend/). Separate from requirements.txt: the API does not need Streamlit.
+# streamlit 1.65 is the newest release that still supports Python 3.10 (1.66+ needs 3.11).
+streamlit==1.65.0
+httpx2==2.13.1
+pydantic==2.14.1
+pydantic-settings==2.15.0

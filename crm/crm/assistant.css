@@ -1,0 +1,21 @@
+.wordTools,.suggest,#botForm,.gapLine{display:flex;gap:8px;align-items:center}
+.wordTools{flex-wrap:wrap;justify-content:space-between;margin-top:12px}
+.wordTools .seg{margin:0}#skillJob{min-width:0;font-size:13px;max-width:100%}
+#cloud{margin:12px 0;border-radius:16px;background:radial-gradient(ellipse at center,#3687ea10,transparent 78%),radial-gradient(#799dcc24 1px,transparent 1px) 0 0/17px 17px}
+#cloud button{transition:background .2s,box-shadow .2s}
+#cloud button:hover,#cloud button:focus-visible{background:var(--paper);box-shadow:0 2px 16px #17457420;text-decoration:none;z-index:2}
+.gapLine{width:100%;background:transparent;border:0;padding:9px 0;font-size:13px;text-align:left;color:var(--ink)}
+.gapLine b{width:24%;overflow-wrap:anywhere}.gapLine span{text-align:right;width:31%;font-variant-numeric:tabular-nums}
+.gapLine i{flex:1;height:10px;background:#24b8ac;border-radius:8px;overflow:hidden}.gapLine em{display:block;height:100%;background:#ec7363}
+#bot{position:fixed;right:22px;bottom:20px;z-index:42;font-size:14px;color:var(--ink)}
+#bot summary{display:flex;gap:9px;align-items:center;cursor:pointer;list-style:none;background:#164fcd;color:white;font-weight:600;border:1px solid #ffffff35;border-radius:26px;padding:12px 19px;box-shadow:0 6px 20px #10274e33}
+#bot summary::-webkit-details-marker{display:none}
+#bot[open] summary{display:none}
+.botBox{display:flex;flex-direction:column;gap:11px;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 45px);overflow:auto;padding:18px;border:1px solid var(--rule);background:var(--paper);border-radius:21px;box-shadow:0 15px 60px #001f4c40}
+.botBox small{color:var(--muted)}#botClose{font-size:20px;min-height:28px;padding:0 8px}
+#turns{height:235px;min-height:95px;overflow:auto;overscroll-behavior:contain}
+#turns p{width:fit-content;max-width:96%;padding:11px 13px;white-space:pre-line;background:var(--bg);border-radius:4px 14px 14px 14px;margin:6px 0;color:var(--ink);overflow-wrap:anywhere;font-size:14px}
+#turns .question{margin-left:auto;background:#164fcd;color:white;border-radius:14px 4px 14px 14px}
+.suggest{flex-wrap:wrap;gap:5px}.suggest button{border:1px solid var(--rule);background:var(--paper);font-size:12px;color:var(--blue);padding:6px 9px;min-height:28px;text-align:left;border-radius:14px;white-space:normal}
+.suggest button:hover{background:var(--bg)}#ask{flex:1;min-width:0;font-size:14px}footer{padding-bottom:78px}
+@media(max-width:600px){#bot{right:14px;bottom:12px}#bot summary{padding:10px 13px}.gapLine{font-size:12px}#ask{font-size:16px}}

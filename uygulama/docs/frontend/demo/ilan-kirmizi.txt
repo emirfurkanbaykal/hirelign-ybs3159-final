@@ -1,0 +1,12 @@
+Frontend Engineer
+
+Requirements
+- Strong React and TypeScript skills
+- Solid knowledge of CSS and GraphQL
+- At least 5 years of frontend experience
+
+Nice to have
+- Next.js
+- Figma
+
+We build the interfaces of a logistics platform and we are looking for people who care about accessibility, performance and a tidy codebase.

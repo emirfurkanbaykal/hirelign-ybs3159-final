@@ -1,0 +1,37 @@
+{
+  "kimlik": "06-ilgili-bolum",
+  "kalip": "\"Yazılım veya ilgili bölüm\" koşulu; adayın bölümü ilişkili ama adı farklı (ET-3 için eklendi)",
+  "et": ["ET-1", "ET-3"],
+  "metin": "06-ilgili-bolum.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Yazılım Destek Stajyeri",
+      "mandatory_skills": ["SQL", "Python"],
+      "preferred_skills": [],
+      "soft_skills": [],
+      "language_requirements": [],
+      "other_requirements": [],
+      "minimum_years_of_experience": null,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Yazılım", "Bilgisayar Mühendisliği", "Sağlık"], "related_accepted": true, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["SQL", "Python"],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "languages": [],
+    "other_requirements": [],
+    "field_of_study": ["Yazılım", "Bilgisayar Mühendisliği"],
+    "minimum_years_of_experience": null
+  },
+  "olmamasi_gerekenler": ["Sağlık"],
+  "kosul_sayilmayanlar": ["Sağlık"],
+  "skorlanabilir_kosul_sayisi": 3,
+  "gercek_model_beklentisi": [
+    "Kurgusal aday Can Yalın, bölümü \"Yönetim Bilişim Sistemleri\" (CV'de büyük harfle ayrı satırda: \"YÖNETİM BİLİŞİM SİSTEMLERİ\"). Kanıt bankası onay ekranında eğitim satırı bölümü içerir (AC-68).",
+    "Panelde \"Bölüm: Yazılım / Bilgisayar Mühendisliği veya ilgili bir bölüm\" satırı \"Kanıt var\" olur (ilişkili bölüm; yargıç gerçek modeldir).",
+    "Sağlık bölüm olarak çıkmaz (tanıtım cümlesi)."
+  ]
+}

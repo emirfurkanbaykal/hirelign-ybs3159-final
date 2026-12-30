@@ -1,0 +1,1757 @@
+{
+  "schema_version": 1,
+  "description": "Synthetic ground truth for the CookiEZ.ai matching engine: CV and job posting pairs with the score range, missing critical skills and traffic-light status a careful reviewer expects. See tests/golden_set/README.md.",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "perfect-backend-python-en",
+      "scenario": "perfect_match",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "Every required and every preferred skill appears in the CV and the 7+ years of experience clearly exceed the 5 required, so the match is as good as it gets.",
+      "cv": {
+        "contact": {
+          "full_name": "John Doe",
+          "email": "john.doe@example.com",
+          "location": "Istanbul, Turkey"
+        },
+        "summary": "Backend developer with seven years of experience building and operating Python web services and REST APIs on PostgreSQL, Docker and Kubernetes.",
+        "education": [
+          {
+            "institution": "Acme Institute of Technology",
+            "degree": "BSc",
+            "field_of_study": "Computer Engineering",
+            "start_date": "2014-09",
+            "end_date": "2018-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Acme Corp",
+            "job_title": "Senior Backend Developer",
+            "location": "Istanbul, Turkey",
+            "start_date": "2022-01",
+            "end_date": "Present",
+            "bullet_points": [
+              "Designed and maintained FastAPI services for payment and order workflows on PostgreSQL.",
+              "Containerised services with Docker and deployed them to Kubernetes clusters on AWS.",
+              "Introduced CI/CD pipelines that cut the release cycle from two days to a few hours.",
+              "Used Redis caching to reduce the average API latency by 40 percent."
+            ]
+          },
+          {
+            "company": "Globex Ltd",
+            "job_title": "Backend Developer",
+            "location": "Ankara, Turkey",
+            "start_date": "2019-03",
+            "end_date": "2021-12",
+            "bullet_points": [
+              "Built REST APIs in Python and Django for an internal logistics platform.",
+              "Wrote automated tests with pytest and kept the Git-based code review flow running."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "FastAPI",
+            "Django",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "Kubernetes",
+            "AWS",
+            "CI/CD",
+            "REST API design",
+            "Git",
+            "pytest"
+          ],
+          "soft_skills": [
+            "Mentoring",
+            "Technical writing"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Fluent"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Senior Backend Developer",
+        "company": "Initech Labs",
+        "description": [
+          "We are looking for a Senior Backend Developer to design and run the services behind our B2B payments platform.",
+          "",
+          "Requirements:",
+          "- At least 5 years of professional backend development experience",
+          "- Strong Python and FastAPI skills",
+          "- Solid PostgreSQL knowledge, including schema design and query tuning",
+          "- Hands-on Docker experience",
+          "- Experience designing REST APIs",
+          "",
+          "Nice to have:",
+          "- Kubernetes",
+          "- AWS",
+          "- Redis",
+          "",
+          "You will work in a small, remote-friendly team, review code and mentor colleagues."
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker",
+            {
+              "name": "REST API design",
+              "aliases": [
+                "REST APIs"
+              ]
+            }
+          ],
+          "min_years_experience": 5,
+          "preferred_skills": [
+            "Kubernetes",
+            "AWS",
+            "Redis"
+          ]
+        }
+      },
+      "expected_score_range": [
+        92,
+        100
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "perfect-digital-marketing-tr",
+      "scenario": "perfect_match",
+      "cv_language": "tr",
+      "job_language": "tr",
+      "rationale": "İlandaki dört zorunlu ve üç tercih edilen yetkinliğin hepsi CV'de yer alıyor; 6 yıldan uzun deneyim, istenen 3 yılın iki katı. Unvan da birebir aynı.",
+      "cv": {
+        "contact": {
+          "full_name": "Aylin Örnek",
+          "email": "aylin.ornek@example.com",
+          "location": "İzmir"
+        },
+        "summary": "Altı yılı aşkın deneyime sahip dijital pazarlama uzmanı. Ücretli reklam, SEO ve veri odaklı kampanya yönetiminde uzmanım.",
+        "education": [
+          {
+            "institution": "Örnek Üniversitesi",
+            "degree": "Lisans",
+            "field_of_study": "İşletme",
+            "start_date": "2015-09",
+            "end_date": "2019-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Kurgu Medya A.Ş.",
+            "job_title": "Dijital Pazarlama Uzmanı",
+            "location": "İzmir",
+            "start_date": "2022-03",
+            "end_date": "Present",
+            "bullet_points": [
+              "Google Ads ve Meta Ads kampanyalarını yöneterek aylık reklam bütçesinin verimliliğini artırdım.",
+              "SEO çalışmalarıyla organik trafiği bir yıl içinde yüzde 60 artırdım.",
+              "Google Analytics ile haftalık performans raporları hazırlayıp ekibe sundum.",
+              "E-posta pazarlaması otomasyonları kurarak müşterilerin geri dönüş oranını yükselttim."
+            ]
+          },
+          {
+            "company": "Örnek Perakende A.Ş.",
+            "job_title": "Pazarlama Asistanı",
+            "location": "İstanbul",
+            "start_date": "2020-02",
+            "end_date": "2022-02",
+            "bullet_points": [
+              "Sosyal medya içerik takvimini hazırladım ve yayın sürecini yönettim.",
+              "İçerik pazarlaması kapsamında blog yazıları ve bülten metinleri yazdım."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Google Ads",
+            "Meta Ads",
+            "SEO",
+            "Google Analytics",
+            "İçerik pazarlaması",
+            "E-posta pazarlaması",
+            "Excel"
+          ],
+          "soft_skills": [
+            "Analitik düşünme",
+            "Takım çalışması",
+            "Sunum becerisi"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "İleri"
+          }
+        ]
+      },
+      "job": {
+        "title": "Dijital Pazarlama Uzmanı",
+        "company": "Numune Giyim A.Ş.",
+        "description": [
+          "Numune Giyim e-ticaret ekibine katılacak bir Dijital Pazarlama Uzmanı arıyoruz. Reklam kampanyalarını planlayacak, performanslarını ölçecek ve büyüme hedeflerimize katkı sağlayacaksınız.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 3 yıl dijital pazarlama deneyimi",
+          "- Google Ads ve Meta Ads kampanya yönetimi",
+          "- SEO bilgisi",
+          "- Google Analytics ile raporlama deneyimi",
+          "",
+          "Tercih sebebi:",
+          "- E-posta pazarlaması deneyimi",
+          "- İçerik pazarlaması",
+          "- İleri düzey Excel"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Google Ads",
+            "Meta Ads",
+            "SEO",
+            "Google Analytics"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "E-posta pazarlaması",
+            "İçerik pazarlaması",
+            "Excel"
+          ]
+        }
+      },
+      "expected_score_range": [
+        91,
+        100
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "mismatch-chef-vs-data-scientist",
+      "scenario": "complete_mismatch",
+      "cv_language": "tr",
+      "job_language": "en",
+      "rationale": "A head chef applying to a data science role: none of the four required skills (Python, machine learning, SQL, statistics) appears anywhere in the CV.",
+      "cv": {
+        "contact": {
+          "full_name": "Berk Deneme",
+          "email": "berk.deneme@example.com",
+          "location": "Antalya"
+        },
+        "summary": "Sekiz yıllık mutfak deneyimine sahip aşçıbaşı. Menü planlama, maliyet kontrolü ve mutfak ekibi yönetiminde deneyimliyim.",
+        "education": [
+          {
+            "institution": "Örnek Meslek Yüksekokulu",
+            "degree": "Önlisans",
+            "field_of_study": "Aşçılık",
+            "start_date": "2014-09",
+            "end_date": "2016-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Deneme Otelcilik A.Ş.",
+            "job_title": "Aşçıbaşı",
+            "location": "Antalya",
+            "start_date": "2021-05",
+            "end_date": "Present",
+            "bullet_points": [
+              "Yirmi kişilik mutfak ekibini yönettim ve vardiya planlarını hazırladım.",
+              "Mevsimlik menüler tasarlayarak gıda maliyetini düşürdüm.",
+              "HACCP kurallarına uygun gıda güvenliği denetimlerini yürüttüm."
+            ]
+          },
+          {
+            "company": "Örnek Restoran Grubu",
+            "job_title": "Sous Chef",
+            "location": "Antalya",
+            "start_date": "2018-06",
+            "end_date": "2021-04",
+            "bullet_points": [
+              "Günlük hazırlık listelerini ve stok siparişlerini yönettim.",
+              "Yeni çalışanlara mutfak eğitimi verdim."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Menü planlama",
+            "Mutfak yönetimi",
+            "Gıda güvenliği (HACCP)",
+            "Maliyet kontrolü",
+            "Stok yönetimi"
+          ],
+          "soft_skills": [
+            "Liderlik",
+            "Stres yönetimi",
+            "Ekip yönetimi"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "Orta"
+          }
+        ]
+      },
+      "job": {
+        "title": "Data Scientist",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is hiring a Data Scientist to build predictive models for customer retention and demand forecasting.",
+          "",
+          "Requirements:",
+          "- At least 3 years of experience in data science",
+          "- Python for data analysis and modelling",
+          "- Machine Learning (scikit-learn or similar)",
+          "- SQL for working with large relational datasets",
+          "- Solid statistics background",
+          "",
+          "Nice to have:",
+          "- PyTorch",
+          "- MLOps practices"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            {
+              "name": "Machine Learning",
+              "aliases": [
+                "ML",
+                "Makine Öğrenmesi"
+              ]
+            },
+            "SQL",
+            {
+              "name": "Statistics",
+              "aliases": [
+                "statistics",
+                "İstatistik"
+              ]
+            }
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "PyTorch",
+            "MLOps"
+          ]
+        }
+      },
+      "expected_score_range": [
+        0,
+        15
+      ],
+      "expected_missing_critical_skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Statistics"
+      ],
+      "expected_status": "LOCKED"
+    },
+    {
+      "id": "mismatch-accountant-vs-devops-en",
+      "scenario": "complete_mismatch",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "A senior accountant applying to a DevOps role: finance skills only, none of the five required infrastructure skills is present.",
+      "cv": {
+        "contact": {
+          "full_name": "Jane Roe",
+          "email": "jane.roe@example.com",
+          "location": "Ankara, Turkey"
+        },
+        "summary": "Accountant with ten years of experience in financial reporting, tax compliance and month-end close for mid-sized companies.",
+        "education": [
+          {
+            "institution": "Globex State University",
+            "degree": "BA",
+            "field_of_study": "Accounting",
+            "start_date": "2012-09",
+            "end_date": "2016-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "Senior Accountant",
+            "location": "Ankara, Turkey",
+            "start_date": "2020-01",
+            "end_date": "Present",
+            "bullet_points": [
+              "Prepared monthly and annual financial statements in line with IFRS.",
+              "Managed accounts payable and receivable for three subsidiaries.",
+              "Automated reconciliation reports in Excel, saving about ten hours per month."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Accountant",
+            "location": "Ankara, Turkey",
+            "start_date": "2016-09",
+            "end_date": "2019-12",
+            "bullet_points": [
+              "Handled VAT and corporate tax filings together with external advisers.",
+              "Supported annual audits and prepared the supporting schedules."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Financial reporting",
+            "IFRS",
+            "Tax compliance",
+            "Excel",
+            "SAP"
+          ],
+          "soft_skills": [
+            "Attention to detail",
+            "Deadline management"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Fluent"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "DevOps Engineer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is looking for a DevOps Engineer to own our cloud infrastructure and delivery pipelines.",
+          "",
+          "Requirements:",
+          "- 3+ years of experience in a DevOps or SRE role",
+          "- Strong Linux administration skills",
+          "- Docker and container orchestration with Kubernetes",
+          "- Building CI/CD pipelines",
+          "- Infrastructure as code with Terraform",
+          "",
+          "Nice to have:",
+          "- AWS",
+          "- Prometheus monitoring"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Terraform"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "AWS",
+            "Prometheus"
+          ]
+        }
+      },
+      "expected_score_range": [
+        0,
+        15
+      ],
+      "expected_missing_critical_skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform"
+      ],
+      "expected_status": "LOCKED"
+    },
+    {
+      "id": "partial-backend-missing-kubernetes-en",
+      "scenario": "partial_missing_critical",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "Four of five required skills are present with enough experience, but the posting calls Kubernetes mandatory and the CV never mentions it: yellow, with exactly one gap.",
+      "cv": {
+        "contact": {
+          "full_name": "Richard Roe",
+          "email": "richard.roe@example.com",
+          "location": "Izmir, Turkey"
+        },
+        "summary": "Backend developer with more than five years of experience building Python APIs on PostgreSQL, with a focus on clean, tested code.",
+        "education": [
+          {
+            "institution": "Acme Institute of Technology",
+            "degree": "BSc",
+            "field_of_study": "Software Engineering",
+            "start_date": "2017-09",
+            "end_date": "2021-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "Backend Developer",
+            "location": "Izmir, Turkey",
+            "start_date": "2022-09",
+            "end_date": "Present",
+            "bullet_points": [
+              "Developed FastAPI microservices for an order management platform on PostgreSQL.",
+              "Packaged services with Docker and automated deployments to AWS.",
+              "Added Redis caching to the product search endpoints."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Junior Backend Developer",
+            "location": "Izmir, Turkey",
+            "start_date": "2021-06",
+            "end_date": "2022-08",
+            "bullet_points": [
+              "Maintained internal REST APIs written in Python.",
+              "Wrote unit and integration tests with pytest."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker",
+            "AWS",
+            "Redis",
+            "REST API design",
+            "Git",
+            "pytest"
+          ],
+          "soft_skills": [
+            "Collaboration",
+            "Problem solving"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Advanced"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Backend Developer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is hiring a Backend Developer for our logistics platform.",
+          "",
+          "Requirements:",
+          "- At least 3 years of backend development experience",
+          "- Python and FastAPI",
+          "- PostgreSQL",
+          "- Docker",
+          "- Kubernetes: you will operate our production clusters, so hands-on experience is mandatory",
+          "",
+          "Nice to have:",
+          "- AWS",
+          "- Redis"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker",
+            {
+              "name": "Kubernetes",
+              "aliases": [
+                "k8s"
+              ]
+            }
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "AWS",
+            "Redis"
+          ]
+        }
+      },
+      "expected_score_range": [
+        68,
+        78
+      ],
+      "expected_missing_critical_skills": [
+        "Kubernetes"
+      ],
+      "expected_status": "WARNING_ACTIVE"
+    },
+    {
+      "id": "partial-data-analyst-missing-sql-tr",
+      "scenario": "partial_missing_critical",
+      "cv_language": "tr",
+      "job_language": "tr",
+      "rationale": "Üç zorunlu yetkinlik (Power BI, Excel, veri görselleştirme) CV'de var, ancak ilanın açıkça zorunlu tuttuğu SQL hiçbir yerde geçmiyor: sarı bölge, tek eksik.",
+      "cv": {
+        "contact": {
+          "full_name": "Ceren Kurgu",
+          "email": "ceren.kurgu@example.com",
+          "location": "Ankara"
+        },
+        "summary": "Dört yılı aşkın deneyime sahip veri analisti. Excel ve Power BI ile raporlama, Python ile veri temizleme konusunda deneyimliyim.",
+        "education": [
+          {
+            "institution": "Kurgu Teknik Üniversitesi",
+            "degree": "Lisans",
+            "field_of_study": "İstatistik",
+            "start_date": "2018-09",
+            "end_date": "2022-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Taslak Danışmanlık A.Ş.",
+            "job_title": "Veri Analisti",
+            "location": "Ankara",
+            "start_date": "2023-10",
+            "end_date": "Present",
+            "bullet_points": [
+              "Satış verilerini Power BI panolarıyla görselleştirerek yönetim raporlarını otomatikleştirdim.",
+              "Python (pandas) ile farklı kaynaklardan gelen verileri temizleyip birleştirdim.",
+              "Excel'de ileri düzey formüller ve özet tablolarla haftalık analizler hazırladım."
+            ]
+          },
+          {
+            "company": "Hayal Lojistik A.Ş.",
+            "job_title": "Raporlama Asistanı",
+            "location": "Ankara",
+            "start_date": "2022-02",
+            "end_date": "2023-09",
+            "bullet_points": [
+              "Aylık operasyon raporlarını Excel'de hazırladım.",
+              "Veri girişi hatalarını kontrol ederek raporların doğruluğunu artırdım."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Excel",
+            "Power BI",
+            "Python",
+            "pandas",
+            "Veri görselleştirme",
+            "Raporlama"
+          ],
+          "soft_skills": [
+            "Analitik düşünme",
+            "İletişim"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "Orta"
+          }
+        ]
+      },
+      "job": {
+        "title": "Veri Analisti",
+        "company": "Örnek Finans A.Ş.",
+        "description": [
+          "Örnek Finans veri ekibine katılacak bir Veri Analisti arıyoruz. Şirket genelindeki karar süreçleri için veri hazırlayacak ve raporlayacaksınız.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 2 yıl veri analizi deneyimi",
+          "- SQL ile sorgu yazma ve veri çekme (zorunlu)",
+          "- Power BI ile pano geliştirme",
+          "- Excel",
+          "- Veri görselleştirme",
+          "",
+          "Tercih sebebi:",
+          "- Python"
+        ],
+        "annotations": {
+          "required_skills": [
+            "SQL",
+            "Power BI",
+            "Excel",
+            {
+              "name": "Veri görselleştirme",
+              "aliases": [
+                "Data Visualization"
+              ]
+            }
+          ],
+          "min_years_experience": 2,
+          "preferred_skills": [
+            "Python"
+          ]
+        }
+      },
+      "expected_score_range": [
+        66,
+        76
+      ],
+      "expected_missing_critical_skills": [
+        "SQL"
+      ],
+      "expected_status": "WARNING_ACTIVE"
+    },
+    {
+      "id": "partial-hr-missing-labor-law-tr",
+      "scenario": "partial_missing_critical",
+      "cv_language": "tr",
+      "job_language": "tr",
+      "rationale": "Dört zorunlu yetkinlik CV'de var ve deneyim yeterli; yalnızca ilanda aranan İş Hukuku bilgisine dair CV'de hiçbir ifade yok. Tek kritik eksik, sarı bölge.",
+      "cv": {
+        "contact": {
+          "full_name": "Doruk Hayal",
+          "email": "doruk.hayal@example.com",
+          "location": "Bursa"
+        },
+        "summary": "Beş yıllık deneyime sahip insan kaynakları uzmanı. İşe alım, özlük işlemleri ve performans yönetimi süreçlerini yürüttüm.",
+        "education": [
+          {
+            "institution": "Örnek Üniversitesi",
+            "degree": "Lisans",
+            "field_of_study": "Psikoloji",
+            "start_date": "2016-09",
+            "end_date": "2020-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Hayal Otomotiv A.Ş.",
+            "job_title": "İnsan Kaynakları Uzmanı",
+            "location": "Bursa",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "bullet_points": [
+              "Yılda yüz elliden fazla pozisyon için işe alım süreçlerini baştan sona yönettim.",
+              "Yeni çalışanların özlük dosyalarını ve işe giriş işlemlerini takip ettim.",
+              "Bordro ekibiyle birlikte aylık puantaj kontrollerini yürüttüm.",
+              "Yıllık performans değerlendirme sürecini planlayıp koordine ettim."
+            ]
+          },
+          {
+            "company": "Deneme Tekstil A.Ş.",
+            "job_title": "İK Asistanı",
+            "location": "Bursa",
+            "start_date": "2021-03",
+            "end_date": "2022-12",
+            "bullet_points": [
+              "Mülakat planlamalarını yaptım ve adaylarla iletişimi yönettim.",
+              "Çalışan memnuniyeti anketlerini hazırlayıp raporladım."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "İşe alım",
+            "Özlük işlemleri",
+            "Bordro",
+            "Performans yönetimi",
+            "Excel"
+          ],
+          "soft_skills": [
+            "İletişim",
+            "Empati"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "İyi"
+          }
+        ]
+      },
+      "job": {
+        "title": "İnsan Kaynakları Uzmanı",
+        "company": "Taslak Gıda A.Ş.",
+        "description": [
+          "Taslak Gıda İnsan Kaynakları ekibine bir İK Uzmanı arıyoruz. Çalışan yaşam döngüsünün tüm adımlarında sorumluluk alacaksınız.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 3 yıl insan kaynakları deneyimi",
+          "- İşe alım süreç yönetimi",
+          "- Özlük işlemleri ve bordro takibi",
+          "- Çalışma mevzuatına hâkimiyet: İş Hukuku bilgisi",
+          "- Excel",
+          "",
+          "Tercih sebebi:",
+          "- Performans yönetimi",
+          "- İngilizce"
+        ],
+        "annotations": {
+          "required_skills": [
+            "İşe alım",
+            "Özlük işlemleri",
+            "Bordro",
+            "İş Hukuku",
+            "Excel"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "Performans yönetimi",
+            "İngilizce"
+          ]
+        }
+      },
+      "expected_score_range": [
+        67,
+        77
+      ],
+      "expected_missing_critical_skills": [
+        "İş Hukuku"
+      ],
+      "expected_status": "WARNING_ACTIVE"
+    },
+    {
+      "id": "title-differs-software-engineer-vs-backend-en",
+      "scenario": "title_differs_skills_match",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "The CV says 'Software Engineer' and 'Application Developer', the posting 'Backend Engineer', but all five required skills are there and experience exceeds 4 years. Only the preferred Kafka is missing, so the score is high, not perfect.",
+      "cv": {
+        "contact": {
+          "full_name": "Mary Major",
+          "email": "mary.major@example.com",
+          "location": "Ankara, Turkey"
+        },
+        "summary": "Software engineer with six years of experience developing Java services with Spring Boot and PostgreSQL.",
+        "education": [
+          {
+            "institution": "Globex State University",
+            "degree": "BSc",
+            "field_of_study": "Computer Science",
+            "start_date": "2015-09",
+            "end_date": "2019-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Acme Corp",
+            "job_title": "Software Engineer",
+            "location": "Ankara, Turkey",
+            "start_date": "2021-10",
+            "end_date": "Present",
+            "bullet_points": [
+              "Built Spring Boot REST APIs that serve the company's customer portal.",
+              "Designed PostgreSQL schemas and tuned slow queries.",
+              "Containerised applications with Docker and kept the Git branching workflow tidy."
+            ]
+          },
+          {
+            "company": "Globex Ltd",
+            "job_title": "Application Developer",
+            "location": "Ankara, Turkey",
+            "start_date": "2020-01",
+            "end_date": "2021-09",
+            "bullet_points": [
+              "Developed Java modules for an internal billing application.",
+              "Fixed production defects and wrote unit tests with JUnit."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "REST APIs",
+            "Git",
+            "Docker",
+            "JUnit"
+          ],
+          "soft_skills": [
+            "Problem solving",
+            "Code review"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Fluent"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Backend Engineer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is looking for a Backend Engineer to develop the services behind our customer-facing applications.",
+          "",
+          "Requirements:",
+          "- At least 4 years of backend experience",
+          "- Java and Spring Boot",
+          "- PostgreSQL",
+          "- Designing and consuming REST APIs",
+          "- Git",
+          "",
+          "Nice to have:",
+          "- Docker",
+          "- Apache Kafka"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            {
+              "name": "REST APIs",
+              "aliases": [
+                "REST API"
+              ]
+            },
+            "Git"
+          ],
+          "min_years_experience": 4,
+          "preferred_skills": [
+            "Docker",
+            {
+              "name": "Kafka",
+              "aliases": [
+                "Apache Kafka"
+              ]
+            }
+          ]
+        }
+      },
+      "expected_score_range": [
+        82,
+        92
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "title-differs-analyst-vs-bi-specialist-tr",
+      "scenario": "title_differs_skills_match",
+      "cv_language": "tr",
+      "job_language": "tr",
+      "rationale": "CV'deki unvanlar 'Veri Analisti' ve 'Raporlama Uzmanı', ilandaki 'İş Zekâsı Uzmanı'; ancak dört zorunlu yetkinliğin dördü de CV'de var. Yalnızca tercih edilen Python yok.",
+      "cv": {
+        "contact": {
+          "full_name": "Ece Numune",
+          "email": "ece.numune@example.com",
+          "location": "İstanbul"
+        },
+        "summary": "Altı yıllık deneyime sahip veri analisti. SQL, Power BI ve Excel ile uçtan uca raporlama çözümleri geliştiriyorum.",
+        "education": [
+          {
+            "institution": "Kurgu Teknik Üniversitesi",
+            "degree": "Lisans",
+            "field_of_study": "Endüstri Mühendisliği",
+            "start_date": "2016-09",
+            "end_date": "2020-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Numune Sigorta A.Ş.",
+            "job_title": "Veri Analisti",
+            "location": "İstanbul",
+            "start_date": "2022-09",
+            "end_date": "Present",
+            "bullet_points": [
+              "SQL sorgularıyla poliçe ve hasar verilerini analiz ettim.",
+              "Power BI panoları geliştirerek yönetim raporlamasını otomatikleştirdim.",
+              "Veri modelleme çalışmalarıyla raporlama tablolarını standartlaştırdım.",
+              "Veri görselleştirme ilkelerine uygun, okunaklı yönetici özetleri hazırladım."
+            ]
+          },
+          {
+            "company": "Deneme Danışmanlık A.Ş.",
+            "job_title": "Raporlama Uzmanı",
+            "location": "İstanbul",
+            "start_date": "2020-07",
+            "end_date": "2022-08",
+            "bullet_points": [
+              "Excel ile aylık satış raporlarını hazırladım.",
+              "Veri kalitesi kontrol listeleri oluşturdum."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "SQL",
+            "Power BI",
+            "Excel",
+            "Veri modelleme",
+            "Veri görselleştirme"
+          ],
+          "soft_skills": [
+            "Detaycılık",
+            "İletişim"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "İyi"
+          }
+        ]
+      },
+      "job": {
+        "title": "İş Zekâsı Uzmanı",
+        "company": "Deneme Bankacılık A.Ş.",
+        "description": [
+          "Deneme Bankacılık iş zekâsı ekibine bir İş Zekâsı Uzmanı arıyoruz. Yönetim kadrosu için güvenilir panolar ve analizler üreteceksiniz.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 3 yıl iş zekâsı veya raporlama deneyimi",
+          "- SQL",
+          "- Power BI",
+          "- Veri modelleme",
+          "- Veri görselleştirme",
+          "",
+          "Tercih sebebi:",
+          "- Python"
+        ],
+        "annotations": {
+          "required_skills": [
+            "SQL",
+            "Power BI",
+            "Veri modelleme",
+            "Veri görselleştirme"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "Python"
+          ]
+        }
+      },
+      "expected_score_range": [
+        80,
+        92
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "cross-language-ml-engineer-tr-en",
+      "scenario": "cross_language_synonyms",
+      "cv_language": "tr",
+      "job_language": "en",
+      "rationale": "The CV names the skills in Turkish (Makine Öğrenmesi, Derin Öğrenme), the posting in English (Machine Learning, Deep Learning). A semantic matcher must see that all four required skills are present; only the preferred MLOps is missing.",
+      "cv": {
+        "contact": {
+          "full_name": "Fatih Taslak",
+          "email": "fatih.taslak@example.com",
+          "location": "İstanbul"
+        },
+        "summary": "Altı yıllık deneyime sahip makine öğrenmesi mühendisi. Derin öğrenme modelleri geliştirdim ve üretim ortamına aldım.",
+        "education": [
+          {
+            "institution": "Kurgu Teknik Üniversitesi",
+            "degree": "Yüksek Lisans",
+            "field_of_study": "Bilgisayar Mühendisliği",
+            "start_date": "2018-09",
+            "end_date": "2020-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Acme Corp",
+            "job_title": "Makine Öğrenmesi Mühendisi",
+            "location": "İstanbul",
+            "start_date": "2022-04",
+            "end_date": "Present",
+            "bullet_points": [
+              "Müşteri kaybı tahmini için makine öğrenmesi modelleri geliştirdim ve doğruluğu artırdım.",
+              "PyTorch ile derin öğrenme tabanlı bir metin sınıflandırma modeli eğittim.",
+              "Model çıktılarını Python servisleri aracılığıyla üretim ortamına aldım.",
+              "Eğitim verilerini SQL ile hazırladım ve veri ön işleme adımlarını otomatikleştirdim."
+            ]
+          },
+          {
+            "company": "Kurgu Yazılım Ltd.",
+            "job_title": "Veri Bilimci",
+            "location": "İstanbul",
+            "start_date": "2020-09",
+            "end_date": "2022-03",
+            "bullet_points": [
+              "Python ile keşifsel veri analizi yaptım ve istatistiksel testler uyguladım.",
+              "Talep tahmini modelleri kurup değerlendirdim."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "Makine Öğrenmesi",
+            "Derin Öğrenme",
+            "PyTorch",
+            "SQL",
+            "Veri ön işleme",
+            "İstatistik"
+          ],
+          "soft_skills": [
+            "Problem çözme",
+            "Teknik sunum"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "İleri"
+          }
+        ]
+      },
+      "job": {
+        "title": "Machine Learning Engineer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is hiring a Machine Learning Engineer to train and deploy the models that power our recommendation features.",
+          "",
+          "Requirements:",
+          "- 3+ years of experience building machine learning systems",
+          "- Python",
+          "- Machine Learning fundamentals and model evaluation",
+          "- Deep Learning",
+          "- SQL for data preparation",
+          "",
+          "Nice to have:",
+          "- PyTorch",
+          "- MLOps"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            {
+              "name": "Machine Learning",
+              "aliases": [
+                "Makine Öğrenmesi",
+                "Makine Öğrenimi"
+              ]
+            },
+            {
+              "name": "Deep Learning",
+              "aliases": [
+                "Derin Öğrenme"
+              ]
+            },
+            "SQL"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "PyTorch",
+            "MLOps"
+          ]
+        }
+      },
+      "expected_score_range": [
+        84,
+        94
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "boundary-below-warning-frontend-en",
+      "scenario": "boundary_below_warning",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "Four of six required skills are present, but TypeScript and Jest, both required, are missing: two critical gaps put the score far below the yellow threshold (65).",
+      "cv": {
+        "contact": {
+          "full_name": "Alex Sample",
+          "email": "alex.sample@example.com",
+          "location": "Izmir, Turkey"
+        },
+        "summary": "Frontend developer with almost five years of experience building React interfaces with JavaScript, HTML and CSS.",
+        "education": [
+          {
+            "institution": "Acme Institute of Technology",
+            "degree": "BSc",
+            "field_of_study": "Information Systems",
+            "start_date": "2018-09",
+            "end_date": "2022-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "Frontend Developer",
+            "location": "Izmir, Turkey",
+            "start_date": "2023-09",
+            "end_date": "Present",
+            "bullet_points": [
+              "Built reusable React components for an e-commerce storefront.",
+              "Implemented responsive layouts with HTML and CSS.",
+              "Consumed REST APIs and handled client-side state management in React.",
+              "Worked in a Git-based pull request workflow."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Junior Web Developer",
+            "location": "Izmir, Turkey",
+            "start_date": "2022-01",
+            "end_date": "2023-08",
+            "bullet_points": [
+              "Maintained marketing websites with JavaScript, HTML and CSS.",
+              "Fixed cross-browser layout issues."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Git",
+            "REST APIs"
+          ],
+          "soft_skills": [
+            "Collaboration",
+            "Attention to detail"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Advanced"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Frontend Developer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is looking for a Frontend Developer to build the web interface of our analytics product.",
+          "",
+          "Requirements:",
+          "- At least 3 years of frontend development experience",
+          "- React",
+          "- TypeScript",
+          "- HTML and CSS",
+          "- Automated testing with Jest",
+          "- Git",
+          "",
+          "Nice to have:",
+          "- Next.js",
+          "- Accessibility knowledge"
+        ],
+        "annotations": {
+          "required_skills": [
+            "React",
+            "TypeScript",
+            "HTML",
+            "CSS",
+            "Jest",
+            "Git"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "Next.js",
+            "Accessibility"
+          ]
+        }
+      },
+      "expected_score_range": [
+        28,
+        40
+      ],
+      "expected_missing_critical_skills": [
+        "TypeScript",
+        "Jest"
+      ],
+      "expected_status": "LOCKED"
+    },
+    {
+      "id": "boundary-above-approved-devops-en-tr",
+      "scenario": "boundary_above_approved",
+      "cv_language": "en",
+      "job_language": "tr",
+      "rationale": "All five required skills are present and experience exceeds the 3 years asked, but two of the three preferred skills (Prometheus, Python) are missing: a clear approval that stays well short of a perfect score. English CV against a Turkish posting.",
+      "cv": {
+        "contact": {
+          "full_name": "Taylor Example",
+          "email": "taylor.example@example.com",
+          "location": "Istanbul, Turkey"
+        },
+        "summary": "DevOps engineer with more than five years of experience automating infrastructure and delivery pipelines on Linux and AWS.",
+        "education": [
+          {
+            "institution": "Globex State University",
+            "degree": "BSc",
+            "field_of_study": "Computer Engineering",
+            "start_date": "2016-09",
+            "end_date": "2020-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "DevOps Engineer",
+            "location": "Istanbul, Turkey",
+            "start_date": "2023-05",
+            "end_date": "Present",
+            "bullet_points": [
+              "Provisioned cloud infrastructure with Terraform and maintained it as code.",
+              "Operated Kubernetes clusters running containerised workloads built with Docker.",
+              "Built CI/CD pipelines that automated testing and deployment for twelve services.",
+              "Administered Linux servers and handled incident response."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Systems Administrator",
+            "location": "Istanbul, Turkey",
+            "start_date": "2021-01",
+            "end_date": "2023-04",
+            "bullet_points": [
+              "Managed Linux servers and scheduled backups.",
+              "Wrote Bash scripts to automate routine maintenance."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Terraform",
+            "AWS",
+            "Bash"
+          ],
+          "soft_skills": [
+            "On-call ownership",
+            "Documentation"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Fluent"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "DevOps Mühendisi",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs, mühendislik ekiplerinin her gün yayına çıktığı platformu işletecek ve geliştirecek bir DevOps Mühendisi arıyor.",
+          "",
+          "Aranan nitelikler:",
+          "- DevOps veya SRE rolünde en az 3 yıl deneyim",
+          "- Linux",
+          "- Docker",
+          "- Kubernetes",
+          "- CI/CD",
+          "- Terraform",
+          "",
+          "Tercih sebebi:",
+          "- AWS",
+          "- Prometheus",
+          "- Python ile otomasyon"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Terraform"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "AWS",
+            "Prometheus",
+            "Python"
+          ]
+        }
+      },
+      "expected_score_range": [
+        80,
+        88
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    },
+    {
+      "id": "experience-gap-junior-vs-senior-en",
+      "scenario": "experience_gap",
+      "cv_language": "en",
+      "job_language": "en",
+      "rationale": "All four required skills are present, but the posting asks for 7+ years including leading projects and the CV shows about two years. The skills match, so nothing is 'missing', yet the seniority gap must keep the score below the yellow threshold.",
+      "cv": {
+        "contact": {
+          "full_name": "Sam Sample",
+          "email": "sam.sample@example.com",
+          "location": "Istanbul, Turkey"
+        },
+        "summary": "Junior backend developer with about two years of experience in Python, FastAPI and PostgreSQL.",
+        "education": [
+          {
+            "institution": "Acme Institute of Technology",
+            "degree": "BSc",
+            "field_of_study": "Computer Engineering",
+            "start_date": "2020-09",
+            "end_date": "2024-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Acme Corp",
+            "job_title": "Junior Backend Developer",
+            "location": "Istanbul, Turkey",
+            "start_date": "2025-04",
+            "end_date": "Present",
+            "bullet_points": [
+              "Implemented FastAPI endpoints for a customer notification service.",
+              "Modelled data in PostgreSQL and wrote the schema migrations.",
+              "Packaged services with Docker and fixed failing CI tests."
+            ]
+          },
+          {
+            "company": "Globex Ltd",
+            "job_title": "Backend Intern",
+            "location": "Istanbul, Turkey",
+            "start_date": "2024-07",
+            "end_date": "2024-12",
+            "bullet_points": [
+              "Fixed small bugs in Python services under the guidance of a senior developer."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker",
+            "Git"
+          ],
+          "soft_skills": [
+            "Eagerness to learn",
+            "Collaboration"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Advanced"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Senior Backend Developer",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs is looking for a Senior Backend Developer to lead the technical direction of our payments services.",
+          "",
+          "Requirements:",
+          "- At least 7 years of professional backend development experience, including leading projects",
+          "- Python and FastAPI",
+          "- PostgreSQL",
+          "- Docker"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker"
+          ],
+          "min_years_experience": 7
+        }
+      },
+      "expected_score_range": [
+        55,
+        64
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "LOCKED"
+    },
+    {
+      "id": "adjacent-field-qa-vs-backend-en-tr",
+      "scenario": "adjacent_field",
+      "cv_language": "en",
+      "job_language": "tr",
+      "rationale": "A QA automation engineer shares Python, SQL and Git with the backend role but lacks FastAPI and Docker: a neighbouring field where some skills carry over, yet two required skills are missing. English CV against a Turkish posting.",
+      "cv": {
+        "contact": {
+          "full_name": "Chris Doe",
+          "email": "chris.doe@example.com",
+          "location": "Istanbul, Turkey"
+        },
+        "summary": "QA automation engineer with almost five years of experience testing web services and APIs with Python and pytest.",
+        "education": [
+          {
+            "institution": "Globex State University",
+            "degree": "BSc",
+            "field_of_study": "Computer Engineering",
+            "start_date": "2017-09",
+            "end_date": "2021-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "QA Automation Engineer",
+            "location": "Istanbul, Turkey",
+            "start_date": "2023-02",
+            "end_date": "Present",
+            "bullet_points": [
+              "Wrote Python and pytest suites that test the REST APIs of a banking platform.",
+              "Queried SQL databases to prepare and verify test data.",
+              "Integrated the automated tests into the team's Git workflow and reported defects.",
+              "Maintained Selenium UI tests for the web client."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Manual QA Tester",
+            "location": "Istanbul, Turkey",
+            "start_date": "2021-11",
+            "end_date": "2023-01",
+            "bullet_points": [
+              "Executed manual test plans and documented defects.",
+              "Wrote test cases for new release features."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "pytest",
+            "Selenium",
+            "SQL",
+            "Git",
+            "Postman",
+            "Test automation"
+          ],
+          "soft_skills": [
+            "Attention to detail",
+            "Communication"
+          ]
+        },
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Fluent"
+          },
+          {
+            "name": "Turkish",
+            "proficiency": "Native"
+          }
+        ]
+      },
+      "job": {
+        "title": "Backend Geliştirici",
+        "company": "Initech Labs",
+        "description": [
+          "Initech Labs, mobil uygulamamızın arkasındaki API'leri geliştirecek ve sürdürecek bir Backend Geliştirici arıyor.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 3 yıl backend geliştirme deneyimi",
+          "- Python",
+          "- FastAPI",
+          "- SQL",
+          "- Docker",
+          "- Git",
+          "",
+          "Tercih sebebi:",
+          "- AWS"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Python",
+            "FastAPI",
+            "SQL",
+            "Docker",
+            "Git"
+          ],
+          "min_years_experience": 3,
+          "preferred_skills": [
+            "AWS"
+          ]
+        }
+      },
+      "expected_score_range": [
+        22,
+        34
+      ],
+      "expected_missing_critical_skills": [
+        "FastAPI",
+        "Docker"
+      ],
+      "expected_status": "LOCKED"
+    },
+    {
+      "id": "strong-match-supply-chain-tr",
+      "scenario": "strong_match",
+      "cv_language": "tr",
+      "job_language": "tr",
+      "rationale": "Beş zorunlu yetkinliğin beşi de CV'de var ve deneyim (7 yıl) istenen 4 yılı aşıyor; yalnızca tercih edilen lojistik planlama eksik. Güçlü ama kusursuz olmayan eşleşme.",
+      "cv": {
+        "contact": {
+          "full_name": "Hakan Numune",
+          "email": "hakan.numune@example.com",
+          "location": "Kocaeli"
+        },
+        "summary": "Yedi yıllık deneyime sahip tedarik zinciri uzmanı. Satın alma, stok yönetimi ve tedarikçi ilişkilerinde sonuç odaklı çalışırım.",
+        "education": [
+          {
+            "institution": "Örnek Üniversitesi",
+            "degree": "Lisans",
+            "field_of_study": "Endüstri Mühendisliği",
+            "start_date": "2015-09",
+            "end_date": "2019-06"
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Örnek Lojistik A.Ş.",
+            "job_title": "Tedarik Zinciri Uzmanı",
+            "location": "Kocaeli",
+            "start_date": "2021-06",
+            "end_date": "Present",
+            "bullet_points": [
+              "Yüzü aşkın tedarikçiyle sözleşme ve teslimat süreçlerini yönettim.",
+              "ERP sisteminde stok seviyelerini izleyerek fazla stok maliyetini azalttım.",
+              "Satın alma taleplerini değerlendirip teklif karşılaştırmaları hazırladım.",
+              "Excel ile haftalık stok ve sipariş raporları oluşturdum."
+            ]
+          },
+          {
+            "company": "Deneme Üretim A.Ş.",
+            "job_title": "Satın Alma Asistanı",
+            "location": "Kocaeli",
+            "start_date": "2019-09",
+            "end_date": "2021-05",
+            "bullet_points": [
+              "Sipariş takibi yaptım ve teslimat gecikmelerini tedarikçilerle çözdüm.",
+              "Fatura ve irsaliye kayıtlarını kontrol ettim."
+            ]
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Stok yönetimi",
+            "Tedarikçi yönetimi",
+            "Satın alma",
+            "ERP",
+            "Excel"
+          ],
+          "soft_skills": [
+            "Müzakere",
+            "Planlama"
+          ]
+        },
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Ana dil"
+          },
+          {
+            "name": "İngilizce",
+            "proficiency": "İyi"
+          }
+        ]
+      },
+      "job": {
+        "title": "Tedarik Zinciri Uzmanı",
+        "company": "Taslak Perakende A.Ş.",
+        "description": [
+          "Taslak Perakende tedarik zinciri ekibine bir Tedarik Zinciri Uzmanı arıyoruz. Stok seviyelerini yönetecek ve tedarikçilerle günlük koordinasyonu sağlayacaksınız.",
+          "",
+          "Aranan nitelikler:",
+          "- En az 4 yıl tedarik zinciri veya satın alma deneyimi",
+          "- Stok yönetimi",
+          "- Tedarikçi yönetimi",
+          "- Satın alma",
+          "- ERP sistemleri",
+          "- Excel",
+          "",
+          "Tercih sebebi:",
+          "- Lojistik planlama",
+          "- İngilizce"
+        ],
+        "annotations": {
+          "required_skills": [
+            "Stok yönetimi",
+            "Tedarikçi yönetimi",
+            "Satın alma",
+            {
+              "name": "ERP",
+              "aliases": [
+                "ERP sistemleri"
+              ]
+            },
+            "Excel"
+          ],
+          "min_years_experience": 4,
+          "preferred_skills": [
+            "Lojistik planlama",
+            "İngilizce"
+          ]
+        }
+      },
+      "expected_score_range": [
+        82,
+        92
+      ],
+      "expected_missing_critical_skills": [],
+      "expected_status": "APPROVED"
+    }
+  ]
+}

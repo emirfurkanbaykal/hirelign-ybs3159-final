@@ -1,0 +1,38 @@
+{
+  "kimlik": "02-aday-kriterleri-kutusu",
+  "kalip": "Koşullar ayrı \"Aday Kriterleri\" kutusunda; tanıtımda sektör adları (S1 kalıp 2)",
+  "et": ["ET-1"],
+  "metin": "02-aday-kriterleri-kutusu.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Veri Analisti",
+      "mandatory_skills": ["SQL", "Python"],
+      "preferred_skills": [],
+      "soft_skills": [],
+      "language_requirements": [{"name": "İngilizce", "level": null, "required": true}],
+      "other_requirements": ["Üniversite (Mezun)"],
+      "minimum_years_of_experience": 1,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Gıda", "Otomotiv", "Tekstil", "Endüstri Mühendisliği", "İstatistik"], "related_accepted": false, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["SQL", "Python"],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "languages": ["İngilizce"],
+    "other_requirements": ["Üniversite (Mezun)"],
+    "field_of_study": ["Endüstri Mühendisliği", "İstatistik"],
+    "minimum_years_of_experience": 1
+  },
+  "olmamasi_gerekenler": ["Gıda", "Otomotiv", "Tekstil"],
+  "kosul_sayilmayanlar": ["Gıda", "Otomotiv", "Tekstil"],
+  "skorlanabilir_kosul_sayisi": 5,
+  "gercek_model_beklentisi": [
+    "Bölüm satırı yalnız \"Endüstri Mühendisliği / İstatistik\"; gıda, otomotiv, tekstil bölüm olarak çıkmaz.",
+    "\"Aday Kriterleri\" kutusundaki koşullar okunur: en az 1 yıl deneyim (Deneyim süresi satırı), üniversite mezunu (Skora girmeyen koşullar).",
+    "Power BI zorunlu beceri olarak çıkmamalı: yalnız bir görev cümlesinde geçiyor (sahte modelle sınanmaz, gerçek model denemesi).",
+    "İngilizce Zorunlu dil satırı olarak çıkar, seviye uydurulmaz."
+  ]
+}

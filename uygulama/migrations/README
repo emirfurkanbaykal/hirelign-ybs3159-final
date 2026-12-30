@@ -1,0 +1,10 @@
+Migrations of the CookiEZ.ai database (Alembic). See the "Database" section of the project README.
+
+    alembic upgrade head        apply every migration
+    alembic downgrade base      undo them all
+    alembic current             the revision the database is at
+    alembic history             the versions that exist
+
+Every file in versions/ is a numbered, reviewed migration (001_initial_schema.py, ...). The database
+may hold accounts, API keys, quotas and usage numbers only (zero data retention): env.py refuses to
+run any migration while the models break the rules of app/db/audit.py.

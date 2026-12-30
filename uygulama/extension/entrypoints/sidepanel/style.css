@@ -1,0 +1,390 @@
+:root {
+  color-scheme: light;
+  --bg: #eaf0f6;
+  --surface: #f5f8fc;
+  --text: #0a2a66;
+  --accent: #1a62ec;
+  --muted: #536781;
+  --border: #d5e0ed;
+  --band-red: #b95050;
+  --band-yellow: #c68d2a;
+  --band-green: #248a64;
+  --band-red-text: #9a3b3b;
+  --band-yellow-text: #7a5410;
+  --band-green-text: #1b6b4d;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 16px;
+  gap: 12px;
+}
+
+.panel-ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.baslik {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.alt-baslik {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.icerik-yigini {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.kart {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.aciklama,
+.ikincil-yazi,
+.sirket-adi {
+  margin: 0;
+}
+
+.ikincil-yazi,
+.sirket-adi {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.skor-ust {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.skor-halka-sarici {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skor-halka {
+  display: block;
+}
+
+.skor-degeri {
+  position: absolute;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.skor-band-etiketi {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  color: var(--text);
+}
+
+.skor-band-etiketi[data-band='red'] {
+  border-color: var(--band-red);
+  color: var(--band-red-text);
+}
+
+.skor-band-etiketi[data-band='yellow'] {
+  border-color: var(--band-yellow);
+  color: var(--band-yellow-text);
+}
+
+.skor-band-etiketi[data-band='green'] {
+  border-color: var(--band-green);
+  color: var(--band-green-text);
+}
+
+.skor-tanimi {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.kayip-listesi,
+.karsilanan-listesi {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kayip-satiri,
+.karsilanan-satiri {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.karsilanan-satiri {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kayip-puani {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--band-red-text);
+  min-width: 34px;
+  flex-shrink: 0;
+}
+
+.kayip-icerik {
+  flex: 1;
+  min-width: 0;
+}
+
+.kayip-baslik-satiri {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.kriter-adi {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.kriter-turu,
+.kanit-etiketi {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  background-color: var(--surface);
+}
+
+.kanit-etiketi {
+  color: var(--band-green-text);
+  border-color: var(--band-green);
+}
+
+.kriter-durumu,
+.kanit-cumlesi {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.kayip-notu,
+.kazanma-onerisi {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.kazanma-onerisi {
+  margin-top: 0;
+}
+
+.acilir-dugme {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.islem-satiri {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.birincil-dugme,
+.ikincil-dugme {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.birincil-dugme {
+  background-color: var(--accent);
+  color: var(--white);
+  border: 1px solid var(--accent);
+}
+
+.birincil-dugme:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ikincil-dugme {
+  background-color: var(--white);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.giris-formu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.alan-grubu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.alan-etiketi {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.alan-girdisi {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--white);
+  color: var(--text);
+}
+
+.form-hatasi,
+.hata-mesaji {
+  margin: 0;
+  color: var(--band-red-text);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.web-baglanti-satiri {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+
+.web-baglanti {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.okunan-metin-ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.okunan-metin-ust .alt-baslik {
+  margin-bottom: 0;
+}
+
+.kaynak-satiri,
+.duzeltme-notu {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.kaynak-etiketi {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.okunan-metin-alani {
+  margin: 0;
+  padding: 12px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.alt-not {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  margin-top: auto;
+}
+
+.sabit-not,
+.karar-cumlesi {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.karar-cumlesi {
+  font-weight: 500;
+  color: var(--text);
+}

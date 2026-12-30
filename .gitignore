@@ -1,0 +1,25 @@
+# Gizli ayarlar ve yerel veriler asla depoya girmez
+.env
+.env.*
+!.env.example
+local_data/
+*.db
+*.db-*
+*.sqlite*
+.calisma/
+
+# Kurulum ve derleme çıktıları
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.output/
+.output-e2e/
+.wxt/
+test-results/
+playwright-report/
+tmp*/
+*.log

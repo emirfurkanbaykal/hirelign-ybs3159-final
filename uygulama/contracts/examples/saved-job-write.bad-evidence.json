@@ -1,0 +1,25 @@
+{
+  "url": "https://www.kariyer.net/is-ilani/ornek-veri-a-s-veri-analisti-stajyeri-1234567",
+  "title": "Veri Analisti Stajyeri",
+  "company": "Örnek Veri A.Ş.",
+  "analysis": {
+    "analysis_version": 1,
+    "score": 45,
+    "requirements": [
+      {
+        "requirement": "Python",
+        "kind": "mandatory",
+        "type": "skill",
+        "status": "matched",
+        "closest": null,
+        "evidence": "Python ile haftalık satış raporları hazırladım.",
+        "loss": 0
+      }
+    ],
+    "experience": {
+      "required_years": null,
+      "found_years": null,
+      "loss": 0
+    }
+  }
+}

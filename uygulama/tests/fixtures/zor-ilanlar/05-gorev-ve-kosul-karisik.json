@@ -1,0 +1,37 @@
+{
+  "kimlik": "05-gorev-ve-kosul-karisik",
+  "kalip": "Başlıksız tek paragraf: tanıtım, görev ve koşul cümleleri karışık (S1 kalıp 5)",
+  "et": ["ET-1"],
+  "metin": "05-gorev-ve-kosul-karisik.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Mobil Uygulama Geliştirici",
+      "mandatory_skills": ["Kotlin", "Android SDK", "Git"],
+      "preferred_skills": [],
+      "soft_skills": ["Takım çalışması"],
+      "language_requirements": [],
+      "other_requirements": [],
+      "minimum_years_of_experience": 2,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği", "Bankacılık"], "related_accepted": false, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["Kotlin", "Android SDK", "Git"],
+    "preferred_skills": [],
+    "soft_skills": ["Takım çalışması"],
+    "languages": [],
+    "other_requirements": [],
+    "field_of_study": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği"],
+    "minimum_years_of_experience": 2
+  },
+  "olmamasi_gerekenler": ["Bankacılık", "Perakende"],
+  "kosul_sayilmayanlar": ["Bankacılık"],
+  "skorlanabilir_kosul_sayisi": 5,
+  "gercek_model_beklentisi": [
+    "Bölüm satırı \"Bilgisayar Mühendisliği / Yazılım Mühendisliği\"; bankacılık ve perakende bölüm olarak çıkmaz.",
+    "Firebase zorunlu beceri olarak çıkmamalı: yalnız görev cümlesinde geçiyor (sahte modelle sınanmaz, başlıksız metinde görev cümlesi kuralla ayrılmıyor; gerçek model denemesi).",
+    "En az 2 yıl deneyim Deneyim süresi satırında; Takım çalışması \"Skora girmeyen koşullar\" kutusunda."
+  ]
+}

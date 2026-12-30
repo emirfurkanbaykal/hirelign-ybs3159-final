@@ -1,0 +1,5 @@
+{
+  "error": "Accept the current privacy policy first (PUT /api/v1/consent/me)",
+  "code": "consent_required",
+  "request_id": "ecf50d5a2f6f47f88683bd20aabe7090"
+}

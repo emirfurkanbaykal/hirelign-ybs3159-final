@@ -1,0 +1,19 @@
+Örnek Lojistik A.Ş. – Veri Analisti
+
+1. Hakkımızda
+Örnek Lojistik A.Ş., sağlık ve perakende sektörlerindeki firmalara depo ve dağıtım hizmeti veren bir şirkettir.
+
+2. Görev ve Sorumluluklar
+- Docker üzerinde çalışan raporlama servislerinin günlük kontrolünü yapmak
+- İletişim becerisi ile iş birimlerinden rapor taleplerini toplamak
+- Python ile haftalık dağıtım raporlarını hazırlamak
+
+3. Aranan Nitelikler
+- Python ve SQL bilgisi
+- Bilgisayar Mühendisliği veya Yazılım Mühendisliği bölümlerinden mezun olmak
+- İyi derecede İngilizce bilgisi
+- Takım çalışmasına yatkın olmak
+
+4) Yan Haklar
+- Özel sağlık sigortası
+- Yemek kartı

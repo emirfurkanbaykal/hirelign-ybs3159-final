@@ -1,0 +1,98 @@
+/* Harvard-style CV: one column, serif type, no graphics. Vanilla CSS, no frameworks, no web fonts.
+   Visual order = document order: nothing here floats, positions, reorders or splits into columns. */
+
+@page {
+  size: A4;
+  margin: 16mm 15mm;
+}
+
+html {
+  font-size: 10.5pt;
+}
+
+body {
+  margin: 0;
+  color: #000;
+  background: #fff;
+  /* No Garamond: where it is installed (Windows), the text read back from the PDF loses lines. */
+  font-family: "Times New Roman", Times, "Liberation Serif", Georgia, "DejaVu Serif", serif;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 6pt;
+}
+
+h1 {
+  margin: 0 0 2pt;
+  font-size: 20pt;
+  font-weight: bold;
+}
+
+.contact {
+  margin: 0;
+  font-size: 10pt;
+}
+
+h2 {
+  margin: 10pt 0 4pt;
+  padding-bottom: 1pt;
+  border-bottom: 0.75pt solid #000;
+  font-size: 11.5pt;
+  text-transform: uppercase;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+h3 {
+  margin: 6pt 0 0;
+  font-size: 10.5pt;
+  font-weight: bold;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 2pt 0;
+  orphans: 2;
+  widows: 2;
+}
+
+.meta {
+  margin: 0 0 2pt;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+ul {
+  margin: 2pt 0 4pt;
+  padding-left: 14pt;
+}
+
+li {
+  margin: 1pt 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.entry {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media screen {
+  body {
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 16mm 15mm;
+  }
+}

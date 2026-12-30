@@ -1,0 +1,114 @@
+{
+  "contact": {
+    "full_name": "Ayşe Yılmaz",
+    "email": "ayse.yilmaz@example.com",
+    "phone": "+90 532 000 00 00",
+    "location": "İstanbul, Türkiye",
+    "linkedin_url": "https://www.linkedin.com/in/ayse-test",
+    "github_url": "https://github.com/ayse-test",
+    "website_url": null
+  },
+  "summary": "Backend developer with experience building Python APIs.",
+  "education": [
+    {
+      "institution": "Örnek Üniversitesi",
+      "degree": "BSc",
+      "field_of_study": "Computer Engineering",
+      "location": "Ankara",
+      "start_date": "2013-09",
+      "end_date": "2017-06",
+      "gpa": "3.4/4.0",
+      "highlights": [
+        "Faculty honor list",
+        "Thesis on distributed caching"
+      ]
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Globex Ltd",
+      "job_title": "Backend Developer",
+      "location": null,
+      "subtitle": null,
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "bullet_points": [
+        "Built REST APIs in Python with FastAPI, serving 20 internal teams.",
+        "Cut report generation time from 12 minutes to 3 minutes by rewriting SQL queries.",
+        "Packaged services with Docker."
+      ]
+    },
+    {
+      "company": "Acme Corp",
+      "job_title": "Junior Developer",
+      "location": null,
+      "subtitle": null,
+      "start_date": "2021-06",
+      "end_date": "2022-08",
+      "bullet_points": [
+        "Maintained internal REST APIs written in Python.",
+        "Wrote unit tests with pytest."
+      ]
+    },
+    {
+      "company": "Initech",
+      "job_title": "Intern",
+      "location": null,
+      "subtitle": null,
+      "start_date": "2021-01",
+      "end_date": "2021-05",
+      "bullet_points": []
+    }
+  ],
+  "skills": {
+    "technical_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Teamwork"
+    ],
+    "categories": [],
+    "user_attested": [],
+    "user_attested_languages": []
+  },
+  "projects": [
+    {
+      "name": "Bike Demand Forecast",
+      "description": "Demand forecasting model for city bike stations.",
+      "technologies": [
+        "Python",
+        "scikit-learn"
+      ],
+      "url": "https://github.com/ayse-test/bike-demand",
+      "role": null,
+      "organization_or_supervisor": null,
+      "start_date": null,
+      "end_date": null,
+      "bullet_points": [
+        "Reached a 12 % lower error than the baseline."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Cloud Practitioner",
+      "issuer": "Example Cloud",
+      "date": "2022-03"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Türkçe",
+      "proficiency": "Native"
+    },
+    {
+      "name": "English",
+      "proficiency": "C1"
+    }
+  ],
+  "leadership_and_volunteering": [],
+  "references": []
+}

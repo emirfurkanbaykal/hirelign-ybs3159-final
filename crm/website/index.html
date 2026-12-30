@@ -1,0 +1,53 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hirelign · Bağlantı testi</title><link rel="icon" href="/crm/mark.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18333a;background:#edf4f3;font:15px/1.5 "Segoe UI",sans-serif}
+header,article{max-width:1050px;margin:auto;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+article{align-items:stretch}section,form{flex:1;min-width:0;border-radius:22px;padding:clamp(22px,4vw,44px)}
+section{color:#f4fffd;position:relative;overflow:hidden;background:radial-gradient(ellipse at 92% 100%,#137c74,transparent 62%),#102e38}
+section:after{content:"";position:absolute;right:-94px;bottom:-150px;border-radius:50%;width:300px;height:300px;box-shadow:0 0 0 1px #72e7d6,0 0 0 30px #46dbc435,0 0 0 60px #46dbc420,0 0 0 90px #46dbc415;pointer-events:none}
+section p{color:#c1dcdd;max-width:36ch}h1{font-size:clamp(32px,4vw,52px);line-height:1.08;margin:22px 0;letter-spacing:-.05em}
+small{letter-spacing:.1em;color:#8fe6ce;font-weight:700}a{color:#087566;font-weight:650}form{background:white;border:1px solid #d4e5e3;box-shadow:0 8px 40px #193f4407}
+nav{display:flex;background:#eaf2f2;padding:4px;border-radius:11px}
+button,input,textarea{font:inherit;border:1px solid #d6e1df;border-radius:9px;padding:11px 13px;width:100%;color:inherit}
+label{font-size:14px;font-weight:600;display:block;margin:14px 0}input,textarea{display:block;font-weight:400;margin-top:5px}
+button{cursor:pointer;font-weight:650;background:#086c60;color:white;border:none}nav button{background:transparent;color:#587276;font-size:14px}
+nav button[aria-pressed=true]{color:#10695e;background:white;box-shadow:0 2px 4px #1232}
+input[type=checkbox]{display:inline;width:auto;accent-color:#086c60}.check{font-weight:400}
+output{display:block;color:#07685d;margin-top:14px;overflow-wrap:anywhere;font-weight:600}output.error{color:#a53023}
+details{font-size:13px;color:#53696c}summary{cursor:pointer}button:disabled{opacity:.65}
+@media(max-width:760px){article{flex-direction:column;padding:12px;gap:14px}header{padding:18px}section:after{display:none}h1{margin:12px 0}}
+</style></head>
+<body><header><img src="/crm/logo.svg" width="148" alt="Hirelign"><a href="/crm/" target="_blank" rel="noopener">CRM’e git ↗</a></header>
+<article><section><small>HIRELIGN &nbsp; / &nbsp; TEST ORTAMI</small><h1 id="headline">CV inceleme talebi</h1><p id="info">Hedef pozisyonu ve hangi konuda geri bildirim istediğini yaz. Talebin CRM’de CV talepleri bölümüne düşer.</p><p>Yalnızca kurgu bilgiler kullan. CV, telefon veya gerçek kişisel veri paylaşma.</p><p>Deneme adresi<br>aday@example.invalid</p></section>
+<form><nav><button type="button" aria-pressed="true" id="reviews">CV inceleme</button><button type="button" id="contact" aria-pressed="false">Bize ulaşın</button></nav>
+<label>Test adı<input name="name" required minlength="2" maxlength="80" placeholder="Örnek Aday"></label>
+<label>E-posta<input type="email" name="email" required maxlength="150" placeholder="aday@example.invalid"></label>
+<label><span id="topic">Hedef pozisyon</span><input name="title" required minlength="2" maxlength="110"></label>
+<label>Mesaj<textarea required name="body" minlength="5" maxlength="1400" rows="3"></textarea></label>
+<input hidden style="display:none" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<details><summary>Test verisi hakkında</summary>Deneme kayıtları ekip tarafından başvuru ve mesaj takibi için yerel veritabanında tutulur. İletişim mesajları SMTP yapılandırılmışsa ekip posta kutusuna da iletilir. Her gönderim yeni test profili oluşturur. Bu form genel kullanıma açık değildir.</details>
+<label class="check"><input type="checkbox" name="privacy" required> Bilgilendirmeyi okudum ve test kaydımı onaylıyorum.</label>
+<label class="check"><input type="checkbox" name="allow"> Kampanya iletişimine izin veriyorum (isteğe bağlı).</label>
+<button id="send">Talebi kaydet</button><output aria-live="polite"></output></form></article>
+<script>
+const el=id=>document.getElementById(id),form=document.querySelector('form'),out=document.querySelector('output')
+let mode='reviews'
+for(const k of ['reviews','contact'])el(k).onclick=()=>{
+ mode=k;const c=k==='contact'
+ el('contact').setAttribute('aria-pressed',String(c));el('reviews').setAttribute('aria-pressed',String(!c))
+ el('headline').textContent=c?'Bize ulaşın':'CV inceleme talebi'
+ el('info').textContent=c?'Mesajın CRM’in gelen kutusuna kaydedilir. E-posta teslimi ayrıca izlenir.':'Hedef pozisyonu ve geri bildirim istediğin konuyu yaz. Talebin CV talepleri bölümüne düşer.'
+ el('topic').textContent=c?'Konu':'Hedef pozisyon';el('send').textContent=c?'Mesajı kaydet':'Talebi kaydet';out.textContent=''
+}
+form.onsubmit=async e=>{
+ e.preventDefault();const d=Object.fromEntries(new FormData(form));d.privacy=!!d.privacy;d.allow=!!d.allow
+ for(const b of form.querySelectorAll('button'))b.disabled=true
+ out.className='';out.textContent='Kaydediliyor…'
+ try{
+ const r=await fetch('/api/v1/'+mode,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+ const data=await r.json();if(!r.ok)throw Error(data.detail)
+ out.textContent='Kaydedildi · Kayıt numarası '+data.receipt;form.reset()
+ }catch(err){out.className='error';out.textContent=err.message==='Failed to fetch'?'Sunucuya ulaşılamadı.':err.message}
+ finally{for(const b of form.querySelectorAll('button'))b.disabled=false}
+}
+</script></body></html>

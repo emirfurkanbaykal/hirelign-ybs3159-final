@@ -1,0 +1,444 @@
+{
+  "$defs": {
+    "FieldOfStudy": {
+      "additionalProperties": false,
+      "description": "Departments asked for.",
+      "properties": {
+        "fields": {
+          "description": "Each department as written.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Fields",
+          "type": "array"
+        },
+        "related_accepted": {
+          "description": "True if related fields also count.",
+          "title": "Related Accepted",
+          "type": "boolean"
+        },
+        "required": {
+          "description": "False if only a plus.",
+          "title": "Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "fields",
+        "related_accepted",
+        "required"
+      ],
+      "title": "FieldOfStudy",
+      "type": "object"
+    },
+    "JobPosting": {
+      "additionalProperties": false,
+      "description": "What a job posting asks of the candidate. Marketing, benefits and legal text are not\npart of it.",
+      "properties": {
+        "job_title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The role title as the posting states it. null if it states none.",
+          "title": "Job Title"
+        },
+        "mandatory_skills": {
+          "description": "Skills, tools and knowledge the candidate must have. Short names in the posting's own words, one per item. Empty list if none.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Mandatory Skills",
+          "type": "array"
+        },
+        "preferred_skills": {
+          "description": "Only skills the posting marks as nice to have, a plus or an advantage. Never repeat a mandatory skill. Empty list if none.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Preferred Skills",
+          "type": "array"
+        },
+        "soft_skills": {
+          "description": "Personal and interpersonal qualities such as teamwork or leadership, one per item, as written. Empty list if none.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Soft Skills",
+          "type": "array"
+        },
+        "language_requirements": {
+          "description": "Spoken languages the posting asks for (English, German, ...), each once, with its level if stated. Never list a language in the skills lists. Empty if none.",
+          "items": {
+            "$ref": "#/$defs/LanguageRequirement"
+          },
+          "title": "Language Requirements",
+          "type": "array"
+        },
+        "other_requirements": {
+          "description": "Requirements that are not skills or spoken languages: a degree or field of study, a student status, a portfolio, a hackathon or competition, a certificate, work authorization. One short item each, as written. Empty if none.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Other Requirements",
+          "type": "array"
+        },
+        "minimum_years_of_experience": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Minimum years of experience the posting states, as an integer (the lower number of a range). null if it states no number of years: never guess it from words like senior.",
+          "title": "Minimum Years Of Experience"
+        },
+        "skill_alternatives": {
+          "description": "See rule 10. Empty if none.",
+          "items": {
+            "$ref": "#/$defs/SkillAlternatives"
+          },
+          "title": "Skill Alternatives",
+          "type": "array"
+        },
+        "field_of_study": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldOfStudy"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "See rule 11. null if none."
+        }
+      },
+      "title": "JobPosting",
+      "type": "object"
+    },
+    "LanguageRequirement": {
+      "additionalProperties": false,
+      "description": "A spoken language the posting asks for, with the level when it states one.",
+      "properties": {
+        "name": {
+          "description": "The language as the posting writes it, for example 'English' or 'Almanca'. Only a spoken or written human language, never a programming language.",
+          "title": "Name",
+          "type": "string"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The level the posting states, as a CEFR code: A1, A2, B1, B2, C1 or C2. null if it states no level.",
+          "title": "Level"
+        },
+        "required": {
+          "description": "True if the posting requires the language, false if it is only a plus.",
+          "title": "Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "required"
+      ],
+      "title": "LanguageRequirement",
+      "type": "object"
+    },
+    "MineExperience": {
+      "additionalProperties": false,
+      "description": "How the years of experience entered the score, and what they cost.",
+      "properties": {
+        "required_years": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Required Years"
+        },
+        "found_years": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Found Years"
+        },
+        "verified": {
+          "title": "Verified",
+          "type": "boolean"
+        },
+        "multiplier": {
+          "exclusiveMinimum": 0.0,
+          "maximum": 1.0,
+          "title": "Multiplier",
+          "type": "number"
+        },
+        "loss": {
+          "minimum": 0,
+          "title": "Loss",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "required_years",
+        "found_years",
+        "verified",
+        "multiplier",
+        "loss"
+      ],
+      "title": "MineExperience",
+      "type": "object"
+    },
+    "MineJob": {
+      "additionalProperties": false,
+      "description": "The posting as far as the panel needs it.",
+      "properties": {
+        "title": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Title"
+        }
+      },
+      "required": [
+        "title"
+      ],
+      "title": "MineJob",
+      "type": "object"
+    },
+    "MineRequirement": {
+      "additionalProperties": false,
+      "description": "One requirement of the posting, how the candidate's bank answers it, what it costs.",
+      "properties": {
+        "requirement": {
+          "minLength": 1,
+          "title": "Requirement",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "mandatory",
+            "preferred"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "skill",
+            "language",
+            "options",
+            "field_of_study"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "matched",
+            "near_miss",
+            "level_unknown",
+            "missing"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "closest": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Closest"
+        },
+        "similarity": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Similarity",
+          "type": "number"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evidence"
+        },
+        "loss": {
+          "minimum": 0,
+          "title": "Loss",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "requirement",
+        "kind",
+        "type",
+        "status",
+        "closest",
+        "similarity",
+        "evidence",
+        "loss"
+      ],
+      "title": "MineRequirement",
+      "type": "object"
+    },
+    "SkillAlternatives": {
+      "additionalProperties": false,
+      "description": "Options: one is enough.",
+      "properties": {
+        "options": {
+          "description": "The skills offered, as written.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Options",
+          "type": "array"
+        },
+        "open_ended": {
+          "description": "True if a similar skill also counts.",
+          "title": "Open Ended",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "options",
+        "open_ended"
+      ],
+      "title": "SkillAlternatives",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "The score of the candidate's saved CV against the posting, requirement by requirement.\n\n``evidence_version`` is the version of the saved CV (the name is kept from version 1);\n``posting`` is the reading a tailored CV is made from (never the text of the posting).",
+  "properties": {
+    "schema_version": {
+      "const": 2,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "score": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Score",
+      "type": "integer"
+    },
+    "band": {
+      "enum": [
+        "red",
+        "yellow",
+        "green"
+      ],
+      "title": "Band",
+      "type": "string"
+    },
+    "job": {
+      "$ref": "#/$defs/MineJob"
+    },
+    "posting": {
+      "$ref": "#/$defs/JobPosting"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/MineRequirement"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "experience": {
+      "$ref": "#/$defs/MineExperience"
+    },
+    "evidence_version": {
+      "pattern": "^[0-9a-f]{16}$",
+      "title": "Evidence Version",
+      "type": "string"
+    },
+    "cache_hit": {
+      "title": "Cache Hit",
+      "type": "boolean"
+    },
+    "unscored_requirements": {
+      "items": {
+        "maxLength": 120,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 40,
+      "title": "Unscored Requirements",
+      "type": "array"
+    },
+    "not_counted": {
+      "items": {
+        "maxLength": 120,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 40,
+      "title": "Not Counted",
+      "type": "array"
+    },
+    "unscored_more_count": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Unscored More Count",
+      "type": "integer"
+    },
+    "not_counted_more_count": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Not Counted More Count",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "score",
+    "band",
+    "job",
+    "posting",
+    "requirements",
+    "experience",
+    "evidence_version",
+    "cache_hit"
+  ],
+  "title": "AnalyzeMineResponse",
+  "type": "object"
+}

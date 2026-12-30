@@ -1,0 +1,14 @@
+Veri Analisti
+Örnek Lojistik A.Ş.
+
+Genel Nitelikler ve İş Tanımı
+Örnek Lojistik A.Ş. olarak gıda, otomotiv ve tekstil sektörlerindeki müşterilerimize depo ve dağıtım hizmeti veriyoruz.
+Ekibimize katılacak Veri Analisti, depo verilerini Power BI panolarıyla raporlayacak.
+- SQL ile sorgu yazabilen
+- Python bilgisi olan
+- İngilizce okuduğunu anlayabilen
+
+Aday Kriterleri
+Deneyim: En az 1 yıl deneyimli
+Eğitim Seviyesi: Üniversite (Mezun)
+Bölüm: Endüstri Mühendisliği, İstatistik

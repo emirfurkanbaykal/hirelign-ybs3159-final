@@ -1,0 +1,45 @@
+# Settings of the web interface (read when you run `streamlit run frontend/app.py` from the
+# project folder).
+
+[server]
+# The same limit as FRONTEND_MAX_UPLOAD_MB (default 5), enforced by Streamlit itself as well.
+maxUploadSize = 5
+enableXsrfProtection = true
+
+[browser]
+# No usage statistics leave this machine.
+gatherUsageStats = false
+
+[client]
+# No Python stack traces on the page: the interface shows friendly messages instead.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+# Hirelign: the same colours as the web app (web/css/app.css, dark theme). The fonts are the ones
+# Streamlit ships with: nothing is loaded from a third party.
+base = "dark"
+primaryColor = "#6fa4ff"
+backgroundColor = "#0b1030"
+secondaryBackgroundColor = "#161c4d"
+textColor = "#e8eeff"
+linkColor = "#8fb8ff"
+borderColor = "#2a3170"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.65rem"
+headingFontWeights = [700, 650, 600]
+metricValueFontWeight = 700
+metricValueFontSize = "2rem"
+# Red, yellow and green belong to the traffic light: blue is the colour of everything else.
+greenColor = "#3ddc97"
+yellowColor = "#ffd66b"
+orangeColor = "#ffb454"
+redColor = "#ff6b8b"
+blueColor = "#6fa4ff"
+dataframeHeaderBackgroundColor = "#1b2257"
+
+[theme.sidebar]
+backgroundColor = "#0f1540"
+secondaryBackgroundColor = "#1b2257"
+borderColor = "#2a3170"

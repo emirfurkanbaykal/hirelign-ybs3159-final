@@ -1,0 +1,35 @@
+# Secrets: only .env.example is tracked
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local test material (own CVs, sample PDFs) must never be committed
+local_data/
+
+pytest-out.txt
+hata*.txt
+
+# Engine ZIP output (scripts/package_engine.py)
+dist/
+

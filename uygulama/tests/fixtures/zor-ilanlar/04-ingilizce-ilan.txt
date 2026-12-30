@@ -1,0 +1,20 @@
+Junior Data Engineer – Örnek Bulut A.Ş.
+
+About us
+Örnek Bulut A.Ş. builds cloud software for clients in healthcare, finance and architecture. Our teams work in English and German.
+
+What you'll do
+- Build data pipelines with Apache Airflow
+- Work with our analysts on dashboards
+
+Requirements
+- Bachelor's degree in Computer Science or a related field
+- Good knowledge of Python and SQL
+- English at B2 level or above
+
+Nice to have
+- Experience with Docker
+
+What we offer
+- Private health insurance
+- Remote work two days a week

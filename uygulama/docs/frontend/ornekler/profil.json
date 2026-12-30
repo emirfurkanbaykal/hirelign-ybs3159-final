@@ -1,0 +1,14 @@
+{
+  "id": "c6ff0bec-8e3a-470c-95e0-81b52339aa80",
+  "username": "demo",
+  "email": null,
+  "plan": "free",
+  "is_active": true,
+  "created_at": "2026-12-10T17:47:37",
+  "identity_verified_at": null,
+  "password_changed_at": "2026-12-10T17:47:37.338870",
+  "consent_policy_version": "2026-12",
+  "consent_timestamp": "2026-12-10T17:50:10.903078",
+  "has_password": true,
+  "email_readable": true
+}

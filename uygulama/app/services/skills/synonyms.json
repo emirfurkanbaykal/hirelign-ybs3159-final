@@ -1,0 +1,1847 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "canonical": "python",
+      "aliases": [
+        "python3",
+        "python 3"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "java",
+      "aliases": [
+        "core java",
+        "java se"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "javascript",
+      "aliases": [
+        "js",
+        "java script",
+        "ecmascript"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "typescript",
+      "aliases": [
+        "ts",
+        "type script"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "c",
+      "aliases": [
+        "c language",
+        "c programming",
+        "ansi c",
+        "c programlama"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "c++",
+      "aliases": [
+        "cpp",
+        "c plus plus",
+        "cplusplus"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "c#",
+      "aliases": [
+        "csharp",
+        "c sharp"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "go",
+      "aliases": [
+        "golang",
+        "go lang",
+        "go language"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "rust",
+      "aliases": [
+        "rust lang",
+        "rust language"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "php",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "ruby",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "ruby on rails",
+      "aliases": [
+        "rails",
+        "ror"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "swift",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "kotlin",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "scala",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "dart",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "r",
+      "aliases": [
+        "r language",
+        "r programming",
+        "r programlama"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "matlab",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "sql",
+      "aliases": [
+        "structured query language"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "pl/sql",
+      "aliases": [
+        "plsql",
+        "pl sql"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "t-sql",
+      "aliases": [
+        "tsql",
+        "transact-sql",
+        "transact sql"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "bash",
+      "aliases": [
+        "bash scripting",
+        "bash script"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "powershell",
+      "aliases": [
+        "power shell"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "vba",
+      "aliases": [
+        "visual basic for applications",
+        "excel vba"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "html",
+      "aliases": [
+        "html5",
+        "hypertext markup language"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "css",
+      "aliases": [
+        "css3",
+        "cascading style sheets"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "sass",
+      "aliases": [
+        "scss"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "react",
+      "aliases": [
+        "reactjs",
+        "react.js",
+        "react js"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "react native",
+      "aliases": [
+        "reactnative"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "angular",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "vue.js",
+      "aliases": [
+        "vue",
+        "vuejs",
+        "vue js"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "next.js",
+      "aliases": [
+        "nextjs",
+        "next js"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "nuxt.js",
+      "aliases": [
+        "nuxt",
+        "nuxtjs"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "node.js",
+      "aliases": [
+        "node",
+        "nodejs",
+        "node js"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "express.js",
+      "aliases": [
+        "express",
+        "expressjs"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "nestjs",
+      "aliases": [
+        "nest.js",
+        "nest js"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "django",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "flask",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "fastapi",
+      "aliases": [
+        "fast api"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "spring boot",
+      "aliases": [
+        "springboot"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "spring",
+      "aliases": [
+        "spring framework"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": ".net",
+      "aliases": [
+        "dotnet",
+        "dot net",
+        ".net core",
+        "dotnet core",
+        "net core"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "asp.net",
+      "aliases": [
+        "aspnet",
+        "asp net",
+        "asp.net core"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "laravel",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "symfony",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "jquery",
+      "aliases": [
+        "j query"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "bootstrap",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "tailwind css",
+      "aliases": [
+        "tailwind",
+        "tailwindcss"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "flutter",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "graphql",
+      "aliases": [
+        "graph ql"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "rest api",
+      "aliases": [
+        "rest apis",
+        "restful api",
+        "restful apis",
+        "rest",
+        "restful",
+        "rest api design"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "grpc",
+      "aliases": [
+        "g rpc"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "junit",
+      "aliases": [
+        "j unit"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "pytest",
+      "aliases": [
+        "py.test"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "selenium",
+      "aliases": [
+        "selenium webdriver"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "jest",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "cypress",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "playwright",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "postman",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "numpy",
+      "aliases": [
+        "num py"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "pandas",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "scikit-learn",
+      "aliases": [
+        "sklearn",
+        "scikit learn"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "tensorflow",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "pytorch",
+      "aliases": [
+        "py torch"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "keras",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "opencv",
+      "aliases": [
+        "open cv"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "hugging face",
+      "aliases": [
+        "huggingface"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "langchain",
+      "aliases": [
+        "lang chain"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "postgresql",
+      "aliases": [
+        "postgres",
+        "postgre sql"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "mysql",
+      "aliases": [
+        "my sql"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "mariadb",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "sql server",
+      "aliases": [
+        "mssql",
+        "ms sql",
+        "ms sql server",
+        "microsoft sql server"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "oracle database",
+      "aliases": [
+        "oracle db"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "sqlite",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "mongodb",
+      "aliases": [
+        "mongo",
+        "mongo db"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "redis",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "elasticsearch",
+      "aliases": [
+        "elastic search"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "cassandra",
+      "aliases": [
+        "apache cassandra"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "dynamodb",
+      "aliases": [
+        "dynamo db"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "snowflake",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "bigquery",
+      "aliases": [
+        "big query",
+        "google bigquery"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "apache kafka",
+      "aliases": [
+        "kafka"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "rabbitmq",
+      "aliases": [
+        "rabbit mq"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "apache spark",
+      "aliases": [
+        "spark"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "pyspark",
+      "aliases": [
+        "py spark"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "apache airflow",
+      "aliases": [
+        "airflow"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "hadoop",
+      "aliases": [
+        "apache hadoop"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "dbt",
+      "aliases": [
+        "data build tool"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "power bi",
+      "aliases": [
+        "powerbi",
+        "microsoft power bi",
+        "ms power bi"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "tableau",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "excel",
+      "aliases": [
+        "microsoft excel",
+        "ms excel"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "microsoft office",
+      "aliases": [
+        "ms office",
+        "ofis programları",
+        "office paket programları",
+        "ms ofis",
+        "microsoft ofis"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "powerpoint",
+      "aliases": [
+        "microsoft powerpoint",
+        "ms powerpoint",
+        "power point"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "google sheets",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "sap",
+      "aliases": [
+        "sap erp"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "salesforce",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "hubspot",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "jira",
+      "aliases": [
+        "atlassian jira"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "confluence",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "figma",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "adobe photoshop",
+      "aliases": [
+        "photoshop"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "adobe illustrator",
+      "aliases": [
+        "illustrator"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "adobe xd",
+      "aliases": [
+        "xd"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "google ads",
+      "aliases": [
+        "adwords",
+        "google adwords"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "meta ads",
+      "aliases": [
+        "facebook ads",
+        "meta reklamları",
+        "facebook reklamları"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "google analytics",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "aws",
+      "aliases": [
+        "amazon web services",
+        "amazon aws"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "azure",
+      "aliases": [
+        "microsoft azure"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "gcp",
+      "aliases": [
+        "google cloud",
+        "google cloud platform"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "docker",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "kubernetes",
+      "aliases": [
+        "k8s",
+        "kube"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "terraform",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "ansible",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "jenkins",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "github actions",
+      "aliases": [
+        "gh actions"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "gitlab ci",
+      "aliases": [
+        "gitlab ci/cd"
+      ],
+      "scope": "technology"
+    },
+    {
+      "canonical": "git",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "github",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "gitlab",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "bitbucket",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "linux",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "unix",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "nginx",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "prometheus",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "grafana",
+      "aliases": [],
+      "scope": "technology"
+    },
+    {
+      "canonical": "machine learning",
+      "aliases": [
+        "ml",
+        "makine öğrenmesi",
+        "makine öğrenimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "deep learning",
+      "aliases": [
+        "dl",
+        "derin öğrenme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "artificial intelligence",
+      "aliases": [
+        "ai",
+        "yapay zeka",
+        "yapay zekâ"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "natural language processing",
+      "aliases": [
+        "nlp",
+        "doğal dil işleme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "computer vision",
+      "aliases": [
+        "bilgisayarlı görü",
+        "bilgisayarla görme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "generative ai",
+      "aliases": [
+        "genai",
+        "gen ai",
+        "üretken yapay zeka",
+        "generative artificial intelligence"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "mlops",
+      "aliases": [
+        "ml ops",
+        "machine learning operations"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data science",
+      "aliases": [
+        "veri bilimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data analysis",
+      "aliases": [
+        "veri analizi",
+        "data analytics",
+        "veri analitiği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data engineering",
+      "aliases": [
+        "veri mühendisliği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data visualization",
+      "aliases": [
+        "veri görselleştirme",
+        "data visualisation",
+        "data viz"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data modeling",
+      "aliases": [
+        "veri modelleme",
+        "data modelling"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data warehouse",
+      "aliases": [
+        "data warehousing",
+        "veri ambarı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "etl",
+      "aliases": [
+        "extract transform load"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "big data",
+      "aliases": [
+        "büyük veri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "data mining",
+      "aliases": [
+        "veri madenciliği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "statistics",
+      "aliases": [
+        "istatistik"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "statistical analysis",
+      "aliases": [
+        "istatistiksel analiz"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "business intelligence",
+      "aliases": [
+        "iş zekası",
+        "iş zekâsı",
+        "bi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "a/b testing",
+      "aliases": [
+        "ab testing",
+        "a b testing",
+        "ab testi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "forecasting",
+      "aliases": [
+        "tahminleme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "devops",
+      "aliases": [
+        "dev ops"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ci/cd",
+      "aliases": [
+        "cicd",
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment",
+        "sürekli entegrasyon"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "infrastructure as code",
+      "aliases": [
+        "iac"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "site reliability engineering",
+      "aliases": [
+        "sre"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "microservices",
+      "aliases": [
+        "microservice",
+        "microservice architecture",
+        "mikroservis",
+        "mikroservisler",
+        "mikroservis mimarisi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "cloud computing",
+      "aliases": [
+        "bulut bilişim"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "serverless",
+      "aliases": [],
+      "scope": "general"
+    },
+    {
+      "canonical": "cybersecurity",
+      "aliases": [
+        "cyber security",
+        "siber güvenlik"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "information security",
+      "aliases": [
+        "infosec",
+        "bilgi güvenliği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "unit testing",
+      "aliases": [
+        "unit tests",
+        "birim testi",
+        "birim testleri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "test automation",
+      "aliases": [
+        "automated testing",
+        "test otomasyonu",
+        "otomasyon testi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "manual testing",
+      "aliases": [
+        "manuel test",
+        "manuel testing"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "quality assurance",
+      "aliases": [
+        "qa",
+        "kalite güvence",
+        "kalite güvencesi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "tdd",
+      "aliases": [
+        "test driven development"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "object-oriented programming",
+      "aliases": [
+        "oop",
+        "object oriented programming",
+        "nesne yönelimli programlama",
+        "nesne tabanlı programlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "design patterns",
+      "aliases": [
+        "tasarım desenleri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "system design",
+      "aliases": [
+        "sistem tasarımı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "version control",
+      "aliases": [
+        "sürüm kontrolü",
+        "versiyon kontrolü"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "code review",
+      "aliases": [
+        "kod incelemesi",
+        "kod inceleme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "agile",
+      "aliases": [
+        "çevik",
+        "çevik yöntemler",
+        "agile methodology",
+        "agile methodologies",
+        "çevik yazılım geliştirme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "scrum",
+      "aliases": [],
+      "scope": "general"
+    },
+    {
+      "canonical": "kanban",
+      "aliases": [],
+      "scope": "general"
+    },
+    {
+      "canonical": "project management",
+      "aliases": [
+        "proje yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "product management",
+      "aliases": [
+        "ürün yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ux design",
+      "aliases": [
+        "ux",
+        "user experience",
+        "user experience design",
+        "kullanıcı deneyimi tasarımı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ui design",
+      "aliases": [
+        "ui",
+        "user interface design",
+        "arayüz tasarımı",
+        "kullanıcı arayüzü tasarımı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ui/ux design",
+      "aliases": [
+        "ui ux",
+        "ui ux design"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "graphic design",
+      "aliases": [
+        "grafik tasarım"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "erp",
+      "aliases": [
+        "enterprise resource planning",
+        "erp sistemleri",
+        "erp systems",
+        "kurumsal kaynak planlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "crm",
+      "aliases": [
+        "customer relationship management",
+        "müşteri ilişkileri yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "financial reporting",
+      "aliases": [
+        "finansal raporlama",
+        "mali raporlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "financial analysis",
+      "aliases": [
+        "finansal analiz",
+        "mali analiz"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "accounting",
+      "aliases": [
+        "muhasebe"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "budgeting",
+      "aliases": [
+        "bütçeleme",
+        "bütçe yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ifrs",
+      "aliases": [
+        "uluslararası finansal raporlama standartları"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "payroll",
+      "aliases": [
+        "bordro",
+        "bordro yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "tax compliance",
+      "aliases": [
+        "vergi uyumu"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "recruitment",
+      "aliases": [
+        "işe alım",
+        "işe alım süreç yönetimi",
+        "recruiting",
+        "talent acquisition",
+        "işe alım süreçleri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "hr administration",
+      "aliases": [
+        "özlük işlemleri",
+        "personnel administration",
+        "özlük"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "performance management",
+      "aliases": [
+        "performans yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "labor law",
+      "aliases": [
+        "iş hukuku",
+        "employment law",
+        "çalışma hukuku"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "inventory management",
+      "aliases": [
+        "stok yönetimi",
+        "stock management",
+        "envanter yönetimi",
+        "stock control"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "supplier management",
+      "aliases": [
+        "tedarikçi yönetimi",
+        "vendor management",
+        "tedarikçi ilişkileri yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "procurement",
+      "aliases": [
+        "satın alma",
+        "purchasing"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "supply chain management",
+      "aliases": [
+        "tedarik zinciri yönetimi",
+        "scm",
+        "supply chain",
+        "tedarik zinciri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "logistics",
+      "aliases": [
+        "lojistik"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "logistics planning",
+      "aliases": [
+        "lojistik planlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "warehouse management",
+      "aliases": [
+        "depo yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "demand planning",
+      "aliases": [
+        "talep planlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "digital marketing",
+      "aliases": [
+        "dijital pazarlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "seo",
+      "aliases": [
+        "search engine optimization",
+        "arama motoru optimizasyonu"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "sem",
+      "aliases": [
+        "search engine marketing",
+        "arama motoru pazarlaması"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "content marketing",
+      "aliases": [
+        "içerik pazarlaması"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "email marketing",
+      "aliases": [
+        "e-posta pazarlaması",
+        "e-mail marketing",
+        "eposta pazarlaması"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "social media marketing",
+      "aliases": [
+        "sosyal medya pazarlaması"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "social media management",
+      "aliases": [
+        "sosyal medya yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "copywriting",
+      "aliases": [
+        "metin yazarlığı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "sales",
+      "aliases": [
+        "satış"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "b2b sales",
+      "aliases": [
+        "b2b satış",
+        "business to business sales"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "customer service",
+      "aliases": [
+        "müşteri hizmetleri",
+        "müşteri hizmeti"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "customer support",
+      "aliases": [
+        "müşteri desteği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "negotiation",
+      "aliases": [
+        "müzakere"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "presentation skills",
+      "aliases": [
+        "sunum becerisi",
+        "sunum becerileri",
+        "sunum yapma"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "public speaking",
+      "aliases": [
+        "topluluk önünde konuşma"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "technical writing",
+      "aliases": [
+        "teknik yazarlık"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "business analysis",
+      "aliases": [
+        "iş analizi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "risk management",
+      "aliases": [
+        "risk yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "change management",
+      "aliases": [
+        "değişim yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "strategic planning",
+      "aliases": [
+        "stratejik planlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "six sigma",
+      "aliases": [
+        "altı sigma"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "teamwork",
+      "aliases": [
+        "takım çalışması",
+        "ekip çalışması",
+        "team work",
+        "team player",
+        "takım oyuncusu"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "communication",
+      "aliases": [
+        "iletişim",
+        "iletişim becerileri",
+        "communication skills",
+        "güçlü iletişim",
+        "effective communication"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "leadership",
+      "aliases": [
+        "liderlik",
+        "leadership skills",
+        "liderlik becerileri"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "problem solving",
+      "aliases": [
+        "problem çözme",
+        "problem çözme becerisi",
+        "sorun çözme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "analytical thinking",
+      "aliases": [
+        "analitik düşünme",
+        "analitik düşünce",
+        "analytical skills",
+        "analitik beceri",
+        "analitik düşünme becerisi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "critical thinking",
+      "aliases": [
+        "eleştirel düşünme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "time management",
+      "aliases": [
+        "zaman yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "adaptability",
+      "aliases": [
+        "uyum yeteneği",
+        "adaptasyon",
+        "uyum sağlama"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "creativity",
+      "aliases": [
+        "yaratıcılık",
+        "yaratıcı düşünme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "attention to detail",
+      "aliases": [
+        "detaycılık",
+        "detay odaklılık",
+        "detay odaklı"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "responsibility",
+      "aliases": [
+        "sorumluluk",
+        "sorumluluk sahibi",
+        "sorumluluk bilinci"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "ownership",
+      "aliases": [
+        "sahiplenme",
+        "sense of ownership"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "mentoring",
+      "aliases": [
+        "mentorluk"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "emotional intelligence",
+      "aliases": [
+        "duygusal zeka"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "stress management",
+      "aliases": [
+        "stres yönetimi"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "decision making",
+      "aliases": [
+        "karar verme"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "collaboration",
+      "aliases": [
+        "işbirliği"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "english",
+      "aliases": [
+        "ingilizce",
+        "english language",
+        "ingilizce dili"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "turkish",
+      "aliases": [
+        "türkçe",
+        "turkish language",
+        "türkçe dili"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "german",
+      "aliases": [
+        "almanca",
+        "deutsch"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "french",
+      "aliases": [
+        "fransızca",
+        "français"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "spanish",
+      "aliases": [
+        "ispanyolca",
+        "español"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "arabic",
+      "aliases": [
+        "arapça"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "russian",
+      "aliases": [
+        "rusça"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "italian",
+      "aliases": [
+        "italyanca"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "chinese",
+      "aliases": [
+        "çince",
+        "mandarin"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "japanese",
+      "aliases": [
+        "japonca"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "customer lifetime value",
+      "aliases": [
+        "cltv",
+        "clv",
+        "cltv modelleme",
+        "cltv modeling",
+        "cltv modelling",
+        "clv modeling",
+        "customer lifetime value modeling",
+        "customer lifetime value modelling",
+        "müşteri yaşam boyu değeri",
+        "müşteri yaşam boyu değeri modelleme",
+        "musteri yasam boyu degeri",
+        "yaşam boyu değer"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "rfm analysis",
+      "aliases": [
+        "rfm",
+        "rfm analizi",
+        "rfm segmentasyonu",
+        "rfm segmentation",
+        "rfm segmentasyon"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "customer segmentation",
+      "aliases": [
+        "müşteri segmentasyonu",
+        "musteri segmentasyonu",
+        "müşteri segmentasyon",
+        "customer segmentation modeling"
+      ],
+      "scope": "general"
+    },
+    {
+      "canonical": "churn prediction",
+      "aliases": [
+        "churn analizi",
+        "churn modelleme",
+        "churn modeling",
+        "müşteri kaybı tahmini",
+        "churn analysis"
+      ],
+      "scope": "general"
+    }
+  ]
+}

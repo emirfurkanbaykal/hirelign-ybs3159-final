@@ -1,0 +1,41 @@
+{
+  "kimlik": "07-numarali-basliklar",
+  "kalip": "Numaralı başlıklar (\"1. Hakkımızda\", \"2. Görev ve Sorumluluklar\", \"3. Aranan Nitelikler\", \"4) Yan Haklar\"); görevde araç ve kişisel beceri, tanıtımda ve yan haklarda sektör (F4 ET-1 kalanları)",
+  "et": ["ET-1"],
+  "metin": "07-numarali-basliklar.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Veri Analisti",
+      "mandatory_skills": ["Python", "SQL", "Docker"],
+      "preferred_skills": [],
+      "soft_skills": ["İletişim becerisi"],
+      "language_requirements": [
+        {"name": "İngilizce", "level": null, "required": true}
+      ],
+      "other_requirements": [],
+      "minimum_years_of_experience": null,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği", "Sağlık"], "related_accepted": false, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["Python", "SQL"],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "languages": ["İngilizce"],
+    "other_requirements": [],
+    "field_of_study": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği"],
+    "minimum_years_of_experience": null
+  },
+  "olmamasi_gerekenler": ["Docker", "Sağlık", "İletişim becerisi"],
+  "kosul_sayilmayanlar": ["Docker", "İletişim becerisi", "Sağlık"],
+  "skorlanabilir_kosul_sayisi": 4,
+  "gercek_model_beklentisi": [
+    "Docker zorunlu çıkmaz: yalnız \"2. Görev ve Sorumluluklar\" altında geçiyor; \"Koşul sayılmayanlar\" satırında görünür.",
+    "İletişim becerisi \"Skora girmeyen koşullar\" kutusunda değil, \"Koşul sayılmayanlar\" satırında (yalnız görevde geçiyor).",
+    "Bölüm satırı \"Bilgisayar Mühendisliği / Yazılım Mühendisliği\"; sağlık bölüm olarak çıkmaz (tanıtım ve yan haklar).",
+    "Dil satırı İngilizce, seviye yazmıyor (\"iyi derecede\" seviyeye çevrilmez, E33).",
+    "Takım çalışması kişisel beceri olarak \"Skora girmeyen koşullar\" kutusunda görünebilir (gereksinim bölümünde geçiyor)."
+  ]
+}

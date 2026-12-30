@@ -1,0 +1,3 @@
+Örnek Yazılım A.Ş. – Mobil Uygulama Geliştirici
+
+Örnek Yazılım A.Ş., perakende ve bankacılık sektörlerine mobil uygulama geliştiren bir ekiptir. Ekibimize katılacak arkadaşımız Kotlin ile Android uygulamalarımızı geliştirecek ve Firebase servislerini yönetecek. Bu pozisyon için Kotlin ve Android SDK bilen, Git kullanmayı bilen, bilgisayar veya yazılım mühendisliği bölümlerinden mezun adaylar arıyoruz. En az 2 yıl mobil uygulama deneyimi olan adaylar tercih sebebidir. Takım çalışmasına yatkın olmak gerekir. Çalışma saatleri esnektir, yemek kartı sağlanır.

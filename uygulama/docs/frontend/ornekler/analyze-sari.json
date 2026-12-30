@@ -1,0 +1,72 @@
+{
+  "job": {
+    "job_title": "Senior Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS"
+    ],
+    "soft_skills": [],
+    "language_requirements": [],
+    "other_requirements": [],
+    "minimum_years_of_experience": 7
+  },
+  "scoring": {
+    "score": 72,
+    "missing_critical_skills": [],
+    "improvable_points": [
+      "Kubernetes",
+      "AWS"
+    ],
+    "rationale": "Skor %72: 4/4 zorunlu beceri karşılanıyor; 0/2 tercih edilen beceri karşılanıyor (eksik: Kubernetes, AWS); deneyim 5,8 yıl, aranan 7 yıl; skor %90 ile çarpıldı.",
+    "breakdown": {
+      "mandatory_total": 4,
+      "mandatory_met": 4,
+      "preferred_total": 2,
+      "preferred_met": 0,
+      "skill_score": 80.0,
+      "critical_penalty": 0.0,
+      "partial_credit": 0.0,
+      "judge_matched": 0,
+      "experience": {
+        "required_years": 7,
+        "found_years": 5.75,
+        "verified": true,
+        "multiplier": 0.901786
+      },
+      "ceiling_applied": false,
+      "cap_applied": false,
+      "raw_score": 72.1429,
+      "gaps": [
+        {
+          "requirement": "Kubernetes",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "AWS",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "score": 72,
+    "status": "WARNING_ACTIVE",
+    "color_code": "YELLOW",
+    "user_message": "Başvurabilirsiniz, ancak dikkatli olun: uyum skorunuz %72. Deneyim süreniz 5,8 yıl; ilan en az 7 yıl istiyor. İlgili deneyiminizi CV'nizde daha net gösterin.",
+    "optimization_unlocked": false,
+    "borderline": null
+  },
+  "optimization_allowed": true
+}

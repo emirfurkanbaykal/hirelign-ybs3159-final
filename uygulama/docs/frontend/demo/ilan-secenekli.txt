@@ -1,0 +1,10 @@
+Backend Geliştirici
+
+Aranan nitelikler:
+- Python, Java vb. bir programlama dilinde en az 3 yıl deneyim
+- PostgreSQL
+- Docker
+- Computer Engineering veya ilgili bölümlerden mezun
+
+Tercih sebebi:
+- Kubernetes

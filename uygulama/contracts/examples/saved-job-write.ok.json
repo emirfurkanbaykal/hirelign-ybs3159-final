@@ -1,0 +1,80 @@
+{
+  "url": "https://www.kariyer.net/is-ilani/ornek-veri-a-s-veri-analisti-stajyeri-1234567",
+  "title": "Veri Analisti Stajyeri",
+  "company": "Örnek Veri A.Ş.",
+  "analysis": {
+    "analysis_version": 1,
+    "score": 45,
+    "requirements": [
+      {
+        "requirement": "Power BI",
+        "kind": "mandatory",
+        "type": "skill",
+        "status": "missing",
+        "closest": null,
+        "loss": 37
+      },
+      {
+        "requirement": "İngilizce (B2)",
+        "kind": "preferred",
+        "type": "language",
+        "status": "level_unknown",
+        "closest": "İngilizce (iyi)",
+        "loss": 10
+      },
+      {
+        "requirement": "Tableau",
+        "kind": "preferred",
+        "type": "skill",
+        "status": "near_miss",
+        "closest": "Power Query",
+        "loss": 8
+      },
+      {
+        "requirement": "Python",
+        "kind": "mandatory",
+        "type": "skill",
+        "status": "matched",
+        "closest": null,
+        "loss": 0
+      },
+      {
+        "requirement": "SQL",
+        "kind": "mandatory",
+        "type": "skill",
+        "status": "matched",
+        "closest": null,
+        "loss": 0
+      }
+    ],
+    "experience": {
+      "required_years": null,
+      "found_years": null,
+      "loss": 0
+    }
+  },
+  "posting": {
+    "job_title": "Veri Analisti Stajyeri",
+    "mandatory_skills": [
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Tableau"
+    ],
+    "soft_skills": [],
+    "language_requirements": [
+      {
+        "name": "İngilizce",
+        "level": "B2",
+        "required": false
+      }
+    ],
+    "other_requirements": [],
+    "minimum_years_of_experience": null,
+    "skill_alternatives": [],
+    "field_of_study": null,
+    "not_counted": []
+  }
+}

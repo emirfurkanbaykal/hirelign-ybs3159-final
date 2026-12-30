@@ -1,0 +1,76 @@
+{
+  "job": {
+    "job_title": "Senior Backend Developer",
+    "mandatory_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS"
+    ],
+    "soft_skills": [
+      "Team player",
+      "Communication",
+      "Ownership"
+    ],
+    "language_requirements": [],
+    "other_requirements": [],
+    "minimum_years_of_experience": 3
+  },
+  "scoring": {
+    "score": 80,
+    "missing_critical_skills": [],
+    "improvable_points": [
+      "Kubernetes",
+      "AWS"
+    ],
+    "rationale": "Skor %80: 4/4 zorunlu beceri karşılanıyor; 0/2 tercih edilen beceri karşılanıyor (eksik: Kubernetes, AWS); 3 yıllık deneyim koşulu karşılanıyor.",
+    "breakdown": {
+      "mandatory_total": 4,
+      "mandatory_met": 4,
+      "preferred_total": 2,
+      "preferred_met": 0,
+      "skill_score": 80.0,
+      "critical_penalty": 0.0,
+      "partial_credit": 0.0,
+      "judge_matched": 0,
+      "experience": {
+        "required_years": 3,
+        "found_years": 5.75,
+        "verified": true,
+        "multiplier": 1.0
+      },
+      "ceiling_applied": false,
+      "cap_applied": false,
+      "raw_score": 80.0,
+      "gaps": [
+        {
+          "requirement": "Kubernetes",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "AWS",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "score": 80,
+    "status": "APPROVED",
+    "color_code": "GREEN",
+    "user_message": "Harika, güçlü bir eşleşme! Uyum skorunuz %80. CV optimizasyonu adımının kilidi açıldı: CV'nizi bu ilana göre en iyi hâline getirebilirsiniz. CV'nizde şu tercih edilen becerilere de yer verebilirseniz (varsa) şansınız daha da artar: Kubernetes, AWS. Skorunuz bir alt bandın sınırına 1 puan uzaklıkta: bu sonucu kesin değil, yaklaşık kabul edin.",
+    "optimization_unlocked": true,
+    "borderline": "down"
+  },
+  "optimization_allowed": true
+}

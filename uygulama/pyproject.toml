@@ -1,0 +1,34 @@
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tables of data, one row per line: easier to check by eye than wrapped.
+"app/services/interview/pool_data.py" = ["E501"]
+"tests/interview_samples.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "live: calls the real LLM API (needs OPENAI_API_KEY in .env; run with --live)",
+    "slow: a test file that takes seconds (real PDFs, the whole API, Streamlit pages); the list is tests/speed.py",
+    "fast: every other test file; `pytest -m fast` is the quick check",
+]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["app", "frontend", "scripts", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["reportlab.*", "weasyprint.*"]
+ignore_missing_imports = true

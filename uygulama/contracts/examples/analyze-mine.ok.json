@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "score": 45,
+  "band": "red",
+  "job": {
+    "title": "Veri Analisti Stajyeri"
+  },
+  "posting": {
+    "job_title": "Veri Analisti Stajyeri",
+    "mandatory_skills": [
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Tableau"
+    ],
+    "soft_skills": [],
+    "language_requirements": [
+      {
+        "name": "İngilizce",
+        "level": "B2",
+        "required": false
+      }
+    ],
+    "other_requirements": [],
+    "minimum_years_of_experience": null,
+    "skill_alternatives": [],
+    "field_of_study": null,
+    "not_counted": []
+  },
+  "requirements": [
+    {
+      "requirement": "Power BI",
+      "kind": "mandatory",
+      "type": "skill",
+      "status": "missing",
+      "closest": null,
+      "similarity": 0.0,
+      "evidence": null,
+      "loss": 37
+    },
+    {
+      "requirement": "İngilizce (B2)",
+      "kind": "preferred",
+      "type": "language",
+      "status": "level_unknown",
+      "closest": "İngilizce (iyi)",
+      "similarity": 0.0,
+      "evidence": null,
+      "loss": 10
+    },
+    {
+      "requirement": "Tableau",
+      "kind": "preferred",
+      "type": "skill",
+      "status": "near_miss",
+      "closest": "Power Query",
+      "similarity": 0.72,
+      "evidence": null,
+      "loss": 8
+    },
+    {
+      "requirement": "Python",
+      "kind": "mandatory",
+      "type": "skill",
+      "status": "matched",
+      "closest": null,
+      "similarity": 1.0,
+      "evidence": "Python ile haftalık satış raporları hazırladım.",
+      "loss": 0
+    },
+    {
+      "requirement": "SQL",
+      "kind": "mandatory",
+      "type": "skill",
+      "status": "matched",
+      "closest": null,
+      "similarity": 1.0,
+      "evidence": "SQL",
+      "loss": 0
+    }
+  ],
+  "experience": {
+    "required_years": null,
+    "found_years": null,
+    "verified": true,
+    "multiplier": 1.0,
+    "loss": 0
+  },
+  "evidence_version": "3f9a0c1d2e4b5a6f",
+  "cache_hit": false
+}

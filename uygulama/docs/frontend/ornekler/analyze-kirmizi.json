@@ -1,0 +1,105 @@
+{
+  "job": {
+    "job_title": "Frontend Engineer",
+    "mandatory_skills": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "GraphQL"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Figma"
+    ],
+    "soft_skills": [],
+    "language_requirements": [],
+    "other_requirements": [],
+    "minimum_years_of_experience": 5
+  },
+  "scoring": {
+    "score": 0,
+    "missing_critical_skills": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "GraphQL"
+    ],
+    "improvable_points": [
+      "Next.js",
+      "Figma"
+    ],
+    "rationale": "Skor %0: hiçbir zorunlu beceri karşılanmıyor (0/4); eksik kritik beceri: React, TypeScript, CSS, GraphQL (-30 puan); 0/2 tercih edilen beceri karşılanıyor (eksik: Next.js, Figma); 5 yıllık deneyim koşulu karşılanıyor.",
+    "breakdown": {
+      "mandatory_total": 4,
+      "mandatory_met": 0,
+      "preferred_total": 2,
+      "preferred_met": 0,
+      "skill_score": 0.0,
+      "critical_penalty": 30.0,
+      "partial_credit": 0.0,
+      "judge_matched": 0,
+      "experience": {
+        "required_years": 5,
+        "found_years": 5.75,
+        "verified": true,
+        "multiplier": 1.0
+      },
+      "ceiling_applied": false,
+      "cap_applied": false,
+      "raw_score": 0.0,
+      "gaps": [
+        {
+          "requirement": "React",
+          "kind": "mandatory",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "TypeScript",
+          "kind": "mandatory",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "CSS",
+          "kind": "mandatory",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "GraphQL",
+          "kind": "mandatory",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "Next.js",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        },
+        {
+          "requirement": "Figma",
+          "kind": "preferred",
+          "closest": null,
+          "similarity": 0.0,
+          "type": "skill"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "score": 0,
+    "status": "LOCKED",
+    "color_code": "RED",
+    "user_message": "Bu ilana başvurmanızı önermiyoruz. Uyum skorunuz %0; ilanın aradığı becerilerde ve gereksinimlerde ciddi eksikleriniz var. Eksik kritik beceriler: React, TypeScript, CSS, GraphQL. Başvurmak yerine bu becerileri geliştirmeye ya da profilinize daha uygun bir ilana yönelmeye odaklanın.",
+    "optimization_unlocked": false,
+    "borderline": null
+  },
+  "optimization_allowed": false
+}

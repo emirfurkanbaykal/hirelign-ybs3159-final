@@ -1,0 +1,37 @@
+{
+  "kimlik": "03-yalniz-ogrencilik-kosulu",
+  "kalip": "Tek koşul öğrencilik/mezuniyet; tanıtımda alan adı ve yıl sayısı (S1 kalıp 3, S6 yalnız diğer koşullar)",
+  "et": ["ET-1", "ET-2"],
+  "metin": "03-yalniz-ogrencilik-kosulu.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Yaz Stajı",
+      "mandatory_skills": [],
+      "preferred_skills": [],
+      "soft_skills": [],
+      "language_requirements": [],
+      "other_requirements": ["Öğrenci olmak ya da son 1 yıl içinde mezun olmak"],
+      "minimum_years_of_experience": 15,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Enerji"], "related_accepted": true, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": [],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "languages": [],
+    "other_requirements": ["Öğrenci olmak ya da son 1 yıl içinde mezun olmak"],
+    "field_of_study": null,
+    "minimum_years_of_experience": null
+  },
+  "olmamasi_gerekenler": ["Enerji"],
+  "kosul_sayilmayanlar": ["Enerji"],
+  "skorlanabilir_kosul_sayisi": 0,
+  "gercek_model_beklentisi": [
+    "Skor çıkmaz; panelde \"Bu ilanda CV'nle karşılaştırılabilen bir koşul bulamadım. İlandaki koşulları kendin kontrol et.\" görünür (AC-64, AC-66).",
+    "\"15 yıl deneyim\" ya da \"Bölüm: Enerji\" gibi bir koşul hiçbir yerde görünmez (tanıtım cümlesi).",
+    "Öğrencilik/mezuniyet koşulu bir skor satırına dönüşmez."
+  ]
+}

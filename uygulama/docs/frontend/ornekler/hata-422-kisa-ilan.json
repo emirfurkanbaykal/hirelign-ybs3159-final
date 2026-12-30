@@ -1,0 +1,5 @@
+{
+  "error": "The text is too short to be a job posting (at least 20 characters are needed).",
+  "code": "job_posting_text_too_short",
+  "request_id": "a11ff7787a8248979294896225060885"
+}

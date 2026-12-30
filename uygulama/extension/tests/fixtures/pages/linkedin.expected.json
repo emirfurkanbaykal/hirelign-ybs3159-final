@@ -1,0 +1,6 @@
+{
+  "title": "Kıdemli Veri Mühendisi",
+  "company": "Örnek Analitik A.Ş.",
+  "body": "Örnek Analitik A.Ş. bünyesindeki veri platformu ekibi, farklı kaynaklardan gelen yüksek hacimli olay akışlarını güvenilir biçimde işleyen dağıtık boru hatları kurmaktadır. Bu rolde, gerçek zamanlı veri ambarı katmanlarının tasarlanması ve mevcut ETL süreçlerinin modernize edilmesi sorumluluğunu üstleneceksiniz.\nÜrün ve veri bilimi ekipleriyle yakın çalışarak veri kalitesi standartlarını belirleyecek, şema evrimi politikalarını yönetecek ve sorgu performansını iyileştireceksiniz. Ayrıca bulut maliyetlerini gözeten bölümleme stratejileri geliştirerek sistemin sürdürülebilirliğini destekleyeceksiniz.\nAranan Nitelikler\nBilgisayar mühendisliği veya ilgili sayısal alanlarda lisans derecesi\nPython ve SQL dillerinde en az dört yıl aktif geliştirme deneyimi\nDağıtık veri işleme motorları ve akış mimarileri konusunda pratik bilgi\nVeri modelleme, şema tasarımı ve performans izleme araçlarına hakimiyet\nEkip içi teknik dokümantasyon hazırlama ve kod gözden geçirme alışkanlığı",
+  "source": "adapter"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "7490a2f4-d9c1-4d27-b5ec-4411a5d1b1dd",
+  "username": "demo",
+  "plan": "free",
+  "monthly_token_quota": 100000,
+  "consent_policy_version": null,
+  "consent_timestamp": null,
+  "consent_required": true
+}

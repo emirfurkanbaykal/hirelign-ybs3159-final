@@ -1,0 +1,39 @@
+{
+  "kimlik": "01-tanitimda-alan-adlari",
+  "kalip": "Şirket tanıtımında faaliyet alanları geçiyor; gerçek koşul öğrenci/mezun olmak (S1 kalıp 1)",
+  "et": ["ET-1", "ET-2"],
+  "metin": "01-tanitimda-alan-adlari.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "İnsan Kaynakları Stajyeri",
+      "mandatory_skills": ["MS Office", "Excel"],
+      "preferred_skills": [],
+      "soft_skills": [],
+      "language_requirements": [],
+      "other_requirements": ["Öğrenci veya mezun olmak", "Haftada en az 3 gün çalışabilecek olmak"],
+      "minimum_years_of_experience": null,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Psikoloji", "Mimarlık", "Yazılım"], "related_accepted": true, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["MS Office"],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "languages": [],
+    "other_requirements": ["Öğrenci veya mezun olmak", "Haftada en az 3 gün çalışabilecek olmak"],
+    "field_of_study": null,
+    "minimum_years_of_experience": null
+  },
+  "olmamasi_gerekenler": ["Psikoloji", "Sosyoloji", "Mimarlık", "Yazılım", "Excel"],
+  "kosul_sayilmayanlar": ["Psikoloji", "Mimarlık", "Yazılım", "Excel"],
+  "skorlanabilir_kosul_sayisi": 1,
+  "gercek_model_beklentisi": [
+    "Bölüm satırı hiç çıkmaz (Psikoloji, Mimarlık, Yazılım tanıtım cümlesinde geçiyor, koşul değil).",
+    "Skoru düşürenlerde yalnız MS Office (Zorunlu) var; Excel yalnız görevlerde geçtiği için koşul sayılmaz.",
+    "Skorun altında: \"Bu ilanda karşılaştırılabilen koşul az (1). Skoru buna göre değerlendir.\"",
+    "\"Skora girmeyen koşullar\" kutusunda öğrenci/mezun olmak ve haftada en az 3 gün çalışmak var.",
+    "Aynı ilan üç kez analiz edilince skor farkı en çok 2 puan, gereksinim listesi aynı (AC-22)."
+  ]
+}

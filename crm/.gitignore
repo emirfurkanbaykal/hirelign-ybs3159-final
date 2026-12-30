@@ -1,0 +1,8 @@
+local_data/
+.env
+.venv/
+__pycache__/
+tmp*/
+*.db
+*.db-*
+*.pyc

@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "score": 0,
+  "band": "red",
+  "job": {
+    "title": "İnsan Kaynakları Stajyeri"
+  },
+  "posting": {
+    "job_title": "İnsan Kaynakları Stajyeri",
+    "mandatory_skills": [
+      "MS Office"
+    ],
+    "preferred_skills": [],
+    "soft_skills": [],
+    "language_requirements": [],
+    "other_requirements": [
+      "Öğrenci veya mezun olmak",
+      "Haftada en az 3 gün çalışabilecek olmak"
+    ],
+    "minimum_years_of_experience": null,
+    "skill_alternatives": [],
+    "field_of_study": null,
+    "not_counted": [
+      "Psikoloji",
+      "Mimarlık",
+      "Yazılım",
+      "Excel"
+    ]
+  },
+  "requirements": [
+    {
+      "requirement": "MS Office",
+      "kind": "mandatory",
+      "type": "skill",
+      "status": "missing",
+      "closest": null,
+      "similarity": 0.0,
+      "evidence": null,
+      "loss": 100
+    }
+  ],
+  "experience": {
+    "required_years": null,
+    "found_years": null,
+    "verified": true,
+    "multiplier": 1.0,
+    "loss": 0
+  },
+  "evidence_version": "3f9a0c1d2e4b5a6f",
+  "cache_hit": false,
+  "unscored_requirements": [
+    "Öğrenci veya mezun olmak",
+    "Haftada en az 3 gün çalışabilecek olmak"
+  ],
+  "not_counted": [
+    "Psikoloji",
+    "Mimarlık",
+    "Yazılım",
+    "Excel"
+  ]
+}

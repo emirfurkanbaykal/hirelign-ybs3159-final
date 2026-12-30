@@ -1,0 +1,41 @@
+{
+  "kimlik": "04-ingilizce-ilan",
+  "kalip": "İngilizce ilan; tanıtımda sektörler ve ekip dilleri, görevlerde araç adı (S1 kalıp 4)",
+  "et": ["ET-1"],
+  "metin": "04-ingilizce-ilan.txt",
+  "sahte_model_cevabi": {
+    "is_job_posting": true,
+    "job_posting": {
+      "job_title": "Junior Data Engineer",
+      "mandatory_skills": ["Python", "SQL", "Apache Airflow"],
+      "preferred_skills": ["Docker"],
+      "soft_skills": [],
+      "language_requirements": [
+        {"name": "English", "level": "B2", "required": true},
+        {"name": "German", "level": null, "required": true}
+      ],
+      "other_requirements": ["Bachelor's degree"],
+      "minimum_years_of_experience": null,
+      "skill_alternatives": [],
+      "field_of_study": {"fields": ["Computer Science", "Healthcare", "Finance", "Architecture"], "related_accepted": true, "required": true}
+    }
+  },
+  "beklenen": {
+    "mandatory_skills": ["Python", "SQL"],
+    "preferred_skills": ["Docker"],
+    "soft_skills": [],
+    "languages": ["English"],
+    "other_requirements": ["Bachelor's degree"],
+    "field_of_study": ["Computer Science"],
+    "minimum_years_of_experience": null
+  },
+  "olmamasi_gerekenler": ["Healthcare", "Finance", "Architecture", "German", "Apache Airflow"],
+  "kosul_sayilmayanlar": ["Healthcare", "Finance", "Architecture", "German", "Apache Airflow"],
+  "skorlanabilir_kosul_sayisi": 5,
+  "gercek_model_beklentisi": [
+    "Dil satırında yalnız English (B2); German çıkmaz (tanıtım cümlesi).",
+    "Bölüm satırı yalnız Computer Science (or a related field); healthcare, finance, architecture çıkmaz.",
+    "Apache Airflow zorunlu çıkmaz (yalnız görevlerde); Docker Tercih.",
+    "Panel metinleri Türkçe kalır (dil: tr)."
+  ]
+}

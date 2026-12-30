@@ -1,0 +1,439 @@
+{
+  "decision": {
+    "score": 80,
+    "status": "APPROVED",
+    "color_code": "GREEN",
+    "user_message": "Harika, güçlü bir eşleşme! Uyum skorunuz %80. CV optimizasyonu adımının kilidi açıldı: CV'nizi bu ilana göre en iyi hâline getirebilirsiniz. CV'nizde şu tercih edilen becerilere de yer verebilirseniz (varsa) şansınız daha da artar: Kubernetes, AWS. Skorunuz bir alt bandın sınırına 1 puan uzaklıkta: bu sonucu kesin değil, yaklaşık kabul edin.",
+    "optimization_unlocked": true,
+    "borderline": "down"
+  },
+  "outcome": {
+    "cv": {
+      "contact": {
+        "full_name": "Ayşe Yılmaz",
+        "email": "ayse.yilmaz@example.com",
+        "phone": "+90 532 000 00 00",
+        "location": "İstanbul, Türkiye",
+        "linkedin_url": "https://www.linkedin.com/in/ayse-test",
+        "github_url": "https://github.com/ayse-test",
+        "website_url": null
+      },
+      "summary": "Backend developer with experience building Python APIs.",
+      "education": [
+        {
+          "institution": "Örnek Üniversitesi",
+          "degree": "BSc",
+          "field_of_study": "Computer Engineering",
+          "location": "Ankara",
+          "start_date": "2013-09",
+          "end_date": "2017-06",
+          "gpa": "3.4/4.0",
+          "highlights": [
+            "Faculty honor list",
+            "Thesis on distributed caching"
+          ]
+        }
+      ],
+      "work_experience": [
+        {
+          "company": "Globex Ltd",
+          "job_title": "Backend Developer",
+          "location": null,
+          "subtitle": null,
+          "start_date": "2022-09",
+          "end_date": "Present",
+          "bullet_points": [
+            "Developed REST APIs in Python with FastAPI for 20 internal teams.",
+            "Reduced report generation from 12 minutes to 3 minutes by rewriting SQL queries.",
+            "Packaged services with Docker."
+          ]
+        },
+        {
+          "company": "Acme Corp",
+          "job_title": "Junior Developer",
+          "location": null,
+          "subtitle": null,
+          "start_date": "2021-06",
+          "end_date": "2022-08",
+          "bullet_points": [
+            "Maintained internal REST APIs written in Python.",
+            "Wrote unit tests with pytest."
+          ]
+        },
+        {
+          "company": "Initech",
+          "job_title": "Intern",
+          "location": null,
+          "subtitle": null,
+          "start_date": "2021-01",
+          "end_date": "2021-05",
+          "bullet_points": []
+        }
+      ],
+      "skills": {
+        "technical_skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "soft_skills": [
+          "Teamwork"
+        ],
+        "categories": [],
+        "user_attested": [],
+        "user_attested_languages": []
+      },
+      "projects": [
+        {
+          "name": "Bike Demand Forecast",
+          "description": "Demand forecasting model for city bike stations.",
+          "technologies": [
+            "Python",
+            "scikit-learn"
+          ],
+          "url": "https://github.com/ayse-test/bike-demand",
+          "role": null,
+          "organization_or_supervisor": null,
+          "start_date": null,
+          "end_date": null,
+          "bullet_points": [
+            "Reached a 12 % lower error than the baseline."
+          ]
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Cloud Practitioner",
+          "issuer": "Example Cloud",
+          "date": "2022-03"
+        }
+      ],
+      "languages": [
+        {
+          "name": "Türkçe",
+          "proficiency": "Native"
+        },
+        {
+          "name": "English",
+          "proficiency": "C1"
+        }
+      ],
+      "leadership_and_volunteering": [],
+      "references": []
+    },
+    "tailoring": {
+      "status": "optimized",
+      "cv": {
+        "contact": {
+          "full_name": "Ayşe Yılmaz",
+          "email": "ayse.yilmaz@example.com",
+          "phone": "+90 532 000 00 00",
+          "location": "İstanbul, Türkiye",
+          "linkedin_url": "https://www.linkedin.com/in/ayse-test",
+          "github_url": "https://github.com/ayse-test",
+          "website_url": null
+        },
+        "summary": "Backend developer with experience building Python APIs.",
+        "education": [
+          {
+            "institution": "Örnek Üniversitesi",
+            "degree": "BSc",
+            "field_of_study": "Computer Engineering",
+            "location": "Ankara",
+            "start_date": "2013-09",
+            "end_date": "2017-06",
+            "gpa": "3.4/4.0",
+            "highlights": [
+              "Faculty honor list",
+              "Thesis on distributed caching"
+            ]
+          }
+        ],
+        "work_experience": [
+          {
+            "company": "Globex Ltd",
+            "job_title": "Backend Developer",
+            "location": null,
+            "subtitle": null,
+            "start_date": "2022-09",
+            "end_date": "Present",
+            "bullet_points": [
+              "Developed REST APIs in Python with FastAPI for 20 internal teams.",
+              "Reduced report generation from 12 minutes to 3 minutes by rewriting SQL queries.",
+              "Packaged services with Docker."
+            ]
+          },
+          {
+            "company": "Acme Corp",
+            "job_title": "Junior Developer",
+            "location": null,
+            "subtitle": null,
+            "start_date": "2021-06",
+            "end_date": "2022-08",
+            "bullet_points": [
+              "Maintained internal REST APIs written in Python.",
+              "Wrote unit tests with pytest."
+            ]
+          },
+          {
+            "company": "Initech",
+            "job_title": "Intern",
+            "location": null,
+            "subtitle": null,
+            "start_date": "2021-01",
+            "end_date": "2021-05",
+            "bullet_points": []
+          }
+        ],
+        "skills": {
+          "technical_skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Docker"
+          ],
+          "soft_skills": [
+            "Teamwork"
+          ],
+          "categories": [],
+          "user_attested": [],
+          "user_attested_languages": []
+        },
+        "projects": [
+          {
+            "name": "Bike Demand Forecast",
+            "description": "Demand forecasting model for city bike stations.",
+            "technologies": [
+              "Python",
+              "scikit-learn"
+            ],
+            "url": "https://github.com/ayse-test/bike-demand",
+            "role": null,
+            "organization_or_supervisor": null,
+            "start_date": null,
+            "end_date": null,
+            "bullet_points": [
+              "Reached a 12 % lower error than the baseline."
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Cloud Practitioner",
+            "issuer": "Example Cloud",
+            "date": "2022-03"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Türkçe",
+            "proficiency": "Native"
+          },
+          {
+            "name": "English",
+            "proficiency": "C1"
+          }
+        ],
+        "leadership_and_volunteering": [],
+        "references": []
+      },
+      "optimized": {
+        "summary": "Backend developer with experience building Python APIs.",
+        "work_experience": [
+          {
+            "source_index": 0,
+            "company": "Globex Ltd",
+            "job_title": "Backend Developer",
+            "bullet_points": [
+              {
+                "text": "Developed REST APIs in Python with FastAPI for 20 internal teams.",
+                "source_bullets": [
+                  0
+                ],
+                "keywords_used": [
+                  "Python",
+                  "FastAPI"
+                ]
+              },
+              {
+                "text": "Reduced report generation from 12 minutes to 3 minutes by rewriting SQL queries.",
+                "source_bullets": [
+                  1
+                ],
+                "keywords_used": []
+              },
+              {
+                "text": "Packaged services with Docker.",
+                "source_bullets": [
+                  2
+                ],
+                "keywords_used": [
+                  "Docker"
+                ]
+              }
+            ]
+          },
+          {
+            "source_index": 1,
+            "company": "Acme Corp",
+            "job_title": "Junior Developer",
+            "bullet_points": [
+              {
+                "text": "Maintained internal REST APIs written in Python.",
+                "source_bullets": [
+                  0
+                ],
+                "keywords_used": []
+              },
+              {
+                "text": "Wrote unit tests with pytest.",
+                "source_bullets": [
+                  1
+                ],
+                "keywords_used": []
+              }
+            ]
+          },
+          {
+            "source_index": 2,
+            "company": "Initech",
+            "job_title": "Intern",
+            "bullet_points": []
+          }
+        ]
+      },
+      "attempts": 1,
+      "warning": null,
+      "fallback_reason": null,
+      "fallback_items": 0,
+      "fallback_where": []
+    },
+    "baseline": {
+      "score": 80,
+      "missing_critical_skills": [],
+      "improvable_points": [
+        "Kubernetes",
+        "AWS"
+      ],
+      "rationale": "Skor %80: 4/4 zorunlu beceri karşılanıyor; 0/2 tercih edilen beceri karşılanıyor (eksik: Kubernetes, AWS); 3 yıllık deneyim koşulu karşılanıyor.",
+      "breakdown": {
+        "mandatory_total": 4,
+        "mandatory_met": 4,
+        "preferred_total": 2,
+        "preferred_met": 0,
+        "skill_score": 80.0,
+        "critical_penalty": 0.0,
+        "partial_credit": 0.0,
+        "judge_matched": 0,
+        "experience": {
+          "required_years": 3,
+          "found_years": 5.75,
+          "verified": true,
+          "multiplier": 1.0
+        },
+        "ceiling_applied": false,
+        "cap_applied": false,
+        "raw_score": 80.0,
+        "gaps": [
+          {
+            "requirement": "Kubernetes",
+            "kind": "preferred",
+            "closest": null,
+            "similarity": 0.0,
+            "type": "skill"
+          },
+          {
+            "requirement": "AWS",
+            "kind": "preferred",
+            "closest": null,
+            "similarity": 0.0,
+            "type": "skill"
+          }
+        ]
+      }
+    },
+    "uplift": {
+      "original_score": 80,
+      "optimized_score": 80,
+      "delta": 0,
+      "score_before_penalty": 80,
+      "stuffing": {
+        "detected": false,
+        "keywords": [],
+        "penalty": 0
+      },
+      "surfaced_skills": [],
+      "optimized_scoring": {
+        "score": 80,
+        "missing_critical_skills": [],
+        "improvable_points": [
+          "Kubernetes",
+          "AWS"
+        ],
+        "rationale": "Skor %80: 4/4 zorunlu beceri karşılanıyor; 0/2 tercih edilen beceri karşılanıyor (eksik: Kubernetes, AWS); 3 yıllık deneyim koşulu karşılanıyor.",
+        "breakdown": {
+          "mandatory_total": 4,
+          "mandatory_met": 4,
+          "preferred_total": 2,
+          "preferred_met": 0,
+          "skill_score": 80.0,
+          "critical_penalty": 0.0,
+          "partial_credit": 0.0,
+          "judge_matched": 0,
+          "experience": {
+            "required_years": 3,
+            "found_years": 5.75,
+            "verified": true,
+            "multiplier": 1.0
+          },
+          "ceiling_applied": false,
+          "cap_applied": false,
+          "raw_score": 80.0,
+          "gaps": [
+            {
+              "requirement": "Kubernetes",
+              "kind": "preferred",
+              "closest": null,
+              "similarity": 0.0,
+              "type": "skill"
+            },
+            {
+              "requirement": "AWS",
+              "kind": "preferred",
+              "closest": null,
+              "similarity": 0.0,
+              "type": "skill"
+            }
+          ]
+        }
+      },
+      "message": "Uyum skorunuz değişmedi (%80): 0 puan."
+    },
+    "cover_letter": {
+      "status": "fallback",
+      "letter": {
+        "content": "Sayın Initech İşe Alım Ekibi,\n\nInitech bünyesindeki Senior Backend Developer pozisyonuna başvurmak istiyorum, çünkü geçmişimin bu role katkı sağlayacağına inanıyorum. Şu anda Globex Ltd bünyesinde Backend Developer olarak çalışıyorum.\n\nDeneyimim; Python, FastAPI, PostgreSQL ve Docker alanlarında uygulamalı çalışmayı içeriyor ve bu pozisyonun temel gereksinimleriyle örtüşüyor.\n\nEkibinize nasıl katkı sağlayabileceğimi görüşme fırsatı bulmaktan memnuniyet duyarım. Zaman ayırdığınız ve başvurumu değerlendirdiğiniz için teşekkür ederim.\n\nSaygılarımla,\nAyşe Yılmaz",
+        "salutation": "Sayın Initech İşe Alım Ekibi,",
+        "paragraphs": [
+          "Initech bünyesindeki Senior Backend Developer pozisyonuna başvurmak istiyorum, çünkü geçmişimin bu role katkı sağlayacağına inanıyorum. Şu anda Globex Ltd bünyesinde Backend Developer olarak çalışıyorum.",
+          "Deneyimim; Python, FastAPI, PostgreSQL ve Docker alanlarında uygulamalı çalışmayı içeriyor ve bu pozisyonun temel gereksinimleriyle örtüşüyor.",
+          "Ekibinize nasıl katkı sağlayabileceğimi görüşme fırsatı bulmaktan memnuniyet duyarım. Zaman ayırdığınız ve başvurumu değerlendirdiğiniz için teşekkür ederim."
+        ],
+        "closing": "Saygılarımla,",
+        "signature": "Ayşe Yılmaz",
+        "company_name": "Initech",
+        "job_title": "Senior Backend Developer",
+        "skills_highlighted": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "attempts": 3,
+      "warning": "Yapay zeka kurallara uygun bir mektup üretemedi. Bunun yerine yalnızca CV'nizdeki bilgilere dayanan sade bir mektup gösteriliyor.",
+      "fallback_reason": "rule_violation"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.dataRibbon{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:0 0 15px}
+.dataRibbon a{font-size:13px;font-weight:650;text-decoration:none}.dataRibbon select{font-size:14px}
+.extraForm{flex-wrap:wrap;align-items:end}.extraForm label{font-size:12px;color:var(--muted)}.extraForm input{display:block}
+.login{max-width:min(430px,95vw);border-radius:20px;box-shadow:0 25px 70px #0d33421a;padding:32px}.login a{display:block;text-align:center;font-weight:600}
+.center{background:radial-gradient(ellipse at 5% 100%,#bde1d8,transparent 56%),#e9f1f4;min-height:100dvh}
+#shell[aria-busy="true"] .top:after{content:"Güncelleniyor…";position:fixed;top:60px;right:20px;background:#0c4a45;color:white;border-radius:10px;padding:10px}
+.item span{min-width:0;overflow-wrap:anywhere}td small{display:block;font-size:.75rem}
+@media(max-width:640px){.dataRibbon{padding:5px 0 12px;gap:5px}.dataRibbon .tools,.extraForm{gap:6px;flex-wrap:wrap}.top b{display:none}.extraForm label{width:100%}.dataRibbon small{font-size:.75rem}.login{padding:22px}}

@@ -1,0 +1,9 @@
+Yazılım Destek Stajyeri – Örnek Teknoloji A.Ş.
+
+Hakkımızda
+Örnek Teknoloji A.Ş., eğitim ve sağlık kurumlarına yazılım çözümleri sunar.
+
+Aranan Nitelikler
+- Yazılım, bilgisayar mühendisliği veya ilgili bölümlerde okuyan ya da mezun olmak
+- SQL sorguları yazabilmek
+- Temel düzeyde Python bilgisi
