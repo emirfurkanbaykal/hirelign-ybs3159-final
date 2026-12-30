@@ -44,4 +44,4 @@ cd crm
 
 Komut gerçek kayıtlara dokunmaz. Örnek bir kayda elle not eklenmişse durur ve bunu söyler.
 
-Aday uygulamasının kurgu CV'si ve ilanları `uygulama/docs/frontend/demo/` içindedir.
+Web panelinin kurgu CV'si ve ilanları `uygulama/docs/frontend/demo/` içindedir.

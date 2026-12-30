@@ -4,7 +4,7 @@ Hirelign iki bağımsız servisten oluşur. İkisi de FastAPI ile yazılmıştı
 
 | Servis | Adres | İçerik |
 |---|---|---|
-| Aday uygulaması (motor) | `http://localhost:8000` | `/` tanıtım sitesi, `/panel/` aday paneli, `/api/v1` API |
+| Web sitesi ve motor | `http://localhost:8000` | `/` tanıtım sitesi, `/panel/` web paneli, `/api/v1` API (Chrome eklentisi de bunu kullanır) |
 | CRM | `http://127.0.0.1:8020/crm/` | Ekip ekranı, formlar, motordan gelen olaylar |
 
 ## Veri akışı

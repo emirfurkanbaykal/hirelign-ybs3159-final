@@ -4,11 +4,11 @@ Yerel sürüm · http://127.0.0.1:8020/crm/
 
 ## CRM ne işe yarıyor?
 
-Hirelign, adayın CV'sini bir iş ilanıyla karşılaştırıp uyumunu gösteren bir uygulama. CRM ise ekibin ekranı: adayların uygulamayı nasıl kullandığını, iş arayışında nerede olduklarını ve hangi konuda yardım istediklerini tek yerde toplar. Ekip buradan destek taleplerini yanıtlar, CV inceleme isteklerini takip eder ve doğru kişilere uygun kampanyayı hazırlar.
+Hirelign, adayın CV'sini bir iş ilanıyla karşılaştırıp uyumunu gösteren bir web sitesi ve Chrome eklentisi. CRM ise ekibin ekranı: adayların siteyi ve eklentiyi nasıl kullandığını, iş arayışında nerede olduklarını ve hangi konuda yardım istediklerini tek yerde toplar. Ekip buradan destek taleplerini yanıtlar, CV inceleme isteklerini takip eder ve doğru kişilere uygun kampanyayı hazırlar.
 
 ## Bilgi nereden geliyor?
 
-1. **Aday uygulaması (motor):** Aday CV yüklediğinde, ilan analiz ettiğinde, CV ürettiğinde ya da iş arama durumunu değiştirdiğinde kısa bir özet CRM'e gider: ad soyad, skor, ilan başlığı, beceriler, süre. CV'nin kendisi, hesabın e-posta adresi ve ilan metni gitmez.
+1. **Web paneli ve eklenti (motor):** Aday CV yüklediğinde, ilan analiz ettiğinde, CV ürettiğinde ya da iş arama durumunu değiştirdiğinde kısa bir özet CRM'e gider: ad soyad, skor, ilan başlığı, beceriler, süre. CV'nin kendisi, hesabın e-posta adresi ve ilan metni gitmez.
 2. **Formlar:** "Bize ulaşın" mesajları Gelen kutusuna düşer ve e-posta olarak da iletilir. CV inceleme istekleri CV talepleri sayfasına düşer. Formu dolduranın yazdığı ad ve e-posta CRM'de saklanır.
 3. **Ekip:** Not, talep, aday ve kampanya taslağını elle ekleyebilir.
 
@@ -50,7 +50,7 @@ Alıcı sayısı kaydetme anına aittir. Listeye yalnız iletişim izni verenler
 
 ## Örnek veri
 
-İlk kurulumda 800 sentetik aday gelir. Uygulamadan ve formlardan gelen kayıtlar bunlara eklenir. **Ekrandaki sayılar örnek veriden gelir**; gerçek kullanıcı başarısı ya da pazar verisi değildir. Örnek kayıtlar "Sentetik" etiketi taşır ve "Kayıt türü" filtresiyle ayrılır.
+İlk kurulumda 800 sentetik aday gelir. Panelden, eklentiden ve formlardan gelen kayıtlar bunlara eklenir. **Ekrandaki sayılar örnek veriden gelir**; gerçek kullanıcı başarısı ya da pazar verisi değildir. Örnek kayıtlar "Sentetik" etiketi taşır ve "Kayıt türü" filtresiyle ayrılır.
 
 ## Kim neyi görür?
 

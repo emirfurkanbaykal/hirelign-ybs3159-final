@@ -10,8 +10,8 @@ Bu kitapçık, projede kullanılan ve kaydı bulunan istemleri kullanım sıras�
 |---|---|---:|
 | A | Girişim, araştırma, film, sunum ve marka istemleri (23 Ekim – 5 Kasım 2026) | 102 |
 | B | Web sitesi istemleri (Aralık 2026) | 3 |
-| C | Uygulama ve CRM geliştirme oturumları (21–30 Aralık 2026) | 57 |
-| D | Uygulamanın kendi içinde çalışan sistem istemleri | 9 |
+| C | Web paneli, Chrome eklentisi ve CRM geliştirme oturumları (21–30 Aralık 2026) | 57 |
+| D | Web paneli ve eklentinin arkasında çalışan sistem istemleri | 9 |
 | E | Kaydı bulunmayan üretimler | — |
 
 **CO-STAR** şu altı bileşendir: C bağlam, O amaç, S stil, T ton, A kitle, R yanıt biçimi.
@@ -5010,7 +5010,7 @@ The final experience should leave visitors with the impression that they have ex
 **Every opportunity is a door. HIRELIGN is the key.**
 `````
 
-## Bölüm C · Uygulama ve CRM geliştirme
+## Bölüm C · Web paneli, Chrome eklentisi ve CRM geliştirme
 
 Araç: Claude Code (Claude Opus). Görevlendirme, proje klasöründeki yönerge dosyalarıyla birlikte verildi. Sonraki mesajlar aynı çalışmanın kısa düzeltme ve soru mesajlarıdır.
 
@@ -5435,9 +5435,9 @@ sunuma çıkacağız. her şey aktif çalışıyor gibi ama son kontrolleri yap 
 merhaba, sunum yapıldı her şey okey. şu anda dosya teslimi yapacağız hocaya, classrooma yüklenecek. Senden isteğim Hirelign-Final dosyasını teslime hazır hale getirmen. hocanın talepleri şu şekilde classroomda: [dersin teslim duyurusu, burada tekrarlanmadı]
 `````
 
-## Bölüm D · Uygulamanın sistem istemleri
+## Bölüm D · Ürünün sistem istemleri
 
-Bunlar, uygulama çalışırken OpenAI modeline gönderilen istemlerdir. CO-STAR tabloları sonradan çıkarılmıştır. Süslü ayraçlı alanları (`{topic}` gibi) uygulama doldurur.
+Bunlar, web paneli ve eklenti kullanılırken OpenAI modeline gönderilen istemlerdir. CO-STAR tabloları sonradan çıkarılmıştır. Süslü ayraçlı alanları (`{topic}` gibi) sunucu doldurur.
 
 ### D1 · CV okuma
 

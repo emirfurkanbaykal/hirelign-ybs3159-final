@@ -1,6 +1,6 @@
 # Hirelign
 
-**Doğru kapıya doğru anahtarla.** Hirelign, bir adayın CV'sini iş ilanıyla karşılaştıran yapay zekâ destekli bir kariyer uygulamasıdır. Uyum skorunu ve skoru neyin düşürdüğünü gösterir, CV'de zaten olanı öne çıkaran ilana özel bir CV hazırlar. CV'de olmayan hiçbir şeyi eklemez.
+**Doğru kapıya doğru anahtarla.** Hirelign, bir adayın CV'sini iş ilanıyla karşılaştıran yapay zekâ destekli bir kariyer platformudur. Web sitesi ve Chrome eklentisi olarak çalışır. Uyum skorunu ve skoru neyin düşürdüğünü gösterir, CV'de zaten olanı öne çıkaran ilana özel bir CV hazırlar. CV'de olmayan hiçbir şeyi eklemez.
 
 YBS3159 Final Projesi · Bandırma Onyedi Eylül Üniversitesi, Yönetim Bilişim Sistemleri
 
@@ -13,9 +13,11 @@ YBS3159 Final Projesi · Bandırma Onyedi Eylül Üniversitesi, Yönetim Bilişi
 **Çözüm:**
 
 - **Web sitesi:** Girişimi tanıtan üç boyutlu site, kayıt ve iletişim formu.
-- **Aday uygulaması:** CV okuma, ilan arama, uyum raporu, ilana özel CV ve ön yazı, PDF, mülakat çalışması.
+- **Web paneli:** Siteye giriş yapan adayın çalışma alanı. CV okuma, ilan arama, uyum raporu, ilana özel CV ve ön yazı, PDF, mülakat çalışması.
 - **Chrome eklentisi:** Uyum skorunu ilanın kendi sayfasında gösterir.
-- **CRM:** Ekibin adayları, destek taleplerini, CV inceleme isteklerini, segmentleri ve kampanya taslaklarını izlediği ekran. Uygulamadaki yeni bir analiz, sayfa yenilenmeden CRM'e düşer.
+- **CRM:** Ekibin adayları, destek taleplerini, CV inceleme isteklerini, segmentleri ve kampanya taslaklarını izlediği ekran. Panelde ya da eklentide yapılan yeni bir analiz, sayfa yenilenmeden CRM'e düşer.
+
+Ayrı bir mobil ya da masaüstü uygulaması yoktur. Bunun yerine Chrome eklentisi geliştirildi; web sitesi ve panel telefon tarayıcısında da açılır.
 
 Uyum skoru işe alınma olasılığı değildir. İlandaki kriterlerin CV'de ne kadar kanıtlandığını ölçer.
 
@@ -64,9 +66,9 @@ ZIP ile çalışıyorsanız klasörü çıkarıp `KURULUM.cmd` dosyasına çift 
 .\DEMO.cmd
 ```
 
-Uygulama `http://localhost:8000/`, CRM `http://127.0.0.1:8020/crm/` adresinde açılır. Yapay zekâ yanıtları önceden yazılmıştır; skor, arayüz, PDF ve CRM bağlantısı gerçek koddur.
+Web sitesi `http://localhost:8000/`, CRM `http://127.0.0.1:8020/crm/` adresinde açılır. Yapay zekâ yanıtları önceden yazılmıştır; skor, arayüz, PDF ve CRM bağlantısı gerçek koddur.
 
-- **Aday uygulaması:** kullanıcı adı `demo`, şifre `Hirelign-Sunum-2026`. Yalnızca bu geçici demo veritabanında geçerlidir.
+- **Web paneli** (`http://localhost:8000/panel/`)**:** kullanıcı adı `demo`, şifre `Hirelign-Sunum-2026`. Yalnızca bu geçici demo veritabanında geçerlidir.
 - **CRM:** kurulumda rastgele üretilen hesaplar `crm/local_data/demo.txt` dosyasındadır (yönetici, destek, pazarlama).
 - **Denenecek dosyalar:** `uygulama/docs/frontend/demo/` içindeki `ornek-cv.pdf` ve dört ilan metni. Demo hangi CV yüklenirse yüklensin bu örnek CV'yi okumuş gibi davranır.
 
@@ -126,7 +128,7 @@ Görüntülerdeki aday, ilan ve CRM kayıtları kurgudur.
 |---|---|---|
 | ![İletişim](docs/ekran-goruntuleri/web-04-iletisim.png) | ![Ne yapıyoruz](docs/ekran-goruntuleri/web-02-ne-yapiyoruz.png) | <img src="docs/ekran-goruntuleri/web-mobil-01-ana-sayfa.png" alt="Mobil ana sayfa" width="180"> |
 
-### Yapay zekâ uygulaması: masaüstü
+### Yapay zekâ destekli web paneli ve Chrome eklentisi
 
 | CV kontrolü | Panel |
 |---|---|
@@ -136,13 +138,13 @@ Görüntülerdeki aday, ilan ve CRM kayıtları kurgudur.
 |---|---|
 | ![Uyum raporu](docs/ekran-goruntuleri/uygulama-05-uyum-raporu.png) | ![Eklenti](docs/ekran-goruntuleri/eklenti-01-ilan-sayfasi.png) |
 
-### Yapay zekâ uygulaması: mobil
+### Web paneli: telefon tarayıcısında
 
 <img src="docs/ekran-goruntuleri/mobil-01-panel.png" alt="Mobil panel" width="220"> <img src="docs/ekran-goruntuleri/mobil-04-ilan-yapistir.png" alt="Mobil ilan yapıştırma" width="220"> <img src="docs/ekran-goruntuleri/mobil-03-mulakat.png" alt="Mobil mülakat" width="220">
 
 ### CRM
 
-| Genel bakış | Uygulamadan canlı düşen analiz |
+| Genel bakış | Panelden canlı düşen analiz |
 |---|---|
 | ![CRM genel bakış](docs/ekran-goruntuleri/crm-01-genel-bakis.png) | ![Canlı analiz](docs/ekran-goruntuleri/crm-10-canli-analiz.png) |
 
@@ -155,7 +157,7 @@ Tamamı: [docs/ekran-goruntuleri](docs/ekran-goruntuleri)
 ## Klasörler
 
 ```text
-uygulama/              Aday uygulaması
+uygulama/              Web sitesi, web paneli, Chrome eklentisi ve back-end
   app/                 Back-end: FastAPI, skorlama, yapay zekâ servisleri
   site/                Tanıtım web sitesi (Three.js)
   web/                 Aday paneli

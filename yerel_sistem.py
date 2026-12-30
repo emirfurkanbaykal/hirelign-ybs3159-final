@@ -195,7 +195,7 @@ def start(screens: bool, demo: bool = False) -> int:
         for name in waiting:
             print(f"{name} {READY_SECONDS} saniyede hazır olmadı. Günlüğün sonu:\n{tail(name)}")
         return 1
-    print(f"\nTanıtım sitesi : {SITE}\nAday uygulaması: {PANEL}\nCRM            : {SCREEN}\n\nKapatmak için DURDUR.cmd")
+    print(f"\nTanıtım sitesi : {SITE}\nWeb paneli     : {PANEL}\nCRM            : {SCREEN}\n\nKapatmak için DURDUR.cmd")
     if screens:
         webbrowser.open(SITE)
         webbrowser.open(SCREEN)

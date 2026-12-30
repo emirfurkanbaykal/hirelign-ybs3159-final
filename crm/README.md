@@ -1,6 +1,6 @@
 # Hirelign CRM v6
 
-CV ve ilan eşleştirme platformunun başvuru, aday iletişimi ve kullanım analizleri için ayrı çalışan yerel CRM. Projenin tamamını (web sitesi, aday uygulaması ve CRM) birlikte çalıştırmak için ana klasördeki README.md dosyasını izleyin. Aşağıdaki adımlar CRM’i tek başına açar.
+CV ve ilan eşleştirme platformunun başvuru, aday iletişimi ve kullanım analizleri için ayrı çalışan yerel CRM. Projenin tamamını (web sitesi, Chrome eklentisi ve CRM) birlikte çalıştırmak için ana klasördeki README.md dosyasını izleyin. Aşağıdaki adımlar CRM’i tek başına açar.
 
 ## Windows’ta açma
 
