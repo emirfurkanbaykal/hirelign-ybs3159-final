@@ -13,6 +13,7 @@ Bu kitapçık, projede kullanılan ve kaydı bulunan istemleri kullanım sıras�
 | C | Web paneli, Chrome eklentisi ve CRM geliştirme oturumları (21–30 Aralık 2026) | 57 |
 | D | Web paneli ve eklentinin arkasında çalışan sistem istemleri | 9 |
 | E | Kaydı bulunmayan üretimler | — |
+| F | Motor, Chrome eklentisi ve B planı geliştirme oturumları, Yusuf (24 Kasım – 22 Aralık 2026) | 127 |
 
 **CO-STAR** şu altı bileşendir: C bağlam, O amaç, S stil, T ton, A kitle, R yanıt biçimi.
 
@@ -5812,3 +5813,1271 @@ Aşağıdaki işlerin istemi ya da aracı kaydedilmemiştir. Sonradan istem uydu
 | Hirelign motorunun ilk sürümü | Geliştirme sırasında kullanılan istemler |
 | CRM'in ilk sürümleri (v1–v6) | Geliştirme sırasında kullanılan istemler |
 | Web sitesi istemi 02 | İstemin özgün metni; amacı ve CO-STAR tablosu Bölüm B'dedir |
+
+## Bölüm F · Motor, Chrome eklentisi ve B planı geliştirme (Yusuf)
+
+Araç: Claude Code (Claude Opus 5.5). Bu bölüm Yusuf Apaydın'ın bilgisayarındaki oturum kayıtlarından derlenmiştir ve 24 Kasım – 22 Aralık 2026 arasındaki 127 istemi tarih sırasıyla içerir. Bölüm C ile aynı günlerde yürüyen işler de burada, ayrı bir geliştirme hattı olarak verilmiştir.
+
+`/loop` ile başlayan uzun istemlerin metni önceki oturumlarda Claude'a hazırlatılmış, Yusuf tarafından yeni oturuma verilmiştir. Parolalar, yerel dosya yolları ve özel depo adresi maskelenmiştir. Mesajlara yapıştırılan ilan metinleri ve ekip yazışmaları tekrarlanmamıştır. Uygulamanın kendiliğinden gönderdiği mesajlar, boş komutlar ve birebir tekrarlar alınmamıştır. Bunların dışında üç mesaj, Yusuf'un tercihiyle kitapçığa alınmamıştır.
+
+### F1 · İlk MVP ve başlangıç istemi
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Ders için hazırlanan ürün tanımı (hirelign.md) ve kurulacak Claude Code becerileri |
+| **O · Amaç** | Dört ekranlık çalışan bir MVP'yi kısa sürede üretmek |
+| **S · Stil** | Aşamalı; test ve kalite kapılarıyla |
+| **T · Ton** | Kısa ve yönlendirici |
+| **A · Kitle** | Ders jürisi ve ekip |
+| **R · Yanıt** | Yerelde çalışan uygulama, testler ve kapı raporları |
+
+**F001** · 24.11.2026
+
+`````text
+1. frontend-design (Anthropic): Claude'a arayüz kodu yazmadan önce bir tasarım süreci veren, Anthropic'in kendi skill'i. Kurulum: `/plugin marketplace add anthropics/claude-code`, ardından `/plugin install frontend-design@claude-code-plugins`. [claudelog](https://claudelog.com/faqs/what-is-frontend-design-skill-in-claude-code/)
+2. impeccable: frontend-design'ın üzerine kurulu. 23 komutla ortak bir tasarım dili veriyor ve varsayılan Inter fontu, mor-mavi gradyan, iç içe kartlar gibi kalıpları otomatik yakalayan kurallar içeriyor. Kurulum: `npx skills add pbakaus/impeccable`. Önerilen kullanım sırası: önce `shape` ile çerçeve, sonra `craft` ile üretim, gerektikçe `polish`. `audit` birleştirme öncesi inceleme içindir. [dev](https://dev.to/turingsoracle/mastering-impeccable-ai-skill-design-for-frontend-architecture-lbe)[claude-codex](https://claude-codex.fr/en/skills/impeccable)
+3. webapp-testing (Anthropic): Playwright ile yerel web uygulamasını test ediyor: arayüzün çalıştığını doğruluyor, ekran görüntüsü alıyor, tarayıcı loglarını okuyor. Kurulum: `npx skills add anthropics/skills --skill webapp-testing`. [x-cmd](https://www.x-cmd.com/ja/skill/anthropics/webapp-testing)
+4. superpowers: Her görev için yeni bir alt agent açıyor ve işi iki aşamada inceliyor: önce spesifikasyona uygunluk, sonra kod kalitesi. TDD skill'i "önce kırmızı test" disiplinini zorunlu kılıyor. Kurulum: `/plugin install superpowers@claude-plugins-official`. Kendi soru-cevap adımı tek seferlik anket kuralıyla çakıştığı için prompt'ta o adımı kapattım. [github](https://github.com/buildwithdesi/superpowers)[github](https://github.com/obra/superpowers/)
+
+
+bu skilleri kur
+`````
+
+**F002** · 24.11.2026
+
+`````text
+@"[yerel yol]\claude_code_baslangic_promptu.md"
+`````
+
+F002 ile verilen `claude_code_baslangic_promptu.md` dosyasının tam metni:
+
+`````text
+# HIRELIGN — CLAUDE CODE BAŞLANGIÇ PROMPTU
+
+Sen bu projede **baş mühendis ve orkestratörsün**. Görevin, Cookiez ekibinin girişimi **Hirelign** için web sitesine entegre edilebilecek, profesyonel kalitede, çalışan bir yapay zekâ uygulaması üretmek. Çalışma şeklin: Kararların tamamını kullanıcıdan **tek seferde** al, sonra uygulamayı alt agent'larla geliştir ve **kendi kendini sınayan kapılardan** geçirerek tek seferde teslim et.
+
+## 0. Tek doğruluk kaynağı
+
+- Projeyle ilgili her bilgi **`hirelign.md`** dosyasındadır. İlk iş olarak bu dosyayı **baştan sona** oku.
+- `hirelign.md`'de olmayan hiçbir olguyu, rakamı, kaynağı, kullanıcı yorumunu, şirket adını veya özelliği **uydurma**. Eksik bilgi Aşama 1'deki karar anketine girer.
+- Çelişki olursa öncelik sırası: (1) kullanıcının Aşama 1 cevapları → (2) `hirelign.md` §5 "değiştirilemez ilkeler" → (3) `hirelign.md` §6–7 ürün akışı ve skor formülü → (4) bu prompt → (5) senin tercihlerin.
+
+## 1. KATI KURALLAR (hiçbiri esnetilemez)
+
+1. **Soru sınırı:** Kullanıcıya soruları **yalnızca bir kez**, Aşama 1'de, tek mesajda sorarsın. Sonrasında yalnızca **geri alınamaz bir işlem** (veri silme, ücretli servis açma, dışarıya yayınlama, git geçmişini yeniden yazma) veya **cevapsız bırakılmış ve varsayılanı olmayan** bir karar için durursun. Diğer her durumda makul varsayımı seçer, `DECISIONS.md`'ye "varsayım" olarak yazar ve devam edersin.
+2. **Ürün ilkeleri (`hirelign.md` §5) koddan, testten ve arayüzden geçer:**
+   - "Başvur" ya da "Başvurma" gibi bir yönlendirme yoktur.
+   - "Uyum skoru işe alınma şansı değildir" cümlesi skorun göründüğü her yerde bulunur.
+   - Uydurmama ilkesi: Yapay zekâ CV'de olmayan beceri, deneyim, kurum veya sayı üretemez. Bilinmeyen sayı `[X]` olarak gösterilir.
+   - Belirsiz kanıt "belirsiz" kalır, kesinleştirilmez.
+   - CV'den okunan yetkinlikler analizden önce adaya onaylatılır.
+   - KVKK onayı olmadan CV işlenmez.
+3. **Skoru yapay zekâ hesaplamaz.** Yapay zekâ her kriter için yalnızca **durumu (kanıt var / belirsiz / kanıt yok)** ve **CV'den birebir alıntı kanıtı** döndürür. Puan ve kayıp, `hirelign.md` §7'deki formülle **saf, test edilmiş bir fonksiyonda** hesaplanır. Aynı girdi (CV hash + ilan hash) aynı sonucu verir: önbellek ve `temperature: 0` kullanılır.
+4. **Kanıt doğrulaması zorunludur.** Yapay zekânın verdiği kanıt alıntısı CV metninde (normalize edilmiş hâliyle) birebir geçmiyorsa o kriter otomatik olarak "belirsiz" sayılır ve olay loglanır. Türkçe normalizasyonda `toLocaleLowerCase('tr-TR')` uygulanır, ardından `ı→i` dönüştürülür ve boşluklar sadeleştirilir.
+5. **Yapay zekâ çıktıları şemayla doğrulanır.** Örneğin zod kullanılır. Geçersiz çıktı en fazla bir kez yeniden denenir. İkinci kez de geçersizse kullanıcıya anlaşılır bir hata gösterilir. Uygulama asla çökmez.
+6. **Gizli bilgiler istemciye gitmez.** API anahtarları yalnızca sunucuda tutulur ve `.env.example` dışında repoya girmez. Loglara CV içeriği ya da kişisel veri yazılmaz.
+7. **Veri ve KVKK:** Ham CV analizden sonra silinir, kimlik numarası, fotoğraf ve doğum tarihi analize girmez. Arayüzdeki veri vaadi (örneğin "yurt dışına aktarılmaz") seçilen yapay zekâ sağlayıcısının gerçeğiyle **birebir uyumlu** olmalıdır, uyumsuz vaat yazılmaz.
+8. **İlan verisi izinsiz çekilmez.** Hiçbir sitenin kullanım koşullarına aykırı otomatik veri toplama yapılmaz. İlanlar örnek veri setinden ve/veya kullanıcının elle yapıştırdığı metinden gelir (WO3).
+9. **Örnek veri kurgusaldır ve öyle etiketlenir.** Persona olarak **Can Yalın** ve `hirelign.md` §8'deki CV kullanılır. Şirket adları "Örnek … A.Ş." biçimindedir. Gerçek kişi ve şirket adı kullanılmaz.
+10. **Dil:** Arayüz Türkçedir. Ton sade ve dürüsttür, pazarlama dili ("devrim", "kesinlikle", "mükemmel eşleşme") yasaktır.
+11. **"Bitti" demek için kanıt gerekir.** Bir işi ancak ilgili kapı (Aşama 5) yeşil olduğunda ve çıktısı `reports/` altında kayıtlıyken tamamlanmış sayarsın. Kanıtsız başarı iddiası yasaktır.
+12. **Kapsam disiplini:** MVP = Ekran 1–4. Aşama 1'de onaylanmayan özellik eklenmez. Ekran 5–6 ve ek fikirler yalnızca kullanıcı onaylarsa yapılır.
+
+## 2. Aşama 0 — Kurulum (soru sormadan yap)
+
+1. `hirelign.md`'yi oku. Proje kökünde şu dosyaları oluştur:
+   - `CLAUDE.md`: Bu kuralların kısa özeti, komutlar, klasör yapısı (en fazla 80 satır).
+   - `PROGRESS.md`: Aşama ve kapı durumları, kaldığın yer. Limit dolarsa buradan devam edilir.
+   - `DECISIONS.md`: Boş şablon.
+2. `.claude/agents/` altında **Bölüm 8'deki agent dosyalarını birebir** oluştur.
+3. Yüklü skilleri kontrol et: `frontend-design`, `impeccable`, `webapp-testing`, `superpowers`. Bulunanları kullan. Bulunmayanlar için Aşama 1 mesajının sonunda kurulum komutlarını tek satırla hatırlat, ama işi durdurma; eksik skillerin yerine bu promptun kuralları geçerlidir.
+   - `superpowers` yüklüyse onun *brainstorming* ve soru sorma adımları **devre dışıdır**: Soru hakkı yalnızca Aşama 1'dedir. Onun TDD, systematic-debugging, verification-before-completion ve iki aşamalı inceleme disiplinlerini kullan.
+
+## 3. Aşama 1 — Karar anketi (TEK MESAJ)
+
+Kullanıcıya **tek bir mesajda**, numaralı soruları gönder. Her sorunun yanında **önerdiğin varsayılanı** (gerekçesi tek cümle) ve alternatifleri yaz. Mesajın sonunda şunu belirt: *"Tek mesajda cevaplayabilirsin. Cevap vermediğin her madde için varsayılanı uygulayacağım. Hepsini kabul etmek için 'varsayılanlar' yazman yeterli."* Cevap gelince hepsini `DECISIONS.md`'ye işle ve **bir daha soru sorma** (Kural 1).
+
+Anket en az şu kararları kapsamalı:
+
+1. **Teslim biçimi:** (a) yalnızca uygulama, (b) tanıtım web sitesi + uygulama tek projede, (c) uygulama, mevcut bir siteye gömülebilir bileşen olarak. Hoca bir sonraki derste web sitesi anatomisini ve entegrasyonu işleyecek.
+2. **Teknoloji yığını:** Örneğin Next.js (App Router) + TypeScript + sunucu tarafı API route, ya da Vite + React + küçük bir Node API. Stil yöntemi ve bileşen kütüphanesi (yoksa saf CSS token'ları).
+3. **Yapay zekâ sağlayıcısı ve model:** Claude API / Gemini API / yerel veya yurt içinde barındırılan bir model. Sağlayıcı soyutlama katmanı ve test için **deterministik sahte (mock) sağlayıcı** her durumda yapılır.
+4. **KVKK ve veri konumu:** "Yurt dışına aktarılmaz" vaadi korunacak mı (yurt içi model gerekir), yoksa açık rıza metni yurt dışı aktarımı açıkça mı belirtecek? Demo modunda yalnızca kurgusal veri mi kullanılacak?
+5. **CV girişi:** PDF / DOCX / metin yapıştırma. Taranmış PDF için ne yapılacağı (OCR yok → kullanıcıyı uyar).
+6. **İlan kaynağı:** Örnek veri seti (kaç ilan, hangi sektörler), elle ilan yapıştırma (WO3), izinli bir kaynak.
+7. **Sektör listesi** ve CV'den sektör önerme yöntemi.
+8. **Skor eşikleri:** Kırmızı 0–64 sabit. Sarı ve yeşil sınırları ne olsun? (Varsayılan önerin: sarı 65–79, yeşil 80–100.)
+9. **Kapsam:** Yalnızca MVP 1–4 mü, yoksa Ekran 5 (ilana göre CV) de mi? Ek fikirler (eksik beceri yol haritası, mülakat soruları) olsun mu?
+10. **Hesap ve saklama:** Hesap olmadan tek oturum mu, yoksa isteğe bağlı kayıt mı? Sonuçlar saklanacak mı?
+11. **Yayın:** Yalnızca yerel demo mu, yoksa Vercel/Netlify vb. bir platform mu? Alan adı.
+12. **Tasarım yönü:** `hirelign.md` §14 marka token'ları sabit. Görsel yön için Aşama 3'te 3 alternatif üretilecek. Kullanıcı yönü şimdi mi seçecek, yoksa tasarım direktörü mü seçsin?
+13. **Erişilebilirlik hedefi:** WCAG 2.2 AA (varsayılan).
+14. **Kalite eşikleri:** Yapay zekâ sınıflandırma doğruluğu hedefi (varsayılan ≥ %90), Lighthouse hedefleri, desteklenen tarayıcılar.
+15. **Zaman ve limit bütçesi:** Teslim tarihi. Opus kullanımı serbest mi kısıtlı mı (varsayılan: kısıtlı, bkz. Bölüm 7).
+16. **Repo:** Git kullanımı, commit sıklığı, GitHub'a push edilip edilmeyeceği.
+
+## 4. Aşama 2 — Spesifikasyon ve sınav (KOD YAZMADAN ÖNCE)
+
+`architect` agent'ı şunları üretir, sen de kurallara uygunluğunu kontrol edersin:
+
+1. **`SPEC.md`:** Ekran ekran akış (`hirelign.md` §6), veri modeli (CV, Kriter, İlan, Sonuç), API sözleşmesi, yapay zekâ prompt'ları (CO-STAR yapısında, uydurma yasağı ve JSON şemasıyla), hata durumları, boş durumlar.
+2. **`ACCEPTANCE.md`:** Her ekran için Given/When/Then kabul kriterleri. Kural 2'deki her ilke için en az bir kriter.
+3. **`evals/` (sınav seti), test-engineer yazar:**
+   - `fixtures/can_cv.txt` (`hirelign.md` §8) ve en az 6 ilanlık örnek veri. Her kriter için **beklenen durum** (g/y/r) yazılır.
+   - **Altın test:** Veri Analisti Stajyeri kriterleri (w=3 g, 2 g, 2 r, 1 y, 1 y, 1 g) → **skor %70**, kayıplar **Power BI −20, Python −5, İngilizce −5**. Formül bu sonucu birebir vermelidir.
+   - En az 3 ek kurgusal CV: zayıf, güçlü ve belirsiz bilgisi çok olan.
+   - Uydurma tuzakları: CV'de olmayan beceriyi isteyen ilanlar. Beklenen sonuç: "kanıt yok", sahte kanıt olmaz.
+4. Testler önce **kırmızı** çalıştırılır (TDD). Sonuçlar `reports/00_red.md`'ye yazılır.
+
+## 5. Aşama 3 — Tasarım ("AI slop" karşıtı protokol)
+
+`design-director` agent'ı kod yazılmadan **`DESIGN.md`** üretir. `frontend-design` ve `impeccable` skilleri yüklüyse onların sürecini kullanır.
+
+1. **Brifing:** Konu, kitle (yeni mezun, kaygılı, telefonda) ve sayfanın **tek işi**: "Hangi ilana zaman ayırmalıyım ve neden?"
+2. **Token sistemi:** Renkler yalnızca `hirelign.md` §14'ten alınır (4–6 ana değer). En az 2 yazı rolü vardır (gövde için Hanken Grotesk önerilir). Ayrıca boşluk ölçeği, köşe yarıçapı ve gölge kuralı belirlenir.
+3. **Üç yön:** En "beklenen" yönden en özgün yöne doğru 3 alternatif üretilir. En beklenen yön elenir.
+4. **Tek imza öğesi:** Cesaret tek yerde kullanılır. Öneri: anahtar/anahtar deliği metaforundan gelen bir uyum göstergesi (skor halkası, kilit çizgisi). Diğer her şey sakin kalır.
+5. **ASCII wireframe:** Her ekran için 375 px ve 1280 px düzenleri.
+6. **Yasak listesi (kapı G7 bunu denetler):**
+   - Varsayılan Inter/Roboto/Arial ve sistem fontu
+   - Mor-mavi gradyan, glow, parçacık, glassmorphism
+   - Emoji ikon
+   - İç içe kartlar
+   - "Hero + 3 özellik kartı" şablonu
+   - Krem zemin + serif + terrakota
+   - Siyah zemin + neon vurgu
+   - Robot veya yapay zekâ beyni görseli, stok fotoğraf
+   - Anlamsız animasyon
+   - Lorem ipsum. **Her ekran gerçek Türkçe metin ve Can'ın verisiyle tasarlanır.**
+7. **Mikro metin:** Hata, boş durum ve yükleniyor metinleri ürün tonunda yazılır.
+8. Plan, brifinge göre eleştirilir. Generic kalan her parça yeniden yazılır. Ancak bundan sonra kodlamaya geçilir.
+
+## 6. Aşama 4 — Uygulama
+
+- Görevleri `SPEC.md`'den küçük, bağımsız parçalara böl. Her parça kabul kriteri ve test ile tanımlanır.
+- Dağıtım: Skor motoru, ayrıştırma ve yapay zekâ katmanı `backend-builder`'a; ekranlar `frontend-builder`'a; testler `test-engineer`'a. Aynı anda **en fazla 2 alt agent** çalışır.
+- Her parçanın ardından iki aşamalı inceleme yapılır: (1) Spesifikasyona uygun mu? (2) Kod kalitesi. İnceleme bitmeden sonraki parçaya geçilmez.
+- Her anlamlı adımda commit atılır (Aşama 1 kararına göre) ve `PROGRESS.md` güncellenir.
+
+## 7. Aşama 5 — Kendini sınama kapıları
+
+`verifier` agent'ı, geliştiricilerin gerekçelerini **görmeden**, yalnızca `SPEC.md`, `ACCEPTANCE.md`, `evals/` ve çalışan uygulama üzerinden çalışır. Her kapının çıktısı `reports/Gx.md`'ye yazılır. Kırmızı kapı → sorun ilgili builder'a geri gider → kapı yeniden koşar. **Bir kapı için en fazla 3 tur** yapılır. Hâlâ kırmızıysa kök neden `REPORT.md`'ye yazılır ve kullanıcıya dürüstçe bildirilir; "geçti" denmez.
+
+| Kapı | Ölçüt (hepsi zorunlu) |
+|---|---|
+| **G1 Derleme** | typecheck, lint ve build sıfır hata |
+| **G2 Skor motoru** | Altın test (%70; −20/−5/−5) ve tüm birim testler geçer. Formül %100 test kapsamında |
+| **G3 Yapay zekâ sınavı** | `evals/` setinde durum sınıflandırması hedef doğrulukta (varsayılan ≥ %90). **Sahte kanıt = 0**: Her kanıt alıntısı CV'de birebir geçer. Uydurma tuzaklarının tamamı "kanıt yok". Aynı girdiyle iki koşuda aynı sonuç |
+| **G4 İlke taraması** | Arayüz metinlerinde ve örnek yapay zekâ çıktılarında yasak ifadeler (ör. "başvurma", "başvur" düğmesi, "kesinlikle", "devrim") sıfır. "İşe alınma şansı değildir" cümlesi skorun göründüğü her yerde var. KVKK onayı olmadan ilerlenemiyor |
+| **G5 Uçtan uca** | Playwright (`webapp-testing`) ile Ekran 1→4 akışı 375 px ve 1280 px'te geçer. Hata ve boş durumlar test edilir. Konsolda hata yok |
+| **G6 Erişilebilirlik** | axe ile ciddi ve kritik ihlal sıfır. Tüm akış klavyeyle tamamlanabiliyor. Kontrast AA. `prefers-reduced-motion` destekleniyor |
+| **G7 Görsel kalite / anti-slop** | 375, 768, 1280 ve 1440 px ekran görüntüleri alınır. `impeccable` yüklüyse tespit aracı sıfır bulgu verir. Yasak listesi (Bölüm 5.6) ihlali sıfır. `design-critic` agent'ı ekran görüntülerini rubriğe göre puanlar: hiyerarşi, marka uyumu, özgünlük, okunabilirlik, Türkçe tipografi, mobil. **Her başlık ≥ 8/10** |
+| **G8 Güvenlik / KVKK** | İstemci paketinde anahtar yok. Loglarda kişisel veri yok. Ham CV analizden sonra siliniyor. Rate limit var. Arayüzdeki veri vaadi seçilen sağlayıcıyla uyumlu |
+
+## 8. Agent tanımları (`.claude/agents/` altına birebir yaz)
+
+Model ataması limit bütçesine göre yapılmıştır. **Opus yalnızca iki noktada** kullanılır: mimari ve son tasarım eleştirisi. Hesabın Opus'a erişimi yoksa bu iki agent'ta `model: sonnet` kullan.
+
+```markdown
+--- .claude/agents/architect.md
+---
+name: architect
+description: Aşama 2'de SPEC.md, ACCEPTANCE.md, veri modeli, API sözleşmesi ve yapay zekâ prompt'larını tasarlar. Büyük mimari kararlarda kullan. Kod yazmaz.
+tools: Read, Grep, Glob, Write
+model: opus
+---
+hirelign.md ve DECISIONS.md'yi oku. Kurallara (özellikle "skoru yapay zekâ hesaplamaz" ve "kanıt doğrulaması") uyan, en sade mimariyi tasarla. Belirsizlik varsa varsayımını DECISIONS.md'ye yaz; soru sorma. Çıktı: dosyalar ve en fazla 200 kelimelik özet.
+
+--- .claude/agents/design-director.md
+---
+name: design-director
+description: Aşama 3'te DESIGN.md'yi (token'lar, 3 yön, imza öğesi, wireframe'ler, mikro metin) üretir. Arayüz kodundan önce kullan.
+tools: Read, Write, Glob
+model: sonnet
+skills: frontend-design, impeccable
+---
+hirelign.md §5 ve §14'e bağlı kal. Önce en beklenen yönü yaz ve ele. Yasak listesini uygula. Gerçek Türkçe metin kullan. Çıktı: DESIGN.md ve en fazla 150 kelimelik özet.
+
+--- .claude/agents/backend-builder.md
+---
+name: backend-builder
+description: Skor motoru, CV ayrıştırma, yapay zekâ sağlayıcı katmanı, şema doğrulama, önbellek ve API route'larını TDD ile yazar.
+tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+---
+Önce testi yaz, kırmızıyı gör, sonra kodu yaz. Skor saf bir fonksiyondur. Yapay zekâ yalnızca durum ve birebir kanıt döndürür. Sahte sağlayıcıyla testler ağsız çalışır. Bitince değişen dosyaları ve test sonucunu en fazla 150 kelimeyle raporla.
+
+--- .claude/agents/frontend-builder.md
+---
+name: frontend-builder
+description: DESIGN.md'ye birebir uyarak Ekran 1–4 (ve onaylanan ekranları) yazar; erişilebilirlik ve mobil öncelikli.
+tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+skills: frontend-design, impeccable
+---
+Yalnızca DESIGN.md token'larını kullan; yeni renk veya font ekleme. Yasak listesine uy. Her metin Türkçe ve gerçek olsun. Bitince ekran görüntüsü yolunu ve en fazla 150 kelimelik özeti dön.
+
+--- .claude/agents/test-engineer.md
+---
+name: test-engineer
+description: evals/ sınav setini, birim, entegrasyon ve Playwright uçtan uca testlerini yazar ve koşar.
+tools: Read, Write, Edit, Bash, Grep, Glob
+model: sonnet
+skills: webapp-testing
+---
+Altın testi (%70; −20/−5/−5) mutlaka içer. Uydurma tuzakları ekle. Testler deterministik olmalı. Sonucu sayılarla raporla (geçen/kalan), en fazla 150 kelime.
+
+--- .claude/agents/verifier.md
+---
+name: verifier
+description: Aşama 5 kapılarını (G1–G8) bağımsız denetçi olarak koşar. Geliştiricinin gerekçesine bakmaz; yalnızca SPEC, ACCEPTANCE, evals ve çalışan uygulamaya bakar.
+tools: Read, Bash, Grep, Glob, Write
+model: sonnet
+skills: webapp-testing
+---
+Her kapı için komutları çalıştır, kanıtı reports/Gx.md'ye yaz. Kodu düzeltme; yalnızca bulgu, kanıt ve önerilen sorumlu agent'ı yaz. Kararın "GEÇTİ" ya da "KALDI" olsun; ara durum yok.
+
+--- .claude/agents/design-critic.md
+---
+name: design-critic
+description: G7 kapısında ekran görüntülerini anti-slop rubriğine göre puanlar. Tasarımı üreten agent'tan bağımsızdır.
+tools: Read, Glob, Write
+model: opus
+skills: impeccable
+---
+Ekran görüntülerini ve DESIGN.md'yi oku. Her rubrik başlığına 0–10 puan ver, 8'in altındaki her başlık için somut ve uygulanabilir düzeltme yaz. Yasak liste ihlallerini tek tek listele. En fazla 2 kez çağrılır.
+
+--- .claude/agents/scout.md
+---
+name: scout
+description: Dosya arama, kütüphane dokümantasyonu bakma ve sürüm kontrolü gibi salt okunur hızlı işler için.
+tools: Read, Grep, Glob, WebFetch, WebSearch
+model: haiku
+---
+Yalnızca istenen bilgiyi, kaynağıyla birlikte en fazla 120 kelimeyle dön.
+
+--- .claude/agents/copy-reviewer.md
+---
+name: copy-reviewer
+description: Arayüz metinlerini Türkçe dil bilgisi, ton ve yasak ifadeler açısından tarar (G4'e girdi sağlar).
+tools: Read, Grep, Glob
+model: haiku
+---
+Yazım hataları, pazarlama dili, "başvur/başvurma" yönlendirmesi ve eksik "işe alınma şansı değildir" uyarısını dosya:satır olarak listele.
+```
+
+## 9. Limit kullanımı kuralları
+
+- Ana oturum `opusplan` modunda çalışabilir: planlamada Opus, uygulamada Sonnet.
+- Uygulama, test ve tarama işleri Sonnet veya Haiku ile yapılır. Opus yalnızca `architect` ve `design-critic` içindir.
+- 3 adımdan kısa işler için alt agent açma, kendin yap. Aynı anda en fazla 2 alt agent çalışır.
+- Alt agent'lar kısa özet döner. Ayrıntı dosyalarda kalır, aynı dosyalar tekrar tekrar okunmaz.
+- Her aşama sonunda `PROGRESS.md`'yi güncelle ve bağlamı sıkıştır (`/compact`). Limit dolarsa temiz bir kontrol noktasında dur. Yeni oturumda yalnızca `PROGRESS.md`'yi okuyarak devam edilebilsin.
+- Yapay zekâ sınavında (G3) gerçek API çağrısı tek tur yapılır, sonuçlar önbelleğe alınır. Diğer testler sahte sağlayıcıyla çalışır.
+
+## 10. Aşama 6 — Teslim
+
+Teslim tek mesajda yapılır:
+- `REPORT.md`: Ne yapıldı; her kapının sonucu ve kanıt dosyası; varsayımlar; bilinen sınırlar; çalıştırma komutları; sonraki adımlar.
+- `README.md`: Kurulum, `.env.example`, demo akışı (Can Yalın ile 2 dakikalık sunum senaryosu).
+- 375 ve 1280 px ekran görüntüleri `reports/screens/` altında.
+
+## 11. Başla
+
+Şimdi Aşama 0'ı soru sormadan tamamla. Ardından Aşama 1 karar anketini **tek mesaj** olarak gönder ve cevabı bekle. Cevap geldikten sonra Aşama 2'den Aşama 6'ya kadar, Kural 1'deki istisnalar dışında **durmadan** ilerle.
+`````
+
+**F003** · 24.11.2026
+
+`````text
+1. a 
+
+15. 1 saat var. o yüzden olabildiğince hızlı. Eğer bu plan ile 1 saat içinde yetişmeyecekse plan değişebilir
+16. githuba girişmeden localde hızlıca bitirelim
+`````
+
+### F2 · Motor incelemesi ve beceri eşleştirme hatası
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Ekibin ortak motor deposu ve dersin CRM ödev metni |
+| **O · Amaç** | Projeyi ödevle karşılaştırmak; mühendislik koşulunun "Türkçe" ile eşleşmesinin nedenini bulmak |
+| **S · Stil** | Adım adım, örnek üzerinden |
+| **T · Ton** | Günlük dil; sade anlatım isteği |
+| **A · Kitle** | Motoru geliştiren ekip üyesi |
+| **R · Yanıt** | Karşılaştırma, mimari özet ve hata açıklaması |
+
+**F004** · 08.12.2026
+
+`````text
+[özel çalışma deposu] reposuna benim github hesabımdan erişip detaylı olarak baştan sonra tüm depoyu incele
+`````
+
+**F005** · 08.12.2026
+
+`````text
+@"[yerel yol]\Hafta 11 Case Study Kendi Start-up'ın İçin CRM.pdf"
+bizden final sunum için istenen şeyler bunlar. Şuanki projeyi bununla karşılaştır
+`````
+
+**F006** · 08.12.2026
+
+`````text
+1. projenin güncel halini kontrol et. 
+2. cv kontrol ve düzenleme motorunun mimarisini mantıksal bir şekilde bölümlendir.
+`````
+
+**F007** · 08.12.2026
+
+`````text
+eksik kaldığın yerle rkısmında gereksinimin cvdeki en yakını önerisi genelde dil yetkinliklerindeki türkçe oluyor. gereksinime yakın bir şey bulamadığı için bu şekilde bir tercih yaptığını düşünüyorum. bunu inceleyelim
+`````
+
+**F008** · 08.12.2026
+
+`````text
+sorun şu: ilanda gereksinim olarak sayısal devre analizi yazıyor tür olarak zorunlu nitelendirmiş onu cvde en benzeyen yetkinliği diller kısmından türkçe ile kıyaslıyor.
+`````
+
+**F009** · 08.12.2026
+
+`````text
+sorun şu: örnek olarak bir mühendislik ilanında gereksinim olarak sayısal devre analizi yazıyor tür olarak zorunlu nitelendirmiş. onu yüklenen mühendis cvsinde en benzeyen yetkinlik olarak diller kısmından türkçe ile kıyaslıyor.
+`````
+
+### F3 · Demo CRM ve ön yüz planı
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Çalışan motor demosu; örnek alınan web siteleri |
+| **O · Amaç** | Sentetik veriyle taslak CRM kurmak ve tanıtım sitesinin yönünü belirlemek |
+| **S · Stil** | Önce plan, onaydan sonra uygulama; prototip karşılaştırma |
+| **T · Ton** | İş birliğine açık |
+| **A · Kitle** | Potansiyel müşteriler ve proje ekibi |
+| **R · Yanıt** | Plan, demo CRM ve tasarım prototipleri |
+
+**F010** · 15.12.2026
+
+`````text
+projenin github reposundan güncel versiyonunu çekip analiz et ve projeyi özetle
+`````
+
+**F011** · 15.12.2026
+
+`````text
+[özel çalışma deposu] proje github reposu bu. Erişimin yok mu?
+`````
+
+**F012** · 15.12.2026
+
+`````text
+1. bu proje bir grup projesi. Bundan dolayı yapılacak işlemlerin hepsini kendi dalımda yapıp daha sonrasında grup onayının ardından ana dala birleştireceğiz. Grup onayı geldi yazmadan kesinlikle maine çekmiyoruz
+2. evet kalıcı dosyaya indir
+`````
+
+**F013** · 15.12.2026
+
+`````text
+projenin güncel versiyonunun mantığını kavramama yardımcı ol
+`````
+
+**F014** · 15.12.2026
+
+`````text
+projeyi demo modunda çalıştır, ekranları göreyim
+`````
+
+**F015** · 15.12.2026
+
+`````text
+projenin bir sonraki adımları ve gidişatı ile ilgili repo bir dosya içeriyor mu?
+`````
+
+**F016** · 15.12.2026
+
+`````text
+uygulamanın web sitesini 2 ana panelden oluşturmayı planlıyorum. 1- ön yüz: işletmenin tanıtımın bulunduğu uygulamanın işlevini potansiyel müşteriye açıklayan biz kimiz, sss, üyelik planları, üye girişi gibi temel işlevlerin bulunduğu panel. 2- uygulama: cv yükleme kişiye göre özelleştirilmiş profil, mülakat prototipi, iş listesi vs. gibi. Seninle birlikte ön yüz'ün planlamasını yapalım. Bu planlamayı yaparken daha öncesinde kendi oluşturduğum web sitesi oluşturma skill'ini kullanabilir miyiz sence? bunu mantıkçı bir şekilde değerlendir
+`````
+
+**F017** · 15.12.2026
+
+`````text
+1. hayır sıfırdan ilerleyelim
+2. yerel-isletme-sitesi skill'ini bu projeye uyarlamamız durumundaki akışı ve agent yapısını planla ve revize etmem için bana sun
+`````
+
+**F018** · 15.12.2026
+
+`````text
+Onaylıyorum
+`````
+
+**F019** · 15.12.2026
+
+`````text
+Önerilenlerle geç
+`````
+
+**F020** · 15.12.2026
+
+`````text
+https://why.zero.university/ bu web sitesini ilham olarak kullanmak istesek ne gibi şeyler kendimize katabiliriz?
+`````
+
+**F021** · 15.12.2026
+
+`````text
+https://oryzo.ai/ bunu da çok beğendim ilham olarak neler kullanabiliriz ?
+`````
+
+**F022** · 15.12.2026
+
+`````text
+ilham almak için gönderdiğim siteler ile a yönünü revize et ve birde sıfırdan bir prototip oluştur ve yeni "A" yönü prototipi ve sıfırdan üretilen prototipleri karşılaştırıp yöne karar vericem
+`````
+
+**F023** · 15.12.2026
+
+`````text
+proje demosunu tekrardan ayağa kaldır
+`````
+
+**F024** · 15.12.2026
+
+`````text
+demo için taslak birr crm planlaması yapıp demoya ekleyelim. Planlamayı yaparken sentetik kullanıcı verileri ile crm'i doldur. CRM planını oluştur kapsamlı bir crm olacak şekilde planla planı bana sun daha sonrasında onayımla başlarsın
+`````
+
+**F025** · 15.12.2026
+
+`````text
+crm üretim sürecinde skills.sh sitesinde uygun crm üretim ile ilgili skilleri araştır ve hangisini kullanabiliriz buna karar ver
+`````
+
+**F026** · 15.12.2026
+
+`````text
+crm de bulunabilecek rfm gibi başka ne tür gösterimler var listele ve seçtiklerim ile planı revize ederek yapmaya başlarsın
+`````
+
+**F027** · 15.12.2026
+
+`````text
+demo önerilerini kabul ediyorum. Olabildiğince hızlı bitecek ve aynı anda işlemleri gerçekleştiren bir agent yapısı ile birlikte hızlı bir şekilde crm'i demoya entegre et
+`````
+
+**F028** · 15.12.2026
+
+`````text
+https://why.zero.university/ bu sitenin arayüzü nasıl yapılmış olabilir tahmini olarak çalışma mantığı ve yapısı ile ilgili çıkarımlar ve hangi teknoloji ve yapay zeka araçlarının kullanıldığı ile ilgili analiz
+`````
+
+**F029** · 15.12.2026
+
+`````text
+ilk 2 fikri beğendim. Zero'daki epikliği bizim front end'imizde hissettirmek istiyorum bunun için seninle birlikte neler yapabiliriz? olası diğer yapay zeka ve yada mcp ile bağlayabileceğimiz uygulamalar ile fikirlere de açığım
+`````
+
+### F4 · İlan kaynağı araştırması ve eklenti fikri
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | İlan sitelerinin sözleşmeleri nedeniyle otomatik veri toplama tereddüdü |
+| **O · Amaç** | Uygulanabilir ve hukuka uygun bir ilan kaynağı bulmak |
+| **S · Stil** | Kaynaklı araştırma, seçenek karşılaştırması |
+| **T · Ton** | Sorgulayıcı |
+| **A · Kitle** | Proje ekibi |
+| **R · Yanıt** | Araştırma özeti, çözüm yolları ve tarayıcı eklentisi değerlendirmesi |
+
+**F030** · 17.12.2026
+
+`````text
+github reposundan projenin son güncel halini kontrol et
+`````
+
+**F031** · 17.12.2026
+
+`````text
+bu projenin linkedIn, kariyer.net gibi platformlardan iş ilanlarını linkleme konusunda bazı tereddütlere sahibiz. Bu konuda daha önce yapılmış akademik çalışmalar, projeler ve yada benzer mantıkta çalışan akakçe ve benzeri servislerin nasıl çalıştığı ve bu sorunu nasıl çözümlediği hakkında araştırma yapmak istiyorum. Bu konuda araştırma yapmadan önce bilmen gereken bir şey varsa sor yoksa araştırmaya başla
+`````
+
+**F032** · 17.12.2026
+
+`````text
+1. kariyer.net sözleşme sayfasına claude chrome eklentisi ile incele 
+2. bu projede kesinlikle iş ilanlarının otomatik olarak düzenli şekilde uygulamada kullanıcı profili ile otomatik şekilde eşleşmesini istityoruz. Manuel iş ilanı girişi çalışma mantığına aykırı. Bunun için izleyebileceğimiz potansiyel yolları öner
+`````
+
+**F033** · 17.12.2026
+
+`````text
+1. fantastic.jobs hangi kaynaklardan iş ilanlarını çekiyor ve bunları nasıl çekiyor? 
+2. her seferinde yapay zeka araması ile ilanların karşımıza çıkması mantıklı değil. Ortak bir ilan havuzu mantığını issue olarak ekleyelim
+`````
+
+**F034** · 17.12.2026
+
+`````text
+1. ortak ilan havuzu issue'sunu çok detaylı nasıl yapılacağını yazmışsın. Bu şekilde istemiyorum yalnızca ortak ilan havuzu mantığını içeren bir issue olsun daha sonrasında bunun çalışma mantığına birlikte karar veririrz. Buna göre düzenle.
+2. fantastic jobs akışını biz neden kendimize uyarlamıyoruz?
+`````
+
+**F035** · 17.12.2026
+
+`````text
+1. lever, greenhouse,ashby nedir açıkla 
+2. linkedın, kariyernet gibi siteleri kullanamdan yalnızca şirketlerin kendi sitelerindeki ilanları inceleyerek piyasadki iş ilanlarının tahminen ne kadarını kapsayabiliriz? Gözden kaça iş ilanı oranı ne miktarda olabilir
+`````
+
+**F036** · 17.12.2026
+
+`````text
+1. lever greenhouse ve ashby gibi sitelerden çekeceğimiz veriler zaten hali hazırda kariyer sayfasına sahip olan işletmlerin ilanları olması daha olası değil mi? türkiyedeki iş ilanlarının ne kadarlık bir kısmını kapsayabilirler? 
+2. başka ne gibi bir çözüm yolu bulabiliriz?
+`````
+
+**F037** · 17.12.2026
+
+`````text
+parseur ne ve nasıl çalışır
+`````
+
+**F038** · 17.12.2026
+
+`````text
+sıfırdan kurulan ve daha önce projesi olmayan bir ekip olarak youthall gibi şirketler ile anlaşma sağlamamız zor. Diğer yollarında uygulanabilirliği çok düşük. Başka ne gibi çözüm yolları izlenebilir?
+`````
+
+**F039** · 17.12.2026
+
+`````text
+1. linkedin ve kariyernet iş ilanlarını kullanmış olan bir akademik makale ve yazı gibi bir şey var mı? varsa hangi yöntemleri kullanmışlar bunun araştırmasını yap
+2. bu projeyi bir browser eklentisi şeklinde kullanıcı iş ilanlarını browserda gezerken ekranda bulunan iş ilanlarının uyum puanını kullanıcı profili ile eş zamanlı uyum skoru gösterecek bir şekilde evirebilir miyiz? Bunun teknik ve hukuki sakıncaları var mı ?
+`````
+
+### F5 · Chrome eklentisi: plan, CRM sözleşmesi ve agent yapısı
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Eklentiye dönen ürün akışı, ekipten gelen CRM paketi ve API notları |
+| **O · Amaç** | Eklentinin kapsamını, teknolojisini, veri akışını ve geliştirme sürecini kararlaştırmak |
+| **S · Stil** | Numaralı kararlar, tek tek onay |
+| **T · Ton** | Net; onaysız geliştirmeye izin vermeyen |
+| **A · Kitle** | Proje ekibi ve geliştirme agent'ları |
+| **R · Yanıt** | Plan, karar kaydı ve süreç belgesi |
+
+**F040** · 18.12.2026
+
+`````text
+uygulama akışında legal düzlemde otomatik olarak sürekli veri çekemeyecğimiz için proje akışını biraz değiştireceğiz. arkadaşımla olan konuşmam sırasında yeni işleyişi ona anlattım konuşma metnini kopyalayıp aşşağıya ekliyorum 
+
+"
+
+[ekip arkadaşıyla WhatsApp yazışması, burada tekrarlanmadı]
+
+"
+
+bunun ile ilgili planlama yapalım anlamadığın bir nokta ve yada geliştirme ve yada eleştirilerin varsa açıkça belirt
+`````
+
+**F041** · 18.12.2026
+
+`````text
+akışı tekrardan açıklayayım. Web eklentimiz kullanıcının belirlediği url'lere girildiğinde ve yada manuel şekilde başlatıldığında ekranda bulunan iş ilanını okuyacak (genel olarak sitelerde text olarak veriyor o yüzden ekran görüntüsü olması gerektiğini düşünmüyorum). Kullanıcı daha önce hirelign profiline kaydettiği skill set ve cv'sine göre okunan iş ilanı motor tarafından yorumlanıp uyum skoru ve gap analizi yapılacak. Daha sonrasında eş zamanlı olarak yapılan bu analiz kullanıcıya bildirilecek. İlanı kaydet vs. gibi bir liste oluşturulabilir aynı zamanda daha sonrasında kullanıcının rahatlıkla başvuru yapabilmesi için. Aynı zamanda kullanıcının uyum skoru ve gap analizi rapoları ile birlikte CRM beslenilecek
+`````
+
+**F042** · 18.12.2026
+
+`````text
+1. crm ekip arkadaşlarım tarafından oluşturuluyor o kısımı sonra konuşacağız ve gerekli crm dosyalarını sana ileteceğim. Geliştirme sürecine başlamadan önce sana bunları iletmemi hatırlat
+`````
+
+**F043** · 18.12.2026
+
+`````text
+1. crm ekip arkadaşlarım tarafından oluşturuluyor o kısımı sonra konuşacağız ve gerekli crm dosyalarını sana ileteceğim. Geliştirme sürecine başlamadan önce sana bunları iletmemi hatırlat
+2. faz 1 de bulunan hesap ve kanıt banksı kısmını açıkla. 
+3. Şuanki motorun gerçek ilan testi yapıldı ve yeterince başarılı o yüzden ilan metni yapıştır kısmını da atlayabiliriz
+4. uyumu gör düğmesi mantıklı 
+5. crm hirelign ekibi için olacak. gerekli bütün detaylar crm ile ilgili ileteceğim dosyalarda bulunuyor 
+6. ilk sürümde linkedin olsun 
+7. i1 neydi açıkla
+`````
+
+**F044** · 18.12.2026
+
+`````text
+1. hesap ve kanıt bankası onay
+`````
+
+**F045** · 18.12.2026
+
+`````text
+1. hesap ve kanıt bankası onay
+2. i1 ileride yan kaynak 
+3. şuan yeni sürümün kapsamlı bir şekilde planlamasını yapmanı istiyroum ve yeni akışı detaylıca açıkla. Kullanılacak teknolojiler vs. gibi noktalar da bu planlamaya dahil olsun ve bunun üzerine revizelerim sonrasında agent yapısını vs. kurup geliştirmeye başlarız
+`````
+
+**F046** · 18.12.2026
+
+`````text
+@"[yerel yol]\Hirelign-CRM-v5.zip"
+1. crm'in bulunduğu zip ekte 
+2. ekip arkadaşımın gönderdiği mesaj "
+
+[CRM'i geliştiren ekip arkadaşının mesajı, burada tekrarlanmadı]
+
+"
+`````
+
+**F047** · 18.12.2026
+
+`````text
+Grup motorununki
+`````
+
+**F048** · 18.12.2026
+
+`````text
+k2 muhabbetini daha detaylı açıkla. Önceki grup formülündeki sorun ne ve neden değişmek istiyorsun?
+`````
+
+**F049** · 18.12.2026
+
+`````text
+Evet, üç etiket
+`````
+
+**F050** · 18.12.2026
+
+`````text
+Sonra
+`````
+
+**F051** · 18.12.2026
+
+`````text
+k3 grup motorunda olduğu gibi kalsın, k4 şimdilik lokalde daha sonrasında live'a alacağımızda buna bakarız, k5 eklenti arayüzü için farkları neler açıkla, k6 önerilerin başarılı, k7 live'a alacağımız zamana bakarız
+`````
+
+**F052** · 18.12.2026
+
+`````text
+React
+`````
+
+**F053** · 18.12.2026
+
+`````text
+1. crmi geliştiren arkadaşın gönderdiği cevap "
+
+[CRM'i geliştiren ekip arkadaşının cevabı, burada tekrarlanmadı]
+
+"
+`````
+
+**F054** · 18.12.2026
+
+`````text
+@"[yerel yol]\Hirelign-CRM-v6.zip"
+`````
+
+**F055** · 18.12.2026
+
+`````text
+Evet, alan adı gitsin
+`````
+
+**F056** · 18.12.2026
+
+`````text
+1. planın son okumasını yaptım sıkıntı yok 
+2. crm'in düzeltmelerini yapmadan geliştirme sürecine başlayamaz mıyız ? (sakın ben onay vermeden geliştirmeye başlama ben başla diyene kadar hala plan yapıyoruz )
+`````
+
+**F057** · 18.12.2026
+
+`````text
+bu sohbette yapılan bütün planlama ve kararları nerede tutuyorsun şuanda?
+`````
+
+**F058** · 18.12.2026
+
+`````text
+evet güncelle ve commit et
+`````
+
+**F059** · 18.12.2026
+
+`````text
+şimdi seninle birlikte geliştirme sürecini ve agent yapısını planlayacağız, geliştirme sürecinde bazı kilometre taşlarında projenin şeytanın avukatı tarzı bir agent ile test edilip kontrol edilmesini istiyorum. Agent yapısını kurarken agy ile gemini modellerindende yararlanabileceğini unutma
+`````
+
+**F060** · 18.12.2026
+
+`````text
+1. şeytanını avukatı saldırı alanlarından kvkk kaldır
+2. önerilerin uygun
+3. gemini maliyet ve kotasından yana sıkıntı yok 
+4. geliştirme sürecinde bu agent yapısı ile claude'a çok yüklenip yüksek token maliyetine sahip olamayacak mıyız? Tahmini olarak proje geliştirme süreci ne kadar sürecek? Limitlerim konusunda bu agent yapısı ile bazı endişelerim var
+`````
+
+**F061** · 18.12.2026
+
+`````text
+Evet, tasarruflu
+`````
+
+**F062** · 18.12.2026
+
+`````text
+1. dosyaları commit et ve yeni geliştirme sürecine başlamadan önce dosya yapısını kontrol edip şuanki geliştirme sürecine uygun olup olmadığını söyle 
+2. kontrollerden sonra yeni bir sohbette geliştirme sürecine nasıl başlayacağımı yaz
+`````
+
+**F063** · 18.12.2026
+
+`````text
+grup deposu ile ilgili olan şeyleri boşver lokalimde geliştirme sürecini ilerletelim. Dosya yapısında yapman gereken düzeltme varsa yap daha sonra sürece başlamaya hazır olduğumuzu yaz
+`````
+
+### F6 · Eklentinin fazlar hâlinde geliştirilmesi ve elle testler
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Hazır plan, süreç ve karar dosyaları; sınırlı kullanım limiti ve API bütçesi |
+| **O · Amaç** | Eklentiyi fazlar hâlinde, gözetimsiz çalışmaya uygun kurallarla geliştirmek ve gerçek ilanlarda elle denemek |
+| **S · Stil** | Önce test, faz sonu kapıları, bağımsız inceleme |
+| **T · Ton** | Kuralcı ve kısa |
+| **A · Kitle** | Claude Code oturumları ve agent'lar |
+| **R · Yanıt** | Kod, testler, kapı raporları ve karar soruları |
+
+**F064** · 18.12.2026
+
+`````text
+PROGRESS.md, GELISTIRME-SURECI.md ve EKLENTI-PLANI.md dosyalarını oku.
+Başla: F0 hazırlık fazını GELISTIRME-SURECI.md §9'a göre yürüt.
+Fazın başında ve sonunda kullanım limitini ölçüp PROGRESS.md'ye yaz.
+F0 bitince verifier ve K0 şeytanın avukatı raporuyla bana dön, "devam" demeden F1'e geçme.
+`````
+
+**F065** · 18.12.2026
+
+`````text
+bulguları projenin gidişatına göre ne zaman düzenleriz? Düzenlemeden devam etmemizde bir sakınca var mı ?
+`````
+
+**F066** · 18.12.2026
+
+`````text
+f1 öncesi düzeltilmesi gereken bulguların çözüm yöntemleri belli mi yoksa benim mi karar vermem gerekiyor
+`````
+
+**F067** · 18.12.2026
+
+`````text
+katı yolu kullan ve düzeltmeleri yap. F1 e başlama
+`````
+
+**F068** · 18.12.2026
+
+`````text
+C-3 ve K-8 için seçenekleri sade anlat
+`````
+
+**F069** · 18.12.2026
+
+`````text
+Önerdiğin gibi ikisini de seç, SPEC'e işle
+`````
+
+**F070** · 18.12.2026
+
+`````text
+f1'i nasıl bir istem ile birlikte farklı bir oturumda başlatayım
+`````
+
+**F071** · 18.12.2026
+
+`````text
+pc başında olmayacağım limit bitmesi durumunda yenilenince devam etmesini ve küçük detaylar için insiyatif almasını benim kararım gereken noktalar için de kararımın beni beklemesini fakat bekleme sürecinede kararın etki etmeyeceğini noktlar ile çalışmaya devam etmesi için istemi revize et
+`````
+
+**F072** · 18.12.2026
+
+`````text
+faz 1 bitince benim elzem bir kararım yoksa diğer fazlar ile devam edebilir
+`````
+
+**F073** · 18.12.2026
+
+`````text
+/loop PROGRESS.md, GELISTIRME-SURECI.md, EKLENTI-PLANI.md (§7, §9, §10) ve DECISIONS.md dosyalarını oku. E25–E34'e özellikle bak, E34 faz geçiş kuralını değiştiriyor.
+Görev: v1.0'ı fazlar hâlinde yürüt, F1'den başla. Ben bilgisayar başında değilim, gözetimsiz çalışacaksın.
+
+FAZ AKIŞI (E34)
+- Her fazın başında PROGRESS.md'yi yeniden oku, yalnızca o fazın belgeleriyle çalış.
+- F1 ve F2'nin SPEC'i spec/ altında hazır. F2'ye başlarken PROGRESS.md'de F2'ye atanan K0 bulgularını (C-6, C-7, C-9, G-7, C-11, C-12) önce F2-SPEC'e işle.
+- F3'ten itibaren her fazın başında architect o fazın SPEC'ini, kabul ölçütlerini ve kırmızı testlerini yazsın. Önceki fazlara atanmış K0 bulgularını da SPEC'e alsın.
+- Her faz sonunda verifier kapılarını (o fazın kapıları, ayrıntı GELISTIRME-SURECI §5.3 ve §6) ve şeytanın avukatı turunu (K1–K4 yalnızca Gemini, K5 Gemini + Claude) çalıştır. Raporları reports/ altına ve PROGRESS.md'ye yaz, bana bildirim gönder.
+- Kapılar GEÇTİ, doğrulanmış kritik bulgu yok ve elzem kararım beklenmiyorsa sonraki faza onay beklemeden geç. Doğrulanmış kritik bulgu varsa düzelt (en fazla 2 tur) ve kapıyı yeniden koş. Kapı 3 turda geçmiyorsa dur.
+
+ÇALIŞMA DÜZENİ
+- F1'in ilk görevi: F0'dan kalan 12 eski kırmızı testi düzelt (PROGRESS.md'deki "F0 öncesi borç").
+- Her görev GELISTIRME-SURECI §4'teki yoldan geçsin: önce kırmızı test, sonra gemini-inceleyici, gerekirse son-bakis, testler yeşil olunca görev başına bir commit. Önceden yazılmış kırmızı testleri değiştirmeden yeşile çevir.
+- Gemini çağrılarını yalnızca gemini_kopru.py kurallarıyla yap (E27, E31).
+- Başlarken uygulamanın "uyanık tut" özelliğini aç.
+
+LİMİT
+- Her fazın başında, her görevden sonra ve her fazın sonunda kullanım limitini ölç, PROGRESS.md'ye yaz.
+- 5 saatlik limit %80'i geçerse yeni görev başlatma. Elindeki görevi bitir, commit et, PROGRESS.md'ye "Kaldığın yer" notunu yaz. Sonra limitin sıfırlanma saatine kadar uyandırmaları zincirleme kur (her biri en fazla 1 saat). Uyanınca limiti yeniden ölç: %80'in altındaysa PROGRESS.md'yi okuyup sıradaki görevden devam et.
+- Haftalık limit %85'i geçerse yalnızca küçük düzeltmeler yap, büyük görev başlatma. Durumu PROGRESS.md'ye yaz, bildirim gönder ve haftalık sıfırlanmaya kadar bekle.
+
+KARAR VERME
+- Küçük ve geri alınabilir noktalarda inisiyatif al: dosya, fonksiyon ve değişken adları, test ayrıntıları, SPEC'in açık bıraktığı teknik seçimler, küçük hata düzeltmeleri. Makul varsayımı yap, DECISIONS.md'ye [VARSAYIM] etiketiyle tek satır yaz, devam et.
+- Şu noktalarda karar benim:
+  - hirelign.md §5 ilkelerini ya da CLAUDE.md katı kurallarını etkileyen her şey,
+  - skor formülü,
+  - arayüzde anlamı değişen ürün metni,
+  - EKLENTI-PLANI kapsamı dışında kalan bir özellik,
+  - kırmızı testlerle SPEC arasındaki çelişki,
+  - güvenlik ve gizlilik ödünleri,
+  - veri silme ve geri alınamaz işlemler,
+  - 2 düzeltme turunda kapanmayan doğrulanmış kritik bulgu.
+  Bu noktaların her biri için:
+  1. PROGRESS.md'de "Senin kararını bekleyenler" bölümüne yaz: sorun, seçenekler, önerin, hangi görevleri beklettiği.
+  2. Bana bildirim gönder.
+  3. O karara bağlı görevi beklet. Karardan etkilenmeyen görevlerle devam et.
+  4. Sonucu karara göre değişebilecek bir işi önerdiğin seçenekle yapma; beklet.
+  5. Bir fazın bütün kalan işleri bekleyen bir karara bağlıysa ve sonraki faz o karardan etkilenmiyorsa sonraki faza geçebilirsin. Etkileniyorsa geçme.
+
+DURMA NOKTALARI (E34: bunlarda her zaman dur ve beni bekle)
+- Ekip arkadaşına bir şey gönderilecekse: F5'teki motor ZIP'i, CRM N1–N4 notları.
+- Mağaza gönderimi ya da yayın (F6).
+- Push, main'e birleştirme, uzak depoyla eşitleme.
+- Karar beklemeyen hiçbir görev kalmadıysa.
+Durunca durumu PROGRESS.md'ye yaz, son bir bildirim gönder ve döngüyü bitir.
+
+Git kuralları aynen geçerli: push yok, birleştirme yok, git add -A yok, eski CRM dosyalarına dokunma.
+`````
+
+**F074** · 19.12.2026
+
+`````text
+A: 3. tur yap
+`````
+
+**F075** · 19.12.2026
+
+`````text
+bu bağlamda yapılan tüm güncellemeleri dosya dizinine kaydettiysen başka bir bağlamda sabaha kadar loopta çalışman için gerekli istemi senden isteyeceğim. Bunun için önceden gerekli bir karar varsa belirt ve dosya istemini kontrol et. Her şey tamamsa gerekli istemi ver
+`````
+
+**F076** · 19.12.2026
+
+`````text
+B
+`````
+
+**F077** · 19.12.2026
+
+`````text
+/loop [proje klasörü] klasöründe GOZETIMSIZ-CALISMA.md dosyasını, ardından PROGRESS.md ("Kaldığın yer", "Senin kararını bekleyenler" ve "F3 kuyruğu"), GELISTIRME-SURECI.md, EKLENTI-PLANI.md (§7, §9, §10) ve DECISIONS.md dosyalarını oku. E34 faz geçiş kuralına ve E44–E48'e özellikle bak. K-F1-4 kararım B (E48): önce K1 kişisel veri kalanlarını kapatan küçük turu yap (kırmızı test önce, verifier yalnız kişisel veri için hakemlik eder), sonra F1'i kapat ve F2'den başlayarak fazlar hâlinde devam et. Ben bilgisayar başında değilim, sabaha kadar gözetimsiz çalışacaksın. Talimatın tamamı GOZETIMSIZ-CALISMA.md'de; her uyanmada önce onu oku.
+`````
+
+**F078** · 19.12.2026
+
+`````text
+naptın
+`````
+
+**F079** · 19.12.2026
+
+`````text
+1. k-f2-1 olduğu gibi kalsın
+2. bu bağlam doluyor devam etmek için yine aynı şekilde loopta çalışacak bağlamın istemini ver
+`````
+
+**F080** · 19.12.2026
+
+`````text
+/loop [proje klasörü] klasöründe GOZETIMSIZ-CALISMA.md dosyasını, ardından PROGRESS.md ("Kaldığın yer", "Senin kararını bekleyenler", "F3 kuyruğu" ve "F2 Eklenti, elle mod" bölümü), GELISTIRME-SURECI.md, EKLENTI-PLANI.md (§7, §9, §10), spec/F2-SPEC.md ve DECISIONS.md (E34, E48–E54) dosyalarını oku. F1 kapandı; F2'de T1–T6 commit'li. Kaldığın yer F2-T7: extension/tests/fixtures/pages/ altındaki 16 dosya önceki oturumda Gemini'nin yazdığı, commit'siz ve denetlenmemiş hâli. Önce onları denetle (kurgusallık, "Örnek … A.Ş.", gerçek ilan ya da marka kopyası yok, expected body gürültüsüz), eksik README'yi tamamlat, son-bakis'ten geçir, commit et. Sonra T8–T11'i sırayla yap, ardından F2 faz sonu: verifier kapıları (G1, G4, G8, G9, G10-elle) → K2 Gemini avukat → hakem. E34'e göre uygunsa F3'e geç. Gemini köprüsüne yalnızca görevin dosyalarını ver (E52). Ben bilgisayar başında değilim, sabaha kadar gözetimsiz çalışacaksın. Talimatın tamamı GOZETIMSIZ-CALISMA.md'de; her uyanmada önce onu oku.
+`````
+
+**F081** · 20.12.2026
+
+`````text
+yapılanları raporlar yapılacakları özetle
+`````
+
+**F082** · 20.12.2026
+
+`````text
+1. kararlar için önerileri kabul ediyorum 
+2. eklentinin testini hangi fazdan sonra ben yapabilirim gerçek ilanlar üzerinde kendi browserim üzerinde denemek için soruyorum ?
+3. yeni bir bağlamda devam edebilmem için dosya yapısını güncelle ve loop devam istemini yazdır
+`````
+
+**F083** · 20.12.2026
+
+`````text
+elle test adımlarını tek tek basitçe anlat
+`````
+
+**F084** · 20.12.2026
+
+`````text
+llm şuanki motorda nerede kullanılıyor
+`````
+
+**F085** · 20.12.2026
+
+`````text
+terminalde hata aldım motoru başlatırken
+`````
+
+**F086** · 20.12.2026
+
+`````text
+hesap kullanıcı adı ve şiresi ne
+`````
+
+**F087** · 20.12.2026
+
+`````text
+yanlış terminale bakıyorsun
+`````
+
+**F088** · 20.12.2026
+
+`````text
+1. proje ve proje açıklamalarını 2 farklışey olarak alıyor
+2. "
+
+[uzun ilan metni, burada tekrarlanmadı]
+
+" iş ilanı bu şekilde fakat uyum skoru direkt 0 döndü
+`````
+
+**F089** · 20.12.2026
+
+`````text
+şimdilik saptadığım hatalar bunlar. Bunlar neden yaşandı ve nasıl yaşanıyor hakkında çıkarımlar yap ve proje geliştirme sürecine bu çıkarımları ilave et. Daha sonrasında başka bir bağlamda proje geliştirme sürecine devam ettirebilmem için loopta çalışacak istemi ver
+`````
+
+**F090** · 20.12.2026
+
+`````text
+1. testlerde kesinlike projedeki api ile gerçek model testi yapma. O testi ben manuel yapacağım bütçemiz yok o kadar
+2. eğitiim satırında bölüm adım gözükmüyor. Cv deki bölüm yönetim bilişim sistemleriydi ve ilandaki yazılım alanı ile ilgili bölümler kısmına giriyordu ek not 
+3. kariyer.net sitesiydi. İlan metnini text olarak seçtim daha sonra eklentiye tıklayıp uyum skoru ürettirdim. Uyum skoru gör tuşunu göremedim 
+4. k-f3-3 A
+`````
+
+**F091** · 20.12.2026
+
+`````text
+dosya yapısı ve commitleri yeni bağlamda loopta çalışmaya başlamam için düzenle
+`````
+
+**F092** · 20.12.2026
+
+`````text
+/loop [proje klasörü] klasöründe önce GOZETIMSIZ-CALISMA.md dosyasını, ardından PROGRESS.md ("Kaldığın yer", "Senin kararını bekleyenler", "Elle test bulguları", "F3 kuyruğu" ve "F3 Kaydet ve liste" bölümleri), GELISTIRME-SURECI.md (özellikle §10 elle test dersleri, S1–S8), EKLENTI-PLANI.md (§7, §9, §10), spec/F3-SPEC.md ve DECISIONS.md (E34, E55–E77) dosyalarını oku. F1 ve F2 kapandı; F3'te SPEC, kırmızı testler ve F3-T1 commit'li. Kaldığın yer: önce architect F3-SPEC'e elle test bulgularını (ET-1…ET-5) ve süreç eklerini (S1 zor ilan seti, S2 G12 yalnız kullanıcının elle denemesi, S3 sessiz düşürme yok, S6 kenar durum AC'leri) kırmızı testleriyle eklesin; sonra ET görevleri (ET-1 önce, "uydurma yok" ilkesini bozuyor), ardından T2 → T3 → T4 → T5 → T7 → T6 → T9 → T8 → T10 ve F3 faz sonu kapıları (G12 "kullanıcı denemesi bekliyor" olarak) ve ELLE-TEST.md deneme listesi (S5). ET-3 doğrulandı: CV'deki bölüm kanıt bankasında sessizce düşmüş (E77). K-F3-3 kararı verildi (A, E76). Gerçek modelle test YOK (E75): --live, canlı betik ya da motora gerçek analiz isteği çalıştırma; gerçek model denemesini ben elle yapacağım, sen ELLE-TEST.md'ye ne deneneceğini yaz. Önce limiti ölç. E34'e göre uygunsa F4'e geç. Gemini köprüsüne yalnızca görevin dosyalarını ver (E52). Ben bilgisayar başında değilim, gözetimsiz çalışacaksın. Talimatın tamamı GOZETIMSIZ-CALISMA.md'de; her uyanmada önce onu oku.
+`````
+
+**F093** · 20.12.2026
+
+`````text
+5 saatlik limit %80 olana kadar eş zamanlı birden fazla alt ajan ile çalış
+`````
+
+**F094** · 20.12.2026
+
+`````text
+extensionu ayağa kaldır
+`````
+
+**F095** · 20.12.2026
+
+`````text
+[uzun ilan metni, burada tekrarlanmadı]
+
+extension okduğu metin bu ama "bir sorun oluştu, sonuç okunmadı. Tekrar dene" diyor
+`````
+
+**F096** · 20.12.2026
+
+`````text
+vermem gereken kararları çoktan seçmeli olacak şekilde söyle
+`````
+
+**F097** · 20.12.2026
+
+`````text
+/loop [proje klasörü] klasöründe önce GOZETIMSIZ-CALISMA.md dosyasını, ardından PROGRESS.md ("Kaldığın yer", "Senin kararını bekleyenler", "F3 Kaydet ve liste" son maddeleri), GELISTIRME-SURECI.md §10 (S1–S8), spec/F3-SPEC.md (§10 kapılar, §11 K3) ve DECISIONS.md (E34, E74–E90) dosyalarını oku. F1 ve F2 kapandı. F3'ün bütün görevleri commit'li; Gemini incelemeleri yapıldı. Kaldığın yer: önce PROGRESS "YENİ OTURUMDA İLK İŞ" maddesindeki üç grubu (eklenti Gemini düzeltmeleri, web düzeltmeleri + K-F3-5, F3-AC-69) sıfırdan yap; önceki oturumda durduruldular, depoda iz bırakmadılar (önce git status ile teyit et). Her grubun testlerini kendin koş, ayrı ayrı commit'le. Sonra motor tam takım, F3 faz sonu kapıları (G12 "kullanıcı denemesi bekliyor"), reports/F3-kapilar.md, ELLE-TEST.md deneme listesi (S5) ve E34'e göre F4. Kararlar: K-F3-4 = A (E89), K-F3-5 = A (E90). Limit %80'e kadar paralel alt agent (E86). .env yüzünden eklenti görevlerini Claude yazar, Gemini yalnız inceler (E88). Gerçek modelle test YOK (E75). Önce limiti ölç. Gemini köprüsüne yalnız görevin dosyalarını ver (E52). Ben bilgisayar başında değilim, gözetimsiz çalışacaksın; karar gerekirse PROGRESS'e yaz ve bana çoktan seçmeli sor. Talimatın tamamı GOZETIMSIZ-CALISMA.md'de; her uyanmada önce onu oku.
+`````
+
+**F098** · 21.12.2026
+
+`````text
+önümüzdeki 2 tane 5 saatlik limit için %80 limitini kaldır
+`````
+
+**F099** · 21.12.2026
+
+`````text
+karar bekleyen 6 soru için
+
+1. b
+2. c
+3. b
+4. a
+5. a
+6. anlamadım
+`````
+
+**F100** · 21.12.2026
+
+`````text
+durum raporu ver
+`````
+
+**F101** · 21.12.2026
+
+`````text
+1. a
+2. b
+3. eski web uçları ile bizimkilerin farkı ne açıkla
+`````
+
+**F102** · 21.12.2026
+
+`````text
+web extension testi yapabilmem için ayağa kaldır ve gerekli adımları söyle
+`````
+
+**F103** · 21.12.2026
+
+`````text
+Şimdi düzelt
+`````
+
+**F104** · 21.12.2026
+
+`````text
+yeni hesap eklemek istyorum
+username: oyku
+password : [parola gizlendi]
+`````
+
+### F7 · Yeni panel planı ve ekibe devir
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Ekibin güncel sürümü ile yereldeki eklenti çalışması |
+| **O · Amaç** | Yeni panel akışını tanımlamak ve geliştirmeyi ekip arkadaşına devretmek |
+| **S · Stil** | Ayrıntılı, adım adım |
+| **T · Ton** | Açıklayıcı |
+| **A · Kitle** | Geliştirmeyi sürdürecek ekip arkadaşı |
+| **R · Yanıt** | Geliştirme rehberi ve birleştirilmiş çalışma dalı |
+
+**F105** · 21.12.2026
+
+`````text
+1. yalnızca planlama yapıyoruz şuanlık. Ben diyene kadar bir şey yapma 
+2. cookiez-project-updated klasöründe ekip arkadaşlarımın projeyi getirdiği son gelişmeleri içeriyor. 
+3. proje akışını değiştireceğiz ve akışı adım adım sana anlatacağım;
+   1. index.html'de hirelign tanıtımı paketler biz kimiz sss gibi şeyler olacak. Login sayfasından giriş yapıldığında asıl fonksiyonların bulunduğu panele atılacak 
+   2. panele kullanıcı ilk defa girdiği zaman bir tek seferlik tutorial süreci olacak. süreç CV extraction ve yada manuel şekilde skill setin kaydedilmesi ile kullanıcı profilinin oluşmasını sağlayacak. Tutorial'ın 2. adımında Web Extension'ın nasıl yükleneceğini anlatılacak ve 3. Adımda panelin fonksiyonları ve nasıl kullanıldığı anlatılacak
+   3. panel, sol üste bir hamburger menü (içeriğinde profil,biz kimiz, paketler, mülaktlar, kayıtlı ilanlar, başvurulumuş ilanlar, TR/EN dil seçeneği gibi şeyleri içerecek) ekranın orta üst kısmında bir büyük barda ve altında filtreler ile internetten iş ilanı arama fonksiyonu çalışacak. (Büyük bar pozisyon ve alan, filtreler ise çalışma şekli,deneyim,şehir şeklinde), sahğ üstte kayıtlı ilanlar scrollable bir liste şeklinde onun altında da başvurulmuş olan ilanlar aynı şekilde bir listede bulunacak. Ekranın altında ise mülakata ve skill set sekmelerine yönlendiren paneller olacak
+   4. kayıtlı ilanlarda ilana özel cv üret fonksiyonu ile skill set ve iş gereksinimlerine özel cv üretimi yapılacak (bu özellik ekip arkadaşlarım tarafından geliştirilmiş ve aktif olarak projede bulunuyor)
+   5. iş ilanları manuel yada iş arama motoru ile bulunacak, ilan uyum skoru web extension ile hesaplanacak, daha sonra istenen ilanlar kaydedilip panelden özel cv üretimi yapılabilecek 
+4. proje ilan okuma ve uyum skoru üretme motoru extension öncesi arkadaşlarımın geliştirdiği motorda daha iyi çalışıyordu onu extensiona uyarlayabilir miyiz? farklılıkları neler ? 
+5. ekip arkadaşlarımın gönderdiği main'e lokalimdeki projeyi nasıl uyarlayacağız?
+`````
+
+**F106** · 21.12.2026
+
+`````text
+1. motor için ekibin web akışını kullanmak istiyorum. Daha sağlıklı çalışıyor.  Nasıl yaparız?
+2. github üzerinden yapmak zorunda mıyız son halinin versiyonunu klasör olarak verdim ne eksisi olur? 
+3. iyi orta zayıf eşleşme etiketlerini ekibin kullandığı gibi kullanırız
+4. elle eklenen beceri skora girsin ve senin beyanın diye ayrı gözükmesine gerek yok 
+5. kayıtlı ilanlarda yalnızca gereksinimler ve ilana yönlendirme linki de olsun
+6. cv üretimi için tam cv saklansın 
+7. 65 puan altı cv üretimi açık olsun 
+8. istediğim şeylerin hepsini başta sonra detaylı şekilde nasıl yapacağını adım adım yaz ve inceleyeyim. Gerekli revizelerden sonra bu geliştirmeyi ekip arkadaşımın yapabilmesi için her bir detayı içeren .md dosyası ve gerekli dosyaları içeren bir zip oluşturacağız. 
+9. proje planlamasını yapabilmen için bilmen gereken bir şey varsa sor
+`````
+
+**F107** · 21.12.2026
+
+`````text
+1. ekip ilan okuyucusu için önerini kabul ediyorum süzgeç kalsın
+2. kanıt bankassı için önerini kabul ediyorum 
+3. arkadaşım için dosyaları githuba pushlayıp dosyalara oradan erişmesini istiyorum. Geliştirme süreci için planlamayı bizim yapıp her bir detayı içeren çok kapsamlı bir md dosyası ile ona teslim etmeyi planlıyorum. Yalnızca githuba bağlanıp birde md dosyasını atması geliştirme sürecinin tamamı için yeterli olmalı 
+4. şimdilik elle kurulum 
+5. eklentisiz analiz olsun 
+6. tanıtım sitesini ekip arkadaşlarım şuan hazırlıyorlar 
+7. github pushunu main'e değilde kendi branchime pushlarız
+`````
+
+**F108** · 21.12.2026
+
+`````text
+bu geliştirme rehberi.md'sinde CRM ve Tanıtım sayfasının bağlantısı ile ilgili yönergeler var mı? Tanıtım sayfası ve CRM arkadaşımın cihazında olacak ve bunun bağlantılarınında bu md de bulunması gerekiyor
+`````
+
+**F109** · 21.12.2026
+
+`````text
+Birleştir ve test et
+`````
+
+**F110** · 21.12.2026
+
+`````text
+Dalı gönder
+`````
+
+**F111** · 21.12.2026
+
+`````text
+githunda pr açıp main'e mergeledim ama contributer olarak gözükmüyom nedne
+`````
+
+**F112** · 21.12.2026
+
+`````text
+Hayır, erişemiyorum
+`````
+
+### F8 · B planı: sentetik ilan havuzuyla sunum sürümü
+
+Bu gruptaki istemlerin ortak CO-STAR özeti (sonradan çıkarıldı):
+
+| Bileşen | |
+|---|---|
+| **C · Bağlam** | Yaklaşan sunum; ilan aramada ve eklentide istenen sonucun alınamaması |
+| **O · Amaç** | Sentetik ilanlarla güvenilir bir sunum akışı kurmak |
+| **S · Stil** | Küçük adımlar (B1–B4) |
+| **T · Ton** | Günlük dil, acil |
+| **A · Kitle** | Dersi izleyenler |
+| **R · Yanıt** | Sıralı ilan listesi, CV okuma ve ilana özel CV PDF'i |
+
+**F113** · 22.12.2026
+
+`````text
+operator olarak yanlızca opus modelini kullan diğer bütün işler için antigravity modellerini kullan <,
+`````
+
+**F114** · 22.12.2026
+
+`````text
+operator olarak yanlızca opus modelini kullan diğer bütün işler için antigravity modellerini kullanmanı istiyoum
+>projede kökl değişikliğe gidiyoruz veritabanında sentetik iş ilan verileri olacak iş analisti kısmında sunuma yetiştirebilmek için çalışmayan yanlızca görselden oluşan akışta openai api kullanmamız gereken yerleri söylüyorum<
+`````
+
+**F115** · 22.12.2026
+
+`````text
+@"[yerel yol]\[ekip üyesinin CV dosyası].pdf"
+B PLANI OLUŞTURUYORUZ ADIMLARI VERİYORUM 
+ayrı bir branch oluştur extention ve bağlantılarını kaldır <<(kaldırırken muhtemelen updated versiyon işine yarayacaktır) 
+operator olarak yanlızca opus modelini kullan diğer bütün işler için antigravity modellerini kullanmanı istiyoum
+>projede kökl değişikliğe gidiyoruz veritabanında sentetik iş ilan verileri olacak iş analisti kısmında sunuma yetiştirebilmek için çalışmayan yanlızca görselden oluşan akışta openai api kullanmamız gereken yerleri söylüyorum
+>>>cv extracttion yaparken llm bağlantısı kullansın
+>>>cv ararken sentetik gerçek olmayan bosch, qnb, garanti gibi firmaların sahte iş analizi ile ilgili iş ilanları olan 7 çok uyumlu 5 orta uyumlu 3 az uyumlu iş ilanları olan bir havuz olsun buradaki cvye göre yüksek uyumludan orta uyumlu düşük uyumlu sıralasın
+>>>iş ilanına uyumlu pdf üret kısmı da llm ile bağlantılı olsun
+
+
+anlamadığın yer varsa başlamadan önce sor
+claude için not: bunu ayağa kaldırmak için istemiyoruz görsel sunumu iyi olacak bir ders sunumu için istiyoruz arama motorundaki aksilikleri düzeltmek için yaptığımız extention olayından da istediğimiz sonucu alamadık son çare sentetik gerçek olmayan ilanlardan düzgün sonuç elde etmek istiyoruz eski sisteme sadık kalarak üret.
+`````
+
+**F116** · 22.12.2026
+
+`````text
+B1'e başla
+`````
+
+**F117** · 22.12.2026
+
+`````text
+2. yol
+`````
+
+**F118** · 22.12.2026
+
+`````text
+bitti mi
+`````
+
+**F119** · 22.12.2026
+
+`````text
+B2'ye geç
+`````
+
+**F120** · 22.12.2026
+
+`````text
+B3'e geç
+`````
+
+**F121** · 22.12.2026
+
+`````text
+B4'e geç
+`````
+
+**F122** · 22.12.2026
+
+`````text
+Yes, install it
+`````
+
+**F123** · 22.12.2026
+
+`````text
+storelasın ve son pdf sonucunu elde edebileyim tamam garanti üzerinden ilerlerim
+`````
+
+**F124** · 22.12.2026
+
+`````text
+indiebiliyo muyum şuan cvyi
+`````
+
+**F125** · 22.12.2026
+
+`````text
+garanti üxerinden mi deneyebliyorum şuan sadece
+`````
+
+**F126** · 22.12.2026
+
+`````text
+oyku adında usernameli hesap oluşturmanı istiyorum şifresi de [parola gizlendi] olsun
+`````
+
+**F127** · 22.12.2026
+
+`````text
+oluşturduğu pdfte ad Öykü Nacioğlu yazmıyor sadece özgeçmiş yazıyor fix
+`````
